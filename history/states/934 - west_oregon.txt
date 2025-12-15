@@ -1,0 +1,36 @@
+
+state={
+	id=934
+	name="STATE_934"
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {
+			owner = USA
+			add_core_of = USA
+
+		}
+		buildings = {
+			infrastructure = 3
+			12211 = { naval_base = 3 }
+		}
+		owner = USA
+		victory_points = {
+			560 1 
+		}
+		add_core_of = USA
+
+	}
+
+	provinces={
+		505 528 3471 3513 4274 4328 4380 7398 10151 10183 11495 11733 12211 12281 
+	}
+	manpower=1
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

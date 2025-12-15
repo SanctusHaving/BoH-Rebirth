@@ -1,0 +1,50 @@
+﻿capital = 141	
+send_embargo = SOV
+send_embargo = USA
+send_embargo = ENG
+send_embargo = AST
+send_embargo = CAN
+send_embargo = NZL
+send_embargo = SAF
+send_embargo = RAJ
+send_embargo = BRA
+send_embargo = MEX
+
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+
+
+
+
+set_research_slots = 0
+
+
+set_stability = 0.9
+set_war_support = 0.1
+
+add_ideas = {
+ai_limiter
+}
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1932.9.18"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 75
+	neutrality = 14
+	communism = 8
+	fascism = 3
+}
+
+
+
+set_convoys = 100
+set_stability = 0.9
+
+
+

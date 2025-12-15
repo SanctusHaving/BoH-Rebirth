@@ -1,0 +1,178 @@
+
+sov_closed_eco = {
+	name = "Закрытая советская экономика"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_generic_construction"
+#	option = {
+#		name = off
+#		text = "Off"
+#		desc = "Soviets start on export focus"
+#	}
+	default = {
+		name = on
+		text = "On"
+		desc = "Soviets start the game on closed eco, free trade bonuses, and 5 extra civs"
+	}
+}
+
+free_collabs = {
+	name = "Дешевые коллаборационные правительства"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_eng_trade_unions_demand"
+	default = {
+		name = on
+		text = "On"
+		desc = "Italy free compliance on greece/yugo and Japan free compliance on China"
+	}
+#	option = {
+#		name = off
+#		text = "Off"
+#		desc = "Vanilla"
+#	}
+}
+japan_closed_eco = {
+	name = "Японская закрытая экономика"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_gre_investment_decisions"
+#	option = {
+#		name = off
+#		text = "Off"
+#		desc = "Japan starts on limited exports"
+#	}
+	default = {
+		name = on
+		text = "On"
+		desc = "Japan start the game on closed eco, free trade bonuses"
+	}
+}
+
+force_attack_last_stand = {
+	name = "Force Attack Last Stand"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_SOV_place_hq"
+#	option = {
+#		name = on
+#		text = "On"
+#		desc = "Normal like vanilla"
+#	}
+	default = {
+		name = off
+		text = "Off"
+		desc = "Banned"
+	}
+}
+
+germany_research_slot = {
+	name = "Дополнительная ячейка для германии"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_generic_research"
+	default = {
+		name = off
+		text = "Off"
+		desc = "No Extra Research Slot"
+	}
+#	option = {
+#		name = on
+#		text = "On"
+#		desc = "Germany starts the game with an extra research slot, their focus for an extra one bypasses and they cannot get 6."
+#	}
+}
+
+german_anti_tank_bonus = {
+	name = "German Anti-Tank Research Bonuses"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_generic_tank"
+#	option = {
+#		name = off
+#		text = "Off"
+#		desc = "No German Anti-Tank bonuses"
+#	}
+	default = {
+		name = on
+		text = "On"
+		desc = "Germany has a decision to give them 2 Anti-Tank 100% research bonuses"
+	}
+}
+
+no_lend_lease_for_vichy = {
+	name = "German Anti-Tank Research Bonuses"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_generic_tank"
+
+	default = {
+		name = on
+		text = "On"
+		desc = "Vichy cant send lend lease"
+	}
+}
+
+techstealing = {
+	name = "Tech Stealing"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_generic_research"
+	default = {
+		name = banned
+		text = "Banned"
+		desc = "No tech stealing operations"
+	}
+#	option = {
+#		name = onehundred
+#		text = "100%"
+#		desc = "Only tech steal 100%'s"
+#	}
+}
+
+#max_submarine_tech = {
+#	name = "Max Submarine Tech"
+#	group = "Hirohito Rules"
+#	icon = "GFX_decision_generic_naval"
+#	option = {
+#		name = sub2
+#		text = "1936"
+#		desc = "Submarine 3 and Snorkel 1 banned"
+#	}
+#	default = {
+#		name = sub3
+#		text = "1940"
+#		desc = "Submarine 3 and Snorkel 1 allowed"
+#	}
+#}
+
+
+tradebacks = {
+	name = "Tradeback Idea"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_gre_paying_ifc_debt"
+	default = {
+		name = off
+		text = "Off"
+		desc = "No tradeback idea"
+	}
+#	option = {
+#		name = on
+#		text = "On"
+#		desc = "Everyone has a tradeback idea that givens -100% missing resource penalty until September 1939"
+#	}
+}
+
+
+vichy_france = {
+	name = "Vichy France"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_generic_prepare_civil_war"
+	default = {
+		name = banned
+		text = "Banned"
+		desc = "Germany ban Vichy"
+	}
+}
+france_teleport_to_africa_after_fall_of_paris = {
+	name = "Teleport to Africa"
+	group = "Hirohito Rules"
+	icon = "GFX_decision_generic_prepare_civil_war"
+	default = {
+		name = allowed
+		text = "allowed"
+		desc = "French troops teleport to africa after fall of Paris"
+	}
+}

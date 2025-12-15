@@ -1,0 +1,35 @@
+
+state={
+	id=451
+	name="STATE_451"
+	manpower = 45628
+	
+	state_category = wasteland
+resources={
+		oil=10
+	}
+	history={	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = ITA
+		
+		victory_points = {
+			1130 20
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 4
+			1130 = {
+				naval_base = 10
+			}
+		}
+		 
+		add_dynamic_modifier = {
+			modifier = african_fight days = 2920 
+		}
+	}
+
+	provinces={
+		1130 1204 4136 4151 7082 9992 10120 12094 
+	}
+
+	local_supplies=4.0 
+}

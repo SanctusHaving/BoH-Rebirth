@@ -1,0 +1,823 @@
+
+
+
+#Important to put HIGHEST first
+GER_mefo_bills_level_up = {
+	if = {
+		limit = { has_idea = GER_mefo_bills_17 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_17
+			add_idea = GER_mefo_bills_18
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_16 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_16
+			add_idea = GER_mefo_bills_17
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_15 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_15
+			add_idea = GER_mefo_bills_16
+		}		
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_14 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_14
+			add_idea = GER_mefo_bills_15
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_13 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_13
+			add_idea = GER_mefo_bills_14
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_12 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_12
+			add_idea = GER_mefo_bills_13
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_11 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_11
+			add_idea = GER_mefo_bills_12
+		}		
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_10 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_10
+			add_idea = GER_mefo_bills_11
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_9 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_9
+			add_idea = GER_mefo_bills_10
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_8 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_8
+			add_idea = GER_mefo_bills_9
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_7 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_7
+			add_idea = GER_mefo_bills_8
+		}		
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_6 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_6
+			add_idea = GER_mefo_bills_7
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_5 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_5
+			add_idea = GER_mefo_bills_6
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_4 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_4
+			add_idea = GER_mefo_bills_5
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_3 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_3
+			add_idea = GER_mefo_bills_4
+		}		
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_2 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_2
+			add_idea = GER_mefo_bills_3
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_1 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_1
+			add_idea = GER_mefo_bills_2
+		}
+	}
+}
+
+#Important to put HIGHEST first
+GER_remove_mefo_bills = {
+	if = {
+		limit = { has_idea = GER_mefo_bills_1 }
+		remove_ideas = GER_mefo_bills_1
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_2 }
+		remove_ideas = GER_mefo_bills_2
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_3 }
+		remove_ideas = GER_mefo_bills_3
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_4 }
+		remove_ideas = GER_mefo_bills_4
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_5 }
+		remove_ideas = GER_mefo_bills_5
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_6 }
+		remove_ideas = GER_mefo_bills_6
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_7 }
+		remove_ideas = GER_mefo_bills_7
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_8 }
+		remove_ideas = GER_mefo_bills_8
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_9 }
+		remove_ideas = GER_mefo_bills_9
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_10 }
+		remove_ideas = GER_mefo_bills_10
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_11 }
+		remove_ideas = GER_mefo_bills_11
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_12 }
+		remove_ideas = GER_mefo_bills_12
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_13 }
+		remove_ideas = GER_mefo_bills_13
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_14 }
+		remove_ideas = GER_mefo_bills_14
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_15 }
+		remove_ideas = GER_mefo_bills_15
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_16 }
+		remove_ideas = GER_mefo_bills_16
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_17 }
+		remove_ideas = GER_mefo_bills_17
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_18 }
+		remove_ideas = GER_mefo_bills_18
+	}
+}
+
+# Like the level up effect except it runs in reverse
+# For use when annexing the gold reserves of Austria, Czechoslovakia and Yugoslavia
+
+GER_mefo_bills_level_down = {
+	if = {
+		limit = { has_idea = GER_mefo_bills_2 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_2
+			add_idea = GER_mefo_bills_1
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_3 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_3
+			add_idea = GER_mefo_bills_2
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_4 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_4
+			add_idea = GER_mefo_bills_3
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_5 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_5
+			add_idea = GER_mefo_bills_4
+		}		
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_6 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_6
+			add_idea = GER_mefo_bills_5
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_7 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_7
+			add_idea = GER_mefo_bills_6
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_8 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_8
+			add_idea = GER_mefo_bills_7
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_9 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_9
+			add_idea = GER_mefo_bills_8
+		}		
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_10 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_10
+			add_idea = GER_mefo_bills_9
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_11 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_11
+			add_idea = GER_mefo_bills_10
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_12 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_12
+			add_idea = GER_mefo_bills_11
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_13 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_13
+			add_idea = GER_mefo_bills_12
+		}		
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_14 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_14
+			add_idea = GER_mefo_bills_13
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_15 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_15
+			add_idea = GER_mefo_bills_14
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_16 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_16
+			add_idea = GER_mefo_bills_15
+		}
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_17 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_17
+			add_idea = GER_mefo_bills_16
+		}		
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_18 }
+		swap_ideas = {
+			remove_idea = GER_mefo_bills_18
+			add_idea = GER_mefo_bills_17
+		}
+	}
+}
+
+
+
+MR_pact_transfer_state_effect = {
+	if = {
+		limit = {
+			96 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 96
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_other_country = {
+						is_in_faction_with = SOU
+						has_country_flag = BLT_soviets_said_yes_to_belarus_flag
+					}
+				}
+			}
+			SOU = { transfer_state = 96 }
+		}
+		else = {
+			random_other_country = {
+				limit = {
+					is_in_faction_with = SOU
+					OR = {
+						has_cosmetic_tag = LIT_belarus
+						has_cosmetic_tag = LAT_belarus
+						has_cosmetic_tag = EST_belarus
+						has_cosmetic_tag = BAL_UNIFIED
+					}
+				}
+				transfer_state = 96
+			}
+		}
+	}
+	if = {
+		limit = {
+			95 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 95
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_other_country = {
+						is_in_faction_with = SOU
+						has_country_flag = BLT_soviets_said_yes_to_belarus_flag
+					}
+				}
+			}
+			SOU = { transfer_state = 95 }
+		}
+		else = {
+			random_other_country = {
+				limit = {
+					is_in_faction_with = SOU
+					OR = {
+						has_cosmetic_tag = LIT_belarus
+						has_cosmetic_tag = LAT_belarus
+						has_cosmetic_tag = EST_belarus
+						has_cosmetic_tag = BAL_UNIFIED
+					}
+				}
+				transfer_state = 95
+			}
+		}
+	}
+	if = {
+		limit = {
+			94 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 94
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_other_country = {
+						is_in_faction_with = SOU
+						has_country_flag = BLT_soviets_said_yes_to_belarus_flag
+					}
+				}
+			}
+			SOU = { transfer_state = 94 }
+		}
+		else = {
+			random_other_country = {
+				limit = {
+					is_in_faction_with = SOU
+					OR = {
+						has_cosmetic_tag = LIT_belarus
+						has_cosmetic_tag = LAT_belarus
+						has_cosmetic_tag = EST_belarus
+						has_cosmetic_tag = BAL_UNIFIED
+					}
+				}
+				transfer_state = 94
+			}
+		}
+	}
+	if = {
+		limit = {
+			93 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 93
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 93 }
+	}
+	if = {
+		limit = {
+			91 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 91
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 91 }
+	}
+	if = {
+		limit = {
+			97 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 97
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_other_country = {
+						is_in_faction_with = SOU
+						has_country_flag = BLT_soviets_said_yes_to_belarus_flag
+					}
+				}
+			}
+			SOU = { transfer_state = 97 }
+		}
+		else = {
+			random_other_country = {
+				limit = {
+					is_in_faction_with = SOU
+					OR = {
+						has_cosmetic_tag = LIT_belarus
+						has_cosmetic_tag = LAT_belarus
+						has_cosmetic_tag = EST_belarus
+						has_cosmetic_tag = BAL_UNIFIED
+					}
+				}
+				transfer_state = 97
+				97 = {
+					add_core_of = PREV
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			89 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 89
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 89 }
+	}
+	if = {
+		limit = {
+			784 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 784
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_global_flag = LIT_gets_vilnius
+					LIT = { controls_state = 784 }
+					LIT = { is_in_faction_with = SOU }
+				}
+				LIT = { exists = yes }
+			}
+			LIT = { transfer_state = 784 }
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_other_country = {
+						is_in_faction_with = SOU
+						has_country_flag = BLT_soviets_said_yes_to_belarus_flag
+					}
+				}
+			}
+			SOU = { transfer_state = 784 }
+		}
+		else = {
+			random_other_country = {
+				limit = {
+					is_in_faction_with = SOU
+					OR = {
+						has_cosmetic_tag = LIT_belarus
+						has_cosmetic_tag = LAT_belarus
+						has_cosmetic_tag = EST_belarus
+						has_cosmetic_tag = BAL_UNIFIED
+					}
+				}
+				transfer_state = 784
+			}
+		}
+	}
+}
+
+MR_pact_transfer_faction_state_effect = {
+	if = {
+		limit = {
+			96 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 96
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 96 }
+	}
+	if = {
+		limit = {
+			95 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 95
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 95 }
+	}
+	if = {
+		limit = {
+			94 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 94
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 94 }
+	}
+	if = {
+		limit = {
+			93 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 93
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 93 }
+	}
+	if = {
+		limit = {
+			91 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 91
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 91 }
+	}
+	if = {
+		limit = {
+			97 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 97
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 97 }
+	}
+	if = {
+		limit = {
+			89 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = {
+						controls_state = 89
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		SOU = { transfer_state = 89 }
+	}
+	if = {
+		limit = {
+			784 = {
+				OR = {
+					is_controlled_by = ROOT
+					any_other_country = { 
+						controls_state = 784
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_global_flag = LIT_gets_vilnius
+					LIT = { controls_state = 784 }
+				}
+				LIT = { exists = yes }
+			}
+			LIT = { transfer_state = 784 }
+		}
+		else = {
+			SOU = { transfer_state = 784 }
+		}
+	}
+}
+
+# sisikal
+
+GER_barbarossa = {
+	SOV = { complete_national_focus = SOV_desperate_measures }
+	SOV = {activate_mission = RED_ARMY_1_DEC }
+	unlock_decision_category_tooltip = folkssturm				
+	GER = { add_timed_idea = { idea = GER_barbarossa days = 180 } activate_mission = GER_barbarossa_mission }
+	HUN = { add_timed_idea = { idea = GER_barbarossa days = 180 } activate_mission = GER_barbarossa_mission }
+	ROM = { add_timed_idea = { idea = GER_barbarossa days = 180 } activate_mission = GER_barbarossa_mission }
+	SPR = { add_timed_idea = { idea = GER_barbarossa days = 180 } activate_mission = GER_barbarossa_mission }
+	BUL = { add_timed_idea = { idea = GER_barbarossa days = 180 } activate_mission = GER_barbarossa_mission }
+	FIN = { add_timed_idea = { idea = GER_barbarossa days = 180 } activate_mission = GER_barbarossa_mission }
+			
+	GER = { declare_war_on = { target = SOV type = take_state_focus }  }
+	ROM = { declare_war_on = { target = SOV type = take_state_focus }  }
+	HUN = { declare_war_on = { target = SOV type = take_state_focus }  }
+	BUL = { declare_war_on = { target = SOV type = take_state_focus }  }
+	hidden_effect = {
+	97 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	94 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	931 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	93 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	91 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	89 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	80 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	78 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	766 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	192 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	834 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	198 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	199 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	201 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	203 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	197 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	226 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	194 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	95 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	204 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	206 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	96 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	784 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	11 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	814 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	815 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	189 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	190 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	809 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	207 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	808 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	202 = { add_dynamic_modifier = { modifier = east_front_planning_start scope = GER days = 180 }	add_dynamic_modifier = { modifier = east_front_planning_start scope = ROM days = 180} }
+	}
+	97 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	94 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	931 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	93 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	91 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	89 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	80 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	78 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	766 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	192 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	834 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	198 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	199 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	201 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	203 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	197 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	226 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	194 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	95 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	204 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	206 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	96 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	784 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	11 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	814 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	815 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	189 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	190 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	809 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	207 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	808 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	202 = { add_dynamic_modifier = { modifier = east_front_planning_start4 scope = SOV  days = 360 }	  }
+	
+	766 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	78 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	80 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	79 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	46 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	89 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	91 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	73 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	88 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	92 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	90 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	10 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	87 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	98 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	5 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	763 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	188 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	85 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	807 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	86 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	67 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	762 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	71 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	76 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	664 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	43 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	154 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	84 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	77 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	834 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	192 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+	97 = { add_dynamic_modifier = { modifier = east_front_planning_start3 scope = SOV  days = 500 }	  }
+		
+}

@@ -1,0 +1,28 @@
+
+state={
+	id=814
+	name="STATE_814"
+
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = LIT
+		victory_points = {
+			11312 1 #Marijampole
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 4
+
+		}
+		add_core_of = LIT
+
+	}
+
+	provinces={
+		3272 6281 6407 11312 
+	}
+	manpower=219740
+	buildings_max_level_factor=1.000
+	state_category=town
+}

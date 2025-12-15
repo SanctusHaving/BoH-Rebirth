@@ -1,0 +1,25 @@
+
+state={
+	id=153
+	name="STATE_153"
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = AUS
+		victory_points = {
+			673 5 
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			air_base = 3
+		}
+		add_core_of = AUS
+		
+	}
+	provinces={
+		668 671 673 3675 6673 9633 9636 11618 11634 
+	}
+	manpower=1500986
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+	local_supplies=12.000
+}

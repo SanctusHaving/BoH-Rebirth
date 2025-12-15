@@ -1,0 +1,30 @@
+
+state={
+	id=244
+	name="STATE_244" # Volkhov
+	manpower = 195325
+	
+	state_category = rural
+
+	history={	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV
+		buildings = {
+			air_base = 4
+			infrastructure = 3 #was: 5
+			9197 ={
+				naval_base = 1
+				
+			}
+		}
+		add_core_of = SOV add_core_of = WST
+		victory_points = {
+			9197 1
+		}
+	}
+
+	provinces={
+		70 3072 3110 6035 6095 9164 9197 11174 
+	}
+
+	local_supplies=0.0 
+}

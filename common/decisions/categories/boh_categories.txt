@@ -1,0 +1,54 @@
+ENG_assume_control_category = {
+	
+	icon = generic_fascism
+	
+	priority = 90
+	
+	allowed = {
+		original_tag = ENG
+	}
+}
+
+GER_assume_control_category = {
+	
+	icon = generic_fascism
+	
+	priority = 90
+	
+	allowed = {
+		original_tag = GER
+	}
+}
+
+CAN_assume_control_category = {
+	
+	icon = generic_fascism
+	
+	priority = 90
+	
+	allowed = {
+		original_tag = CAN
+	}
+}
+
+AST_assume_control_category = {
+	
+	icon = generic_fascism
+	
+	priority = 90
+	
+	allowed = {
+		original_tag = AST
+	}
+}
+
+USA_assume_control_category = {
+	
+	icon = generic_fascism
+	
+	priority = 90
+	
+	allowed = {
+		original_tag = USA
+	}
+}

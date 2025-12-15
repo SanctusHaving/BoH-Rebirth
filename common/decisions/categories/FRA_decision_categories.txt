@@ -1,0 +1,27 @@
+################
+##### FRA ######
+################
+
+FRA_TP_TO_ALG_MAIN = {
+
+priority = 100
+	  allowed = {
+	  	original_tag = FRA 
+                 }
+
+        visible = {
+		
+	original_tag = FRA 
+      
+                  }
+}
+
+FRA_industry_evacuation = {
+        allowed = {
+                original_tag = FRA
+        }
+        visible = {
+                has_war_with = ITA
+        }
+}
+

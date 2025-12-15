@@ -1,0 +1,42 @@
+
+state = {
+	id = 192
+	name = "STATE_192"
+	manpower = 1286238 #1 8th removed due to Balta-Tiraspol
+	
+	state_category = city
+
+	history = {	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV
+		victory_points = {
+			11670 10 
+		}
+		buildings = {
+			infrastructure = 3 #was: 5
+			industrial_complex = 1
+			air_base = 6
+			11670 ={
+				naval_base = 3
+				coastal_bunker = 1
+				bunker = 5
+			}
+			13382 = {
+				coastal_bunker = 1
+				bunker = 5
+			}
+		}
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 2
+			}
+		}
+	}
+
+	provinces = { 13382 13383 13384
+		  3575 3738 9698 9714 11670 11703 
+	}
+
+	local_supplies = 6.0 
+}

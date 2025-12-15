@@ -1,0 +1,31 @@
+characters={
+	
+	WST_Vive_La_Hirohito={
+		name=Vive_La_Hirohito
+		portraits={
+			civilian={
+				large="gfx/leaders/WST/Portrait_Vive_La_Hirohito.dds "
+			}
+		}
+		country_leader={
+			ideology=liberalism
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=despotism
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=conservatism
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology= neutrality
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	}

@@ -1,0 +1,39 @@
+state=
+{
+	id=101
+	name="STATE_101"
+	manpower = 18000
+	
+	state_category = wasteland
+	
+	history= {
+			add_dynamic_modifier = {
+			modifier = banned_ivasions scope = ENG
+		}
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = USA
+		}
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = CAN
+		}
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = RAJ
+		}
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = AST
+		}
+		owner = ENG
+		buildings = {
+			infrastructure = 3
+			12512 ={
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+	}
+	provinces=
+	{
+10245 10636 12512 13058 13066 	}
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,56 @@
+ideas = {
+
+    country = {
+
+        SPR_national_disputes = {
+            name = SPR_national_disputes
+            icon = 
+			allowed = {
+				original_tag = SPR
+			}
+
+			removal_cost = -1
+
+			picture = sov_red_army_xment
+
+			modifier = {
+                stability_factor = -0.15
+                political_power_cost = 0.2
+			}
+        }
+
+        SPR_political_violence = {
+            name = SPR_political_violence
+            icon = 
+			allowed = {
+				original_tag = SPR
+			}
+
+			removal_cost = -1
+
+			picture = sov_red_army_xment
+
+			modifier = {
+                political_power_cost = 0.1
+                disabled_ideas = 1
+			}
+        }
+
+        SPR_partisanship = {
+            name = SPR_partisanship
+            icon = generic_oppression
+			allowed = {
+				original_tag = SPR
+			}
+
+			removal_cost = -1
+
+			picture = sov_red_army_xment
+
+			modifier = {
+                stability_factor = -0.2
+                war_support_factor = -0.15
+			}
+        }
+    }
+}

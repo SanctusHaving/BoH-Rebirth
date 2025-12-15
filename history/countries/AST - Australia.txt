@@ -1,0 +1,190 @@
+﻿capital = 285
+add_command_power = 200
+add_offsite_building = { type = industrial_complex level = 10 }
+send_embargo = SOV
+add_ideas = AST_homeland_defense
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+
+add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 1
+			bonus = 3.0
+			category = category_modern_tank
+		}
+		add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 2
+			bonus = 3.0
+			category = nuclear2
+		}
+oob = "AST_1936"
+set_stability = 0.8
+set_war_support = 0.3
+# Starting tech
+set_technology = {
+	air_base_construction = 1
+	bunker_construction = 1
+	coastal_bunker_construction = 1
+	anti_air_construction = 1
+	naval_base_construction = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	boh_tank_radio_1 = 1
+		boh_tank_base_modules = 1
+		boh_tank_base_guns = 1
+		boh_tank_heavy_guns_1 = 1
+		boh_tank_medium_guns_1 = 1
+		boh_anti_air_gun_1 = 1
+		boh_basic_light_cannons = 1
+		
+		basic_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		basic_medium_tank_chassis = 1
+		motorised_infantry = 1
+	  
+	basic_train = 1
+	trench_warfare = 1
+	fuel_silos = 1
+shocktroops = 1
+	fleet_in_being = 1
+}
+
+
+	set_technology = {
+		gwtank_chassis = 1
+	}
+
+
+		create_equipment_variant = {
+		name = "Ch1"
+		type = heavy_tank_chassis_0
+		parent_version = 0
+		modules = {
+							main_armament_slot = tank_heavy_cannon
+							turret_type_slot = tank_heavy_two_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 4
+						}
+		icon = "GFX_AST_basic_heavy_tank_medium"
+	}
+
+
+	set_technology = {
+
+		early_ship_hull_light = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_submarine = 1
+		basic_battery = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+		basic_cruiser_armor_scheme = 1
+		mtg_transport = 1
+	}
+
+
+
+
+		set_air_oob = "AST_1936_air_bba"
+	
+			set_technology = {	
+			early_fighter = 1
+			
+			CAS1 = 1
+			 
+			
+			early_bomber = 1
+			
+			tactical_bomber1 = 1
+			
+		}
+			
+			
+		
+
+
+
+recruit_character = AST_john_curtin
+recruit_character = AST_eric_campbell
+recruit_character = AST_richard_dixon
+recruit_character = AST_earle_page
+recruit_character = AST_rod_hull
+recruit_character = AST_leslie_morshead
+recruit_character = AST_thomas_blamey
+recruit_character = AST_henry_wynter
+recruit_character = AST_alan_vasey
+recruit_character = AST_horace_robertson
+recruit_character = AST_john_northcott
+recruit_character = AST_harold_farncomb
+recruit_character = AST_victor_crutchley
+recruit_character = AST_clive_caldwell
+recruit_character = AST_sydney_rowell
+recruit_character = AST_richard_williams
+recruit_character = AST_ragnar_colvin
+recruit_character = AST_norman_makin
+recruit_character = AST_james_fairbairn
+recruit_character = AST_john_collins
+recruit_character = AST_arthur_allen
+recruit_character = AST_vernon_sturdee
+recruit_character = AST_jack_crace
+recruit_character = AST_cederic_hicks
+recruit_character = AST_charles_burnett
+recruit_character = AST_edmund_herring
+recruit_character = AST_arthur_drakeford
+recruit_character = AST_john_lavarack
+#recruit_character = AST_robert_g_menzies
+#recruit_character = AST_ben_chifley
+#recruit_character = AST_frank_forde
+recruit_character = AST_alexander_hore_ruthven
+recruit_character = AST_jack_beasley
+
+recruit_character = AST_herbert_v_evatt
+
+#recruit_character = AST_arthur_calwell
+
+	recruit_character = AST_iven_mackay #Empty char can become unit leader via FT
+
+
+
+
+	add_timed_idea = {idea = starting_production days = 10}
+	add_ideas = AST_great_depression_1
+	add_to_tech_sharing_group = commonwealth_research
+	add_ideas = no_refineries
+
+
+
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1934.9.15"
+	election_frequency = 36
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic = 98
+	communism = 2
+}
+
+set_convoys = 100
+set_research_slots = 3

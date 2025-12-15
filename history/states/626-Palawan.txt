@@ -1,0 +1,25 @@
+ state=
+{
+	id=626
+	name="STATE_626"
+	manpower = 83041
+	
+	state_category = rural
+	
+	history=
+{ 1936.1.1.13 = { owner = WST add_core_of = WST } 1936.1.1.14 = { owner = USA   }	add_dynamic_modifier = { modifier = south_east_asian_jungles }
+		owner = USA
+		buildings = {
+			infrastructure = 3
+			7419 = {
+				naval_base = 1
+			}
+		}
+		 
+	}
+	provinces={
+		4429 7419 10145 
+	}
+
+	local_supplies=0.0 
+}

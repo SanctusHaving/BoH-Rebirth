@@ -1,0 +1,39 @@
+state={
+	id=724
+	name="STATE_724"
+	manpower = 2041700
+	
+	state_category = rural
+	
+	resources={
+		rubber=80 # was: 40
+	}
+
+
+history={ 1936.1.1.13 = { owner = WST add_core_of = WST } 1936.1.1.14 = { owner = JAP   }	add_dynamic_modifier = { modifier = south_east_asian_jungles }
+		owner = JAP
+		buildings = {
+			infrastructure = 3
+			12230 ={
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			7236 1 
+		}
+		 
+	}
+	
+	provinces={
+		1279 1281 1308 1337 1366 1394 4297 4312 4371 4388 4392 7236 10156 10158 12122 12131 12201 12220 12230 12286 13282 13283 13284 13285 13286 13287
+13288
+13289
+13290
+13291
+13292
+
+
+	} 
+
+	local_supplies=0.0 
+}

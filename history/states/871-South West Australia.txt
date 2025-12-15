@@ -1,0 +1,33 @@
+
+state={
+	id=871
+	name="STATE_871"
+	resources={
+		tungsten = 15
+		steel = 40
+	}
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = AST add_core_of = AST }
+		buildings = {
+			infrastructure = 3
+
+		}
+		owner = AST
+		add_core_of = AST
+
+	}
+
+	provinces={
+		4500 4546 7592 7649 13575 13576 13577 13578 13579 13580 13582 13583 13584 13585 13586 13587 13588 13590 13591 13593 13594 13595 13596 13597 13598 13599 13600 13601 13602 13604 13605 13606 13609 
+	}
+	manpower=50000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

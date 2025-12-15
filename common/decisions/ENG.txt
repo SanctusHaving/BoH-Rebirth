@@ -1,0 +1,78 @@
+
+	British_leaders = {
+	chamberlain = {
+
+	  allowed = {
+			#date > 1937.05.17
+            tag = ENG
+       }
+
+      visible = {
+			tag = ENG     	
+       }
+		available = {
+		
+		date > 1937.05.17
+	     
+        }
+
+     
+
+		days_mission_timeout = 533
+		fire_only_once = yes
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		
+		create_country_leader = {
+        	name = "Neville Chamberlain"
+        	desc = "POLITICS_NEVILLE_CHAMBERLAIN_DESC"
+			picture = GFX_portrait_Neville_Chamberlain
+        	expire = "1965.1.1"
+        	ideology = conservatism
+        	traits = {
+        		chamberlain_appeaser rearmer
+        	}
+		}
+		}
+
+	}
+	
+	churchill = {
+
+	  allowed = {
+			#date > 1940.05.09
+            tag = ENG
+        }
+
+       visible = {
+			tag = ENG
+        }
+		available = {
+		date > 1940.05.09
+        }
+
+		days_mission_timeout = 1620
+		fire_only_once = yes
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		
+		create_country_leader = {
+			name = "Winston Churchill"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = GFX_portrait_Winston_Churchill
+			expire = "1965.1.1"
+			ideology = conservatism
+			traits = {
+				british_bulldog
+			}
+		}
+		}
+
+	}
+}

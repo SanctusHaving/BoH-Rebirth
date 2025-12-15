@@ -1,0 +1,30 @@
+
+state={
+	id=220
+	name="STATE_220"
+	manpower = 1680086
+	state_category = city
+	
+	history={	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV
+		victory_points = {
+			3580 30
+		}
+		buildings = {
+			infrastructure = 3 #was: 5
+			air_base = 4
+			industrial_complex = 4
+			arms_factory = 1
+			3580 = { bunker = 10 }
+			9260 = { bunker = 10 }
+			11244 = { bunker = 10 }
+		}
+		add_core_of = SOV add_core_of = WST
+	}
+
+	provinces={
+		457 558 580 3554 3580 6254 6304 6543 6603 9260 9542 9579 11244 11526 
+	}
+
+	local_supplies=0.0 
+}

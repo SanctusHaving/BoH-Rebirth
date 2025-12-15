@@ -1,0 +1,36 @@
+capital = 272
+send_embargo = SOV
+send_embargo = GER
+send_embargo = ROM
+send_embargo = ITA
+send_embargo = BUL
+send_embargo = HUN
+		add_offsite_building = { type = dockyard level = 1 }
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+set_politics = {
+	ruling_party = democratic
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 100
+}
+add_ideas = {
+ai_limiter
+}
+set_convoys = 0
+		create_country_leader = {
+			name = "Pierre-FCEnçois Boisson"
+
+			picture = "gfx/leaders/FCE/Portrait_Fernand_Bouisson.dds"
+			expire = "1965.1.1"
+			ideology = conservatism
+		}
+
+set_research_slots = 3
+set_stability = 0.5
+add_command_power = 20

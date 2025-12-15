@@ -1,0 +1,649 @@
+recommended_aircraft = {
+	recommended_fighter = yes 
+#	recommended_heavy_fighter = yes 
+#	recommended_naval_bomber = yes 
+#	recommended_maritime_patrol = yes 
+#	recommanded_medium_bomber = yes
+#	recommended_strat_bomber = yes 
+	recommended_CAS = yes
+}
+GER_relocate_industry_in_appropriate_state_effect = {
+	if = {
+		limit = {
+			OR = {
+				has_state_flag = GER_civs_removed_flag
+				has_state_flag = GER_mils_removed_flag
+			}
+		}
+		ROOT = {
+			if = { #Prio the Urals
+				limit = {
+					any_controlled_state = {
+						GER_is_industrial_relocation_destiny_state = yes
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+				}
+				random_controlled_state = {
+					limit = {
+						GER_is_industrial_relocation_destiny_state = yes
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					#FIRST FACTORY - Prio Mil
+					if = {
+						limit = {
+							FROM = { has_state_flag = GER_mils_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_mils_removed_flag value = -1 } }
+						SOV_damage_relocated_military_factories_effect = yes
+					}
+					else_if = {
+						limit = {
+							FROM = { has_state_flag = GER_civs_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_civs_removed_flag value = -1 } }
+						SOV_damage_relocated_civilian_factories_effect = yes
+					}
+					#SECOND FACTORY - Prio Civ
+					if = {
+						limit = {
+							FROM = { has_state_flag = GER_civs_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_civs_removed_flag value = -1 } }
+						SOV_damage_relocated_civilian_factories_effect = yes
+					}
+					else_if = {
+						limit = {
+							FROM = { has_state_flag = GER_mils_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_mils_removed_flag value = -1 } }
+						SOV_damage_relocated_military_factories_effect = yes
+					}
+				}
+			}
+			else_if = { #A bunch of historical fallbacks
+				limit = {
+					any_controlled_state = {
+						SOV_is_industrial_relocation_destiny_fallback_state = yes
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+				}
+				random_controlled_state = {
+					limit = {
+						SOV_is_industrial_relocation_destiny_fallback_state = yes
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					#FIRST FACTORY
+					if = {
+						limit = {
+							FROM = { has_state_flag = GER_mils_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_mils_removed_flag value = -1 } }
+						SOV_damage_relocated_military_factories_effect = yes
+					}
+					else_if = {
+						limit = {
+							FROM = { has_state_flag = GER_civs_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_civs_removed_flag value = -1 } }
+						SOV_damage_relocated_civilian_factories_effect = yes
+					}
+					#SECOND FACTORY
+					if = {
+						limit = {
+							FROM = { has_state_flag = GER_mils_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_mils_removed_flag value = -1 } }
+						SOV_damage_relocated_military_factories_effect = yes
+					}
+					else_if = {
+						limit = {
+							FROM = { has_state_flag = GER_civs_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_civs_removed_flag value = -1 } }
+						SOV_damage_relocated_civilian_factories_effect = yes
+					}
+				}
+			}
+			else_if = { #what the hell man? Your country is in flames you know?
+				limit = {
+					any_controlled_state = {
+						SOV_is_industrial_relocation_destiny_state = no
+						SOV_is_industrial_relocation_destiny_fallback_state = no
+						is_on_continent = asia
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+				}
+				random_controlled_state = {
+					limit = {
+						SOV_is_industrial_relocation_destiny_state = no
+						SOV_is_industrial_relocation_destiny_fallback_state = no
+						is_on_continent = asia
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					#FIRST FACTORY
+					if = {
+						limit = {
+							FROM = { has_state_flag = GER_mils_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_mils_removed_flag value = -1 } }
+						SOV_damage_relocated_military_factories_effect = yes
+					}
+					else_if = {
+						limit = {
+							FROM = { has_state_flag = GER_civs_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_civs_removed_flag value = -1 } }
+						SOV_damage_relocated_civilian_factories_effect = yes
+					}
+					#SECOND FACTORY
+					if = {
+						limit = {
+							FROM = { has_state_flag = GER_mils_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_mils_removed_flag value = -1 } }
+						SOV_damage_relocated_military_factories_effect = yes
+					}
+					else_if = {
+						limit = {
+							FROM = { has_state_flag = GER_civs_removed_flag }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+						FROM = { modify_state_flag = { flag = GER_civs_removed_flag value = -1 } }
+						SOV_damage_relocated_civilian_factories_effect = yes
+					}
+				}
+			}
+		}
+	}
+}
+
+allies_controls_libya_ita = {
+
+		ITA = { add_timed_idea = { idea = italy_lost_libya_ita_debuff days = 365} }
+		GER = { add_timed_idea = { idea = italy_lost_libya_ger_debuff days = 365} }
+	
+}
+recommended_fighter = {
+
+			create_equipment_variant = {
+				name = "Improved Light Fighter" 
+				type = small_plane_airframe_2
+				modules = {
+					fixed_main_weapon_slot = aircraft_cannon_1_2x
+					fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_2x
+					fixed_auxiliary_weapon_slot_2 = aircraft_cannon_1_2x
+					engine_type_slot = engine_3_2x
+					special_type_slot_1 = drop_tanks
+					special_type_slot_2 = armor_plate_small		
+					special_type_slot_3 = armor_plate_small		
+				}
+		}			
+	
+			
+}
+recommended_CAS = {
+
+			create_equipment_variant = {
+				name = "Improved CAS" 
+				type = small_plane_cas_airframe_2
+				modules = {
+					fixed_main_weapon_slot = tank_buster_1
+					fixed_auxiliary_weapon_slot_1 = bomb_locks
+					fixed_auxiliary_weapon_slot_2 = bomb_locks
+					engine_type_slot = engine_3_2x
+					special_type_slot_1 = drop_tanks
+					special_type_slot_2 = armor_plate_small		
+					special_type_slot_3 = dive_brakes_small		
+				}
+		}			
+	
+			
+}
+	heavy_basic_tank = {
+
+		create_equipment_variant = {
+			type = heavy_tank_chassis_1
+			 
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_heavy_cannon
+				turret_type_slot = tank_heavy_two_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_riveted_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+				special_type_slot_2 = secondary_turret_small_cannon
+				special_type_slot_3 = additional_machine_guns
+				special_type_slot_4 = auto_loader
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 9
+				tank_nsb_armor_upgrade = 0
+			}
+		}		
+	}
+	medium_basic_tank = {
+
+		create_equipment_variant = {
+						type = medium_tank_chassis_1
+						 
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_medium_cannon
+							turret_type_slot = tank_medium_two_man_tank_turret
+							suspension_type_slot = tank_bogie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = smoke_launchers
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 9
+							tank_nsb_armor_upgrade = 0
+						}
+		}
+			
+}
+	heavy_improved_tank = {
+
+			create_equipment_variant = {
+						type = heavy_tank_chassis_2
+						
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_heavy_cannon
+							turret_type_slot = tank_heavy_two_man_tank_turret
+							suspension_type_slot = tank_bogie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = auto_loader
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 9
+							tank_nsb_armor_upgrade = 0
+						}
+		}			
+	}
+	medium_improved_tank = {
+		create_equipment_variant = {
+						type = medium_tank_chassis_2
+						 
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_medium_cannon
+							turret_type_slot = tank_medium_two_man_tank_turret
+							suspension_type_slot = tank_bogie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = smoke_launchers
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 9
+							tank_nsb_armor_upgrade = 0
+						}
+		}
+			
+}
+	heavy_advanced_tank = {
+
+	create_equipment_variant = {
+						type = heavy_tank_chassis_3
+						 
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_heavy_cannon
+							turret_type_slot = tank_heavy_three_man_tank_turret
+							suspension_type_slot = tank_bogie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 9
+							tank_nsb_armor_upgrade = 0
+						}
+						
+					}		
+	}
+	medium_advanced_tank = {
+		create_equipment_variant = {
+						type = medium_tank_chassis_3
+						 
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_high_velocity_cannon_2
+							turret_type_slot = tank_medium_three_man_tank_turret
+							suspension_type_slot = tank_bogie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = smoke_launchers
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 9
+							tank_nsb_armor_upgrade = 0
+						}
+						
+					}		
+			
+}
+
+	light_improved_tank = {
+
+		create_equipment_variant = {
+			type = light_tank_chassis_2
+			 
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_auto_cannon
+				turret_type_slot = tank_light_three_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_cast_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+				special_type_slot_2 = secondary_turret_small_cannon
+				special_type_slot_3 = additional_machine_guns
+				special_type_slot_4 = auto_loader
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 9
+				tank_nsb_armor_upgrade = 0
+			}
+		}			
+			
+}
+	light_advanced_tank = {
+
+		create_equipment_variant = {
+			type = light_tank_chassis_3
+			 
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_auto_cannon
+				turret_type_slot = tank_light_three_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_cast_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+				special_type_slot_2 = secondary_turret_small_cannon
+				special_type_slot_3 = additional_machine_guns
+				special_type_slot_4 = auto_loader
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 9
+				tank_nsb_armor_upgrade = 0
+			}
+						
+					}					
+}
+	modern_tank = {
+
+	create_equipment_variant = {
+						type = modern_tank_chassis_1
+						 
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_high_velocity_cannon_3
+							turret_type_slot = tank_modern_tank_turret
+							suspension_type_slot = tank_bogie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_3
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = auto_loader
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 11
+							tank_nsb_armor_upgrade = 0
+						}
+						
+					}		
+	
+			
+}
+FRA_prepare_mil = {
+	if = {
+		limit = { OR = { check_variable={ preparedmil > 1 } check_variable={ preparedmil = 1 } } }
+		random_owned_controlled_state={
+			limit={ state = 539 }
+			add_extra_state_shared_building_slots=2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+
+FRA_prepare_civ = {
+	if = {
+		limit = { OR = { check_variable={ preparedmil > 1 } check_variable={ preparedmil = 1 } } }
+		random_owned_controlled_state={
+			limit={ state = 539 }
+			add_extra_state_shared_building_slots=2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+
+
+
+hvspmod_capitulations_on_actions = {
+	if = {
+		limit = {
+			original_tag = POL
+			POL = { has_war_with = GER }
+		}
+
+		SOV = {
+			transfer_state = 784
+			transfer_state = 96
+			transfer_state = 95
+			transfer_state = 94
+			transfer_state = 93
+			transfer_state = 91
+			transfer_state = 89
+			transfer_state = 97
+			transfer_state = 931
+		}
+	}
+	if = {
+		limit = {
+			original_tag = HOL
+			HOL = { has_war_with = GER }
+		}
+
+		GER = {
+			transfer_state = 7
+			transfer_state = 36
+			transfer_state = 35
+		}	
+	}
+	if = {
+		limit = {
+			original_tag = BEL
+			BEL = { has_war_with = GER }
+		}
+
+		GER = {
+			transfer_state = 6
+			transfer_state = 34
+		}	
+	}
+	if = {
+		limit = {
+			original_tag = LUX
+			LUX = { has_war_with = GER }
+		}
+
+		GER = {
+			transfer_state = 8
+		}	
+	}
+	if = {
+		limit = {
+			original_tag = NOR
+			NOR = { has_war_with = GER }
+		}
+
+		GER = {
+			transfer_state = 142
+			transfer_state = 110
+			transfer_state = 143
+			transfer_state = 144
+		}	
+	}
+	if = {
+		limit = {
+			original_tag = DEN
+			DEN = { has_war_with = GER }
+		}
+
+		GER = {
+			transfer_state = 99
+			transfer_state = 37
+		}	
+	}
+	}
+	
+
+	
+fix_east_indies = {
+	#Fix east indies transfer
+	if = {
+		limit = {
+			original_tag = HOL
+			HOL = { has_war_with = GER }
+			NOT = {
+				JAP = {
+					has_war_with = HOL
+				}
+			
+			}
+		}
+		HOL = {
+			transfer_state = 672
+			transfer_state = 334
+			transfer_state = 335
+			transfer_state = 667
+			transfer_state = 673
+			transfer_state = 668
+			transfer_state = 669
+		}
+	}
+}
+

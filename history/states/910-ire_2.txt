@@ -1,0 +1,33 @@
+
+state={
+	id=910
+	name="STATE_910"
+	provinces={
+		303 369 3342 
+	}
+	history={
+		owner = WST
+		victory_points = {
+			285 1 
+		}
+		victory_points = {
+			303 1 
+		}
+		victory_points = {
+			11293 10 
+		}
+		buildings = {
+			infrastructure = 5
+			fuel_silo = 2
+			air_base = 3
+			
+
+		}
+		add_core_of = WST
+
+	}
+	manpower = 1
+	state_category=city
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

@@ -1,0 +1,29 @@
+state = {
+	id = 585
+	name = "STATE_585" #Navoiy
+
+	history = {	add_dynamic_modifier = { modifier = east_front_planning scope = SOV}	1936.1.1.14 = { owner = WST add_core_of = WST }
+		
+		owner = SOV
+		buildings = {
+			infrastructure = 3
+			air_base = 4
+		}
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+		
+		victory_points = {
+			1554 1 
+		}
+		
+	}
+
+	provinces = {
+		1532 1554 4499 7501 7507 10420
+	}
+	manpower = 465174 # 9/10ths of before
+	buildings_max_level_factor = 1.000
+	state_category = rural
+
+	local_supplies = 0.0 
+}

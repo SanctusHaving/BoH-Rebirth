@@ -1,0 +1,29 @@
+
+state={
+	id=241
+	name="STATE_241" # Gomel
+	manpower = 943422
+	
+	state_category = rural
+
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV	
+		victory_points = {
+			9288 10 
+		}
+		buildings = {
+			infrastructure = 3 #was: 5
+			arms_factory = 2
+			industrial_complex = 2
+			air_base = 3
+		}
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+	}
+
+	provinces={
+		289 6233 6344 6354 9247 9288 9342 9371 9396 11230 11271 11355 11383 
+	}
+
+	local_supplies=0.0 
+}

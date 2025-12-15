@@ -1,0 +1,7 @@
+difficulty_settings = {
+	difficulty_setting = {
+		key = "https://discord.gg/RY2bak68VP"
+		modifier = diff_strong_ai_generic
+		countries = { GER }
+		multiplier = 0.0
+	}

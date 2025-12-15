@@ -1,0 +1,12 @@
+to trick you into installing software or revealing personal information. <a href="#" id="proceed-link">Show anyway</a>Harmful content blocked.This content might try to install deceptive apps that pretend to be something else or collect data that may be used to track you. <a href="#" id="proceed-link">Show anyway</a>Potential charges ahead.These charges could be one-time or recurring and may not be obvious. <a href="#" id="proceed-link">Show anyway</a>Show MoreShow LessConnection HelpFix connection errors<p>If you try to visit a website and it doesn’t open, first try to fix the error with these troubleshooting steps:</p>
+    <ol>
+    <li>Check the web address for typos.</li>
+    <li>Make sure your internet connection is working normally.</li>
+    <li>Contact the website owner.</li>
+    </ol>Get help with a specific error message"Your connection is not private" or "<span class="error-code">NET::ERR_CERT_AUTHORITY_INVALID</span>" or "<span class="error-code">ERR_CERT_COMMON_NAME_INVALID</span>" or "<span class="error-code">NET::ERR_CERT_WEAK_SIGNATURE_ALGORITHM</span>" or "SSL certificate error""Connect to network""Your clock is behind" or "Your clock is ahead" or "<span class="error-code">NET::ERR_CERT_DATE_INVALID</span>"<h4>Step 1: Open the page in Incognito mode (computer only)</h4>
+    <p>Open the page you were visiting in an Incognito window.</p>
+    <p>If the page opens, a Opera extension isn't working right. To fix the error, turn off the extension.</p>
+    <h4>Step 2: Update your operating system</h4>
+    <p>Make sure your device is up-to-date.</p>
+    <h4>Step 3: Temporarily turn off your antivirus</h4>
+    <p>You'll see this error if you have antivirus software that provides "HTTPS protection" or "HTTPS scanning." The antivirus is preventing Opera from providi

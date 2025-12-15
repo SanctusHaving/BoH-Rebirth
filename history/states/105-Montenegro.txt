@@ -1,0 +1,46 @@
+
+state={
+	id=105
+	name="STATE_105"
+	resources={
+		chromium=20.000
+		aluminium=60.000
+		
+		tungsten=70 # was: 10
+	
+	}
+
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		victory_points = {
+			9809 3 
+		}
+		victory_points = {
+			9821 1
+		}
+		
+		owner = YUG
+		add_core_of = YUG
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			9809 = {
+				naval_base = 1
+			}
+			9821 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = YUG
+		
+
+	}
+
+	provinces={
+		937 6913 9809 9821 11858 
+	}
+	manpower=895500
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=3.0 
+}

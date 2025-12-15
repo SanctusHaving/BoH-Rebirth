@@ -1,0 +1,46 @@
+﻿focus_tree = {
+	id = wst_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = WST
+		}
+	}
+	default = no
+	
+
+
+focus = {
+		id = wst_torch
+		icon = GFX_focus_SWE_undermine_fascism
+	
+		available = {
+				date > 1942.06.01
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		bypass = {
+		}
+	
+		x = 1
+		y = 1
+		
+		cost = 0
+		
+		
+		completion_reward = {
+		ENG = {
+		    transfer_state = 462
+		    transfer_state = 461
+		}
+		ITA = {
+		    transfer_state = 459
+		    transfer_state = 460
+			transfer_state = 513
+		}
+		}
+	}
+
+	}

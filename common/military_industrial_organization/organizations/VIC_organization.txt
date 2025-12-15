@@ -1,0 +1,91 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+ #################### 
+
+
+VIC_renault_organization = {
+	include = generic_infantry_tank_organization
+	icon = GFX_idea_renault
+	allowed = {	
+	
+			original_tag = VIC
+			
+	}
+
+	
+}
+
+
+#VIC_amx_organization = { # TODO set up correct from focus if needed
+#	include = generic_mobile_tank_organization
+#	icon = GFX_idea_generic_tank_manufacturer_2
+#	allowed = {	
+#		original_tag = VIC 
+#	}
+#}
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################
+
+VIC_somua_organization = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_somua
+	
+	allowed = {	
+
+			original_tag = VIC 
+	}
+}
+
+VIC_mas_organization = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_mas
+	
+	allowed = {	 
+	
+			original_tag = VIC 
+	}
+}
+
+VIC_schneider_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_schneider
+	allowed = {	
+		original_tag = VIC 
+	}
+}

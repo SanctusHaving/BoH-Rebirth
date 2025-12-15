@@ -1,0 +1,23 @@
+
+state={
+	id=866
+	name="STATE_866"
+	impassable = yes
+	history={
+		buildings = {
+			infrastructure = 3
+
+		}
+		owner = CAN
+		add_core_of = CAN
+
+	}
+
+	provinces={
+		761 4753 9740 10621 
+	}
+	manpower=10000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

@@ -1,0 +1,42 @@
+state=
+{
+	id=100
+	name="STATE_100"
+	manpower = 115870
+	
+	state_category = rural
+	
+	
+	history= {
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = ENG
+		}
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = USA
+		}
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = CAN
+		}
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = RAJ
+		}
+		add_dynamic_modifier = {
+			modifier = banned_ivasions scope = AST
+		}
+		owner = ENG
+		victory_points = { 12674 1 }
+		buildings = {
+			infrastructure = 3
+			12674 ={
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+		
+	}
+	provinces=
+	{
+4861 12674 12689 	}
+
+	local_supplies=0.0 
+}

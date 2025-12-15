@@ -1,0 +1,1270 @@
+
+characters = {
+	VIC_placeholder = {
+		name = VIC_placeholder
+		portraits = {
+			civilian = {
+				large = GFX_VIC_placeholder # placeholder
+			}
+		}
+		country_leader = {
+			ideology = democratic
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}
+
+
+characters={
+
+	VIC_philippe_petain={ #Fascist Leader
+		name=VIC_philippe_petain
+		
+		country_leader={
+			ideology=fascism_ideology
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+
+	VIC_jean_de_lattre_de_tassigny={
+		name=FRA_jean_de_lattre_de_tassigny
+		
+		field_marshal={
+			traits = { infantry_officer commando trickster trait_engineer urban_assault_specialist ranger organizer  infantry_leader}
+			skill=8
+			attack_skill=8
+			defense_skill=3
+			planning_skill=4
+			logistics_skill=6
+			legacy_id=2
+		}
+	}
+
+	VIC_alphonse_juin={
+		name=VIC_alphonse_juin
+		
+		field_marshal={
+			traits = { infantry_officer commando trickster trait_engineer urban_assault_specialist ranger organizer  infantry_leader}
+			skill=8
+			attack_skill=8
+			defense_skill=3
+			planning_skill=4
+			logistics_skill=6
+			legacy_id=2
+		}
+	}
+	VIC_maurice_gamelin={
+		name=VIC_maurice_gamelin
+		
+		advisor={
+			slot = army_chief
+			idea_token = maurice_gamelin
+			allowed = {
+				original_tag = VIC
+			}
+			available = {
+				always = no
+			}
+			cost = 100.000
+			traits = {
+				army_chief_offensive_3 army_chief_offensive_2 army_chief_offensive_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+
+		field_marshal={
+			traits={ old_guard inflexible_strategist career_officer defensive_doctrine }
+			skill=2
+			attack_skill=1
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=1
+			legacy_id=4012
+		}
+	}
+
+	VIC_maxime_weygand={
+		name=VIC_maxime_weygand
+		
+		advisor={
+			slot = political_advisor
+			idea_token = maxime_weygand
+			allowed = {
+				original_tag = VIC
+			}
+			available = {
+				always = no
+			}
+			cost = 100.000
+			traits = {
+				army_chief_defensive_3
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		
+		field_marshal={
+			traits={ old_guard inflexible_strategist career_officer defensive_doctrine }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_alphonse_georges={
+		name=VIC_alphonse_georges
+	
+		advisor={
+			slot = army_chief
+			idea_token = alphonse_georges
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				army_chief_maneuver_1
+			}
+			cost =  50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		
+		field_marshal={
+			traits={ old_guard   defensive_doctrine }
+			skill=3
+			attack_skill=2
+			defense_skill=2
+			planning_skill=4
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_antoinemariebenoit_besson={
+		name=VIC_antoinemariebenoit_besson
+	
+		field_marshal={
+			traits={ old_guard defensive_doctrine }
+			skill=2
+			attack_skill=1
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_charles_de_gaulle={
+		name=VIC_charles_de_gaulle
+
+
+           advisor={
+			slot = high_command
+			idea_token = VIC_charles_de_gaulle
+			ledger = army
+			allowed = {
+				original_tag = VIC
+			}
+			
+			traits = {
+				army_armored_3
+			}
+			cost = 20
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+                
+		
+		
+		field_marshal={
+			traits={  panzer_leader urban_assault_specialist desert_fox }
+			skill=4
+			attack_skill=5
+			defense_skill=5
+			planning_skill=4
+			logistics_skill=3
+			legacy_id=4014
+		}
+	}
+
+	VIC_philippe_leclerc={
+		name=VIC_philippe_leclerc
+		
+		advisor={
+			slot = high_command
+			idea_token = philippe_leclerc
+			ledger = army
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				army_commando_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		field_marshal={
+		traits = { armor_officer panzer_leader trickster trait_engineer urban_assault_specialist ranger organizer }
+			skill=8
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=1
+			legacy_id=0
+		}
+		
+	}
+
+	VIC_henri_giraud={
+		name=VIC_henri_giraud
+	
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = henri_giraud
+			ledger = army
+			allowed = {
+				original_tag = VIC
+			}
+			ai_will_do = {
+				factor = 1.000
+				modifier = {
+					factor = 0.000
+					GER = {
+						is_ai = yes
+					}
+					date < 1939.08.01
+				}
+			}
+			traits = {
+				military_theorist
+			}
+		}
+		
+		field_marshal={
+			traits={ career_officer   infantry_officer trickster }
+			skill=3
+			attack_skill=2
+			defense_skill=2
+			planning_skill=4
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_charles_huntziger={
+		name=VIC_charles_huntziger
+		
+		advisor={	
+			slot = high_command
+			idea_token = charles_huntziger
+			ledger = army
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				army_logistics_1
+			}
+			cost =  50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+			field_marshal={
+	traits = { armor_officer panzer_leader trickster trait_engineer urban_assault_specialist ranger organizer }
+			skill=8
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=1
+			legacy_id=0
+		}
+		
+	}
+
+	VIC_gastonhenri_billotte={
+		name=VIC_gastonhenri_billotte
+	
+		field_marshal={
+			traits={ old_guard   infantry_officer }
+			skill=2
+			attack_skill=1
+			defense_skill=3
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_henry_freydenberg={
+		name=VIC_henry_freydenberg
+	
+		field_marshal={
+			traits={ old_guard infantry_officer }
+			skill=2
+			attack_skill=1
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_rene_olry={
+		name=VIC_rene_olry
+		
+		field_marshal={
+			traits={ old_guard infantry_officer trait_mountaineer }
+			skill=3
+			attack_skill=2
+			defense_skill=4
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_VICncois_darlan={
+		name=VIC_VICncois_darlan
+	
+		advisor={
+			slot = navy_chief
+			idea_token = VICncois_darlan
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+
+		navy_leader={
+			traits={ bold naval_lineage superior_tactician }
+			skill=3
+			attack_skill=2
+			defense_skill=2
+			maneuvering_skill=3
+			coordination_skill=3
+			legacy_id=102
+		}
+	}
+
+	VIC_jeanmarie_charles_abrial={
+		name=VIC_jeanmarie_charles_abrial
+	
+		navy_leader={
+			traits={ chief_engineer superior_tactician }
+			skill=3
+			attack_skill=2
+			defense_skill=3
+			maneuvering_skill=3
+			coordination_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_jeanpierre_esteva={
+		name=VIC_jeanpierre_esteva
+	
+		navy_leader={
+			traits={ aviation_enthusiast }
+			skill=2
+			attack_skill=1
+			defense_skill=2
+			maneuvering_skill=2
+			coordination_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_rene_emile_godfroy={
+		name=VIC_rene_emile_godfroy
+	
+		advisor={
+			slot = high_command
+			idea_token = rene_emile_godfroy
+			ledger = navy
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				navy_screen_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		
+		navy_leader={
+			traits={ old_guard_navy gentlemanly battleship_adherent spotter }
+			skill=2
+			attack_skill=2
+			defense_skill=1
+			maneuvering_skill=2
+			coordination_skill=2
+			legacy_id=0
+		}
+	}
+
+	VIC_jean_de_laborde={
+		name=VIC_jean_de_laborde
+	
+		advisor={
+			slot = high_command
+			idea_token = jean_de_laborde
+			ledger = navy
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				navy_capital_ship_1
+			}
+			cost =  50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		
+		navy_leader={
+			traits={ aviation_enthusiast naval_lineage }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			maneuvering_skill=1
+			coordination_skill=1
+			legacy_id=0
+		}
+	}
+
+
+	### THEORISTS ###
+
+	# De Gaulle up there
+
+	# Giraud up there
+
+	VIC_victor_denain={
+		name=VIC_victor_denain
+		portraits={
+			army={
+				small="GFX_idea_victor_denain"
+			}
+		}
+		advisor={
+			cost = 150
+			
+			slot = theorist
+			idea_token = victor_denain
+			ledger = air
+			allowed = {
+				original_tag = VIC
+			}
+			
+			traits = {
+				assault_avaition
+			}
+		}
+	}
+
+	VIC_jean_decoux={
+		name=VIC_jean_decoux
+		portraits={
+			army={
+				small="GFX_idea_jean_decoux"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = jean_decoux
+			ledger = navy
+			allowed = {
+				original_tag = VIC
+			}
+			traits = { naval_theorist }
+		}		
+	}
+
+	VIC_jean_marie_bergeret={
+		name=VIC_jean_marie_bergeret
+		portraits={
+			army={
+				small="GFX_idea_jean_marie_bergeret"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = jean_marie_bergeret
+			ledger = air
+			allowed = {
+				original_tag = VIC
+			}
+			traits = { air_warfare_theorist }
+		}
+	}
+
+	VIC_louis_kahn={
+		name=VIC_louis_kahn
+		portraits={
+			army={
+				small="GFX_idea_louis_kahn"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = theorist
+			idea_token = louis_kahn
+			ledger = navy
+			allowed = {
+				original_tag = VIC
+			}
+			
+			traits = {
+				grand_fleet_proponent
+			}
+		}
+	}
+
+	VIC_frederic_irene_joliot_curie={
+		name=VIC_frederic_irene_joliot_curie
+		portraits={
+			army={
+				small="GFX_idea_frederic_irene_joliot_curie"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = frederic_irene_joliot_curie
+			ledger = army
+			allowed = {
+				original_tag = VIC
+			}
+			research_bonus = {
+				nuclear = 0.150
+			}
+			traits = {
+				nuclear_scientist
+			}
+		}
+	}
+
+
+	### ARMY CHIEFS ###
+
+	# Gamelin up there
+
+	# Weygand up there
+
+	# Georges up there
+
+	VIC_henri_marie_auguste_bineau={
+		name=VIC_henri_marie_auguste_bineau
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_3"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = VIC_henri_marie_auguste_bineau
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				army_chief_offensive_3 army_chief_offensive_2 army_chief_offensive_1
+			}
+			cost =  50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+	VIC_pierre_alombert_goget={
+		name=VIC_pierre_alombert_goget
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_1"
+			}
+		}
+	
+	}
+
+
+	### NAVY CHIEFS ###
+
+	# Darlan Up there
+
+	VIC_marcel_gensoul={
+		name=VIC_marcel_gensoul
+		portraits={
+			army={
+				small="GFX_idea_marcel_gensoul"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = marcel_gensoul
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				navy_chief_naval_aviation_1
+			}
+			cost =  50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+	
+	VIC_jean_marie_abrial={
+		name=VIC_jean_marie_abrial
+		portraits={
+			army={
+				small="GFX_idea_jean_marie_abrial"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = jean_marie_abrial
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### AIR CHIEFS ###
+
+	VIC_joseph_vuillemin={
+		name=VIC_joseph_vuillemin
+		portraits={
+			army={
+				small="GFX_idea_joseph_vuillemin"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = joseph_vuillemin
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				air_chief_ground_support_1
+			}
+			cost =  50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	VIC_robert_odic={
+		name=VIC_robert_odic
+		portraits={
+			army={
+				small="GFX_idea_robert_odic"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = robert_odic
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				air_chief_all_weather_1
+			}
+			cost =  50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	VIC_philippe_fequant={
+		name=VIC_philippe_fequant
+		portraits={
+			army={
+				small="GFX_idea_philippe_fequant"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = philippe_fequant
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### MILITARY HIGH COMMAND ###
+
+	# Leclerc up there
+
+	# Huntziger up there
+
+	# Godfroy up there
+
+	# Laborde up there
+
+	VIC_martial_valin={
+		name=VIC_martial_valin
+		portraits={
+			army={
+				small="GFX_idea_martial_valin"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = martial_valin
+			ledger = air
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				air_air_superiority_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+	
+	VIC_jean_VICncois_jannekeyn={
+		name=VIC_jean_VICncois_jannekeyn
+	
+		advisor={
+			slot = high_command
+			idea_token = jean_VICncois_jannekeyn
+			ledger = air
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				air_tactical_bombing_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	VIC_emile_muselier={
+		name=VIC_emile_muselier
+		portraits={
+			army={
+				small="GFX_idea_emile_muselier"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = emile_muselier
+			ledger = navy
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				navy_fleet_logistics_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+	
+	VIC_alfred_heurtaux={
+		name=VIC_alfred_heurtaux
+		portraits={
+			army={
+				small="GFX_idea_alfred_heurtaux"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = alfred_heurtaux
+			ledger = air
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				air_air_combat_training_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	VIC_rene_prioux={
+		name=VIC_rene_prioux
+		portraits={
+			army={
+				small="GFX_idea_rene_prioux"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = rene_prioux
+			ledger = army
+			allowed = {
+				original_tag = VIC
+			}
+			traits = {
+				army_cavalry_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### POLITICAL ADVISORS ###
+
+	# Thorez up there
+
+	VIC_leon_blum={
+		name=VIC_leon_blum
+		portraits={
+			army={
+				small="GFX_idea_leon_blum"
+			}
+			civilian = {
+				large="GFX_portrait_FRA_leon_blum"
+			}
+		}
+		
+			advisor = {
+			  slot = political_advisor
+			  idea_token = leon_blum
+			  allowed = {
+				  original_tag = VIC
+			  }
+			  visible = {
+				  
+			  }
+			  available = {
+				  date > 1942.01.01
+			  }
+			  traits = {
+				  ecomonist_publicist 
+			  }
+		  }
+	}
+
+
+
+	VIC_rene_massigli={
+		name=VIC_rene_massigli
+		portraits={
+			army={
+				small="GFX_idea_rene_massigli"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = rene_massigli
+			allowed  = {
+				original_tag  = VIC
+			}
+			available  = {
+				always = no
+			}
+			cost  = 75.000
+			traits  = {
+				hawk 
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_georges_bonnet={
+		name=VIC_georges_bonnet
+		portraits={
+			army={
+				small="GFX_idea_georges_bonnet"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = georges_bonnet
+			allowed  = {
+				original_tag  = VIC
+			}
+			available  = {
+				always = no
+			}
+			cost  = 75.000
+			traits  = {
+				appeaser 
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_charles_maurras={
+		name=VIC_charles_maurras
+		portraits={
+			army={
+				small="gfx/interface/ideas/idea_europe_generic_4.dds"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = charles_maurras
+			allowed  = {
+				original_tag  = VIC
+			}
+			available  = {
+				always = no
+			}
+			visible  = {
+				has_dlc = "La Resistance"
+			}
+			cost  = 75.000
+			traits  = {
+				national_integralist 
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}		
+	}
+
+	VIC_philippe_henriot={
+		name=VIC_philippe_henriot
+		
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_philippe_henriot
+			allowed  = {
+				original_tag  = VIC
+			}
+			visible  = {
+				has_dlc = "La Resistance"
+			}
+			available  = {
+				always = no
+			}
+			cost  = 75.000
+			traits  = {
+				propaganda_expert 
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_pierre_pucheu={
+		name=VIC_pierre_pucheu
+		
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_pierre_pucheu
+			allowed  = {
+				original_tag  = VIC
+			}
+			available  = {
+				not  = {
+					has_government  = communism 
+				}
+			}
+			cost  = 150.000
+			traits  = {
+				technocrat 
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+	
+	VIC_gaston_henry_haye={
+		name=VIC_gaston_henry_haye
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_5"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_gaston_henry_haye
+			allowed  = {
+				original_tag  = VIC
+			}
+			traits  = {
+				silent_workhorse 
+			}
+			on_add  = {
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_jacques_duclos={
+		name=VIC_jacques_duclos
+		
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_jacques_duclos
+			allowed  = {
+				original_tag  = VIC
+			}
+			traits  = {
+				backroom_backstabber 
+			}
+			ai_will_do  = {
+				factor  = 0.000
+			}
+		}
+	}
+
+	VIC_paul_baudouin={
+		name=VIC_paul_baudouin
+		portraits={
+			army={
+				small="GFX_idea_FRA_paul_baudouin"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_paul_baudouin
+			allowed  = {
+				original_tag  = VIC
+			}
+			traits  = {
+				smooth_talking_charmer 
+			}
+			on_add  = {
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_vincent_auriol={
+		name=VIC_vincent_auriol
+		portraits={
+			army={
+				small="GFX_idea_FRA_vincent_auriol"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_vincent_auriol
+			allowed  = {
+				original_tag  = VIC
+			}
+			available  = {
+				always = no
+			}
+			traits  = {
+				financial_expert 
+			}
+			on_add  = {
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_roger_salengro={
+		name=VIC_roger_salengro
+		portraits={
+			army={
+				small="GFX_idea_FRA_roger_salengro"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_roger_salengro
+			allowed  = {
+				original_tag  = VIC
+			}
+			available  = {
+				always = no
+			}
+			traits  = {
+				compassionate_gentleman 
+			}
+			on_add  = {
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_zivony_peshkov={
+		name=VIC_zivony_peshkov
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_5"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_zivony_peshkov
+			allowed  = {
+				original_tag  = VIC
+			}
+			traits  = {
+				war_industrialist 
+			}
+			on_add  = {
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_felix_gouin={
+		name=VIC_felix_gouin
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_4"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_felix_gouin
+			allowed  = {
+				original_tag  = VIC
+			}
+			traits  = {
+				captain_of_industry 
+			}
+			on_add  = {
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_charles_tillon={
+		name=VIC_charles_tillon
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_charles_tillon
+			allowed  = {
+				original_tag  = VIC
+			}
+			traits  = {
+				armaments_organizer 
+			}
+			on_add  = {
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	VIC_paul_reynaud={
+		name=VIC_paul_reynaud
+		
+		advisor={
+			slot = political_advisor
+			idea_token = VIC_paul_reynaud
+			allowed  = {
+				original_tag  = VIC
+			}
+			traits  = {
+				quartermaster_general 
+			}
+			on_add  = {
+			}
+			do_effect  = {
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}		
+	}
+		
+
+}
+

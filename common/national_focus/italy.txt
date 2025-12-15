@@ -1,0 +1,2486 @@
+focus_tree = {
+	id = italian_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ITA
+		}
+	}
+	default = no
+
+	focus = {
+		id = ITA_ethiopian_war
+		icon = GFX_focus_generic_manpower
+		cost = 1
+		x = 16
+		y = 0
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			bypass = {
+					OR = {
+							AND = {
+									550 = {
+											NOT = {
+													is_owned_and_controlled_by = ITA
+												}
+										}
+									559 = {
+											NOT = {
+													is_owned_and_controlled_by = ITA
+												}
+										}
+								}
+							NOT = {
+									has_war_with = ETH
+								}
+							has_country_flag = ITA_monarchy_cv
+							has_country_flag = ITA_fascist_cv
+						}
+				}
+			completion_reward = {
+					if = {
+							limit = {
+									550 = {
+											is_owned_and_controlled_by = ITA
+										}
+								}
+							550 = {
+									add_building_construction = {
+											type = infrastructure
+											level = 2
+											instant_build = yes
+										}
+								}
+							550 = {
+									add_building_construction = {
+											type = naval_base
+											level = 2
+											province = 12766
+											instant_build = yes
+										}
+								}
+						}
+					if = {
+							limit = {
+									559 = {
+											is_owned_and_controlled_by = ITA
+										}
+								}
+							559 = {
+									add_building_construction = {
+											type = infrastructure
+											level = 3
+											instant_build = yes
+										}
+								}
+							559 = {
+									add_building_construction = {
+											type = naval_base
+											level = 4
+											province = 12991
+											instant_build = yes
+										}
+								}
+						}
+
+				}
+
+	}
+	focus = {
+        id = ITA_time_to_prepare
+        icon = GFX_focus_NORDIC_com_capstone_civilian
+        cost = 5
+        prerequisite = {
+            focus = ITA_horn_naval_base_Copy
+        }
+		relative_position_id = ITA_mare_nostrum
+        x = 0
+        y = 7
+		cancel_if_invalid = yes
+continue_if_invalid = no
+available_if_capitulated = no
+        ai_will_do = {
+    factor = 0
+    }
+        available = {
+            date > 1941.06.01
+            NOT = {
+                controls_state = 661
+                controls_state = 448
+                controls_state = 449
+                controls_state = 662
+                controls_state = 450
+                controls_state = 663
+                controls_state = 451
+                }
+            }
+            completion_reward = {
+            add_offsite_building = { type = arms_factory level = 20 }
+             }
+    }
+	
+	
+	focus = {
+		id = ITA_modernize_industry
+		icon = GFX_focus_POL_complete_april_constitution
+		cost = 5
+		relative_position_id = ITA_ethiopian_war
+		prerequisite = { focus = ITA_ethiopian_war }
+		x = -12
+		y = 1
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+
+						add_tech_bonus = {
+				name = ITA_modernize_industry
+				bonus = 1.0
+				uses = 1
+				technology = concentrated_industry3
+			}
+			add_tech_bonus = {
+				name = ITA_modernize_industry
+				bonus = 1.0
+				uses = 1
+				technology = dispersed_industry3 
+			}			
+			add_tech_bonus = {
+				name = ITA_modernize_industry
+				bonus = 0.5
+				uses = 1
+				technology = dispersed_industry4
+			}
+			add_tech_bonus = {
+				name = ITA_modernize_industry
+				bonus = 0.5
+				uses = 1
+				technology = concentrated_industry4
+			}			
+					159 = {
+
+							add_extra_state_shared_building_slots = 3
+							add_building_construction = {
+									type = industrial_complex
+									level = 3
+									instant_build = yes
+								}
+						}
+				
+				}
+
+	}
+	focus = {
+		id = ITA_army_reform
+		icon = GFX_focus_generic_women_in_military
+		cost = 5
+		prerequisite = { focus  = ITA_ethiopian_war }
+		relative_position_id = ITA_ethiopian_war
+		x = -0
+		y = 1
+			available = {	}
+			completion_reward = {
+					army_experience = 45
+					add_doctrine_cost_reduction = {
+							name = ITA_army_reform
+							cost_reduction = 0.3
+							uses = 2
+							category = land_doctrine
+						}
+					unlock_decision_category_tooltip = ITA_reform_army_decision_categories
+				}
+
+	}
+	focus = {
+		id = ITA_mare_nostrum
+		icon = GFX_goal_generic_construct_naval_dockyard
+		cost = 5
+		prerequisite = { focus = ITA_ethiopian_war }
+		relative_position_id = ITA_ethiopian_war
+		x = 5
+		y = 1
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_improve_cruiser
+							bonus = 0.65
+							uses = 1
+							category = naval_doctrine
+							
+						}
+					navy_experience = 50
+					2 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = dockyard
+							level = 2
+							instant_build = yes
+						}
+					}
+					117 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = dockyard
+							level = 2
+							instant_build = yes
+						}
+					}
+					157 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = dockyard
+							level = 2
+							instant_build = yes
+						}
+					}
+				}
+
+	}
+	focus = {
+		id = ITA_air_innovation
+		icon = GFX_focus_generic_aircraft_production
+		cost = 5
+		prerequisite = { focus = ITA_ethiopian_war }
+		relative_position_id = ITA_ethiopian_war
+		x = 10
+		y = 1
+		available = {date > 1938.01.01}
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					air_experience = 10
+					add_doctrine_cost_reduction = {
+							name = ITA_air_innovation
+							cost_reduction = 0.25
+							uses = 1
+							category = air_doctrine
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_italy_development
+		icon = GFX_focus_ITA_northern_industry
+		cost = 5
+		prerequisite = {
+			focus = ITA_modernize_industry
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_modernize_industry
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					IF = {
+							limit = {
+									has_full_control_of_state = 160
+								}
+							160 = {
+									add_extra_state_shared_building_slots = 3
+									add_building_construction = {
+											type = industrial_complex
+											level = 3
+											instant_build = yes
+										}
+								}
+						}
+					IF = {
+							limit = {
+									has_full_control_of_state = 161
+								}
+							161 = {
+									add_extra_state_shared_building_slots = 3
+									add_building_construction = {
+											type = industrial_complex
+											level = 3
+											instant_build = yes
+										}
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_iri
+		icon = GFX_focus_spa_the_spanish_miracle
+		cost = 5
+		prerequisite = {
+			focus = ITA_italy_development
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 0
+		y = 2
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					add_ideas = ITA_iri_idea
+				}
+
+	}
+	focus = {
+		id = ITA_corporations
+		icon = GFX_focus_generic_industry_2
+		cost = 5
+		prerequisite = {
+			focus = ITA_iri
+		}
+		relative_position_id = ITA_modernize_industry
+		x = -3
+		y = 3
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					IF = {
+							limit = {
+									has_full_control_of_state = 158
+								}
+							158 = {
+									add_extra_state_shared_building_slots = 3
+									add_building_construction = {
+											type = industrial_complex
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+					IF = {
+							limit = {
+									has_full_control_of_state = 159
+								}
+							159 = {
+									add_extra_state_shared_building_slots = 2
+									add_building_construction = {
+											type = industrial_complex
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_autarky
+		icon = GFX_focus_generic_italy_first
+		cost = 10
+		prerequisite = {
+			focus = ITA_iri
+		}
+		relative_position_id = ITA_modernize_industry
+		x = -1
+		y = 3
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					add_ideas = ITA_autarky_idea
+					add_ideas = ITA_merchant_marines_idea
+					add_ideas = ITA_autarky_idea_navy
+				}
+
+	}
+	focus = {
+		id = ITA_military_industry
+		icon = GFX_goal_generic_construct_mil_factory
+		cost = 10
+		prerequisite = {
+			focus = ITA_autarky
+		}
+		relative_position_id = ITA_modernize_industry
+		x = -2
+		y = 4
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					IF = {
+							limit = {
+									has_full_control_of_state = 158
+								}
+							158 = {
+									add_extra_state_shared_building_slots = 3
+									add_building_construction = {
+											type = arms_factory
+											level = 3
+											instant_build = yes
+										}
+								}
+						}
+					IF = {
+							limit = {
+									has_full_control_of_state = 159
+								}
+							159 = {
+									add_extra_state_shared_building_slots = 2
+									add_building_construction = {
+											type = arms_factory
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+					IF = {
+							limit = {
+									has_full_control_of_state = 161
+								}
+							161 = {
+									add_extra_state_shared_building_slots = 2
+									add_building_construction = {
+											type = industrial_complex
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_industrial_inv
+		icon = GFX_goal_generic_consumer_goods
+		cost = 5
+		prerequisite = {
+			focus = ITA_military_industry
+		}
+		relative_position_id = ITA_modernize_industry
+		x = -2
+		y = 5
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					IF = {
+							limit = {
+									has_full_control_of_state = 115
+								}
+							115 = {
+									add_extra_state_shared_building_slots = 1
+									add_building_construction = {
+											type = industrial_complex
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					IF = {
+							limit = {
+									has_full_control_of_state = 160
+								}
+							160 = {
+									add_extra_state_shared_building_slots = 1
+									add_building_construction = {
+											type = industrial_complex
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					IF = {
+							limit = {
+									has_full_control_of_state = 158
+								}
+							158 = {
+									add_extra_state_shared_building_slots = 2
+									add_building_construction = {
+											type = industrial_complex
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_bonification
+		icon = GFX_goal_generic_construction2
+		cost = 5
+		prerequisite = {
+			focus = ITA_autarky
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 0
+		y = 4
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					2 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_extra_state_shared_building_slots = 1
+									add_building_construction = {
+											type = infrastructure
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					162 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_extra_state_shared_building_slots = 1
+									add_building_construction = {
+											type = infrastructure
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					161 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_extra_state_shared_building_slots = 1
+									add_building_construction = {
+											type = infrastructure
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					160 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_extra_state_shared_building_slots = 1
+									add_building_construction = {
+											type = infrastructure
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+				
+				}
+
+	}
+	focus = {
+		id = ITA_grain_battle
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		cost = 10
+		prerequisite = {
+			focus = ITA_bonification
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 0
+		y = 5
+			search_filters = { FOCUS_FILTER_MANPOWER }
+			completion_reward = {
+					add_ideas = ITA_grain_battle_idea
+				}
+
+	}
+
+	focus = {
+		id = ITA_research
+		icon = GFX_focus_research
+		cost = 5
+		prerequisite = {
+			focus = ITA_iri
+		
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 2
+		y = 3
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_research_slot = 1
+				}
+
+	}
+	focus = {
+		id = ITA_electronic
+		icon = GFX_goal_tfv_generic_tech_sharing
+		cost = 10
+		prerequisite = {
+			focus = ITA_research
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 2
+		y = 4
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_electronic
+							bonus = 1
+							uses = 2
+							category = electronics
+						}
+					add_tech_bonus = {
+							name = ITA_electronic
+							bonus = 1.0
+							uses = 2
+							category = jet_technology
+						}
+				}
+
+	}
+	
+	focus = {
+		id = ITA_colonial_infrastructure
+		icon = GFX_goal_generic_construct_infrastructure
+		cost = 5
+		prerequisite = {
+			focus = ITA_modernize_industry
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 5
+		y = 1
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					450 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_building_construction = {
+											type = infrastructure
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+					662 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_building_construction = {
+											type = infrastructure
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					449 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_building_construction = {
+											type = infrastructure
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+					451 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_building_construction = {
+											type = infrastructure
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+					448 = {
+							if = {
+									limit = {
+											is_controlled_by = ROOT
+										}
+									add_building_construction = {
+											type = infrastructure
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+					if = {
+							limit = {
+									550 = {
+											is_owned_and_controlled_by = ITA
+										}
+								}
+							550 = {
+									add_building_construction = {
+											type = infrastructure
+											level = 1
+											instant_build = yes
+										}
+								}
+							550 = {
+									add_building_construction = {
+											type = naval_base
+											level = 2
+											province = 12766
+											instant_build = yes
+										}
+								}
+						}
+					if = {
+							limit = {
+									559 = {
+											is_owned_and_controlled_by = ITA
+										}
+								}
+							559 = {
+									add_building_construction = {
+											type = infrastructure
+											level = 1
+											instant_build = yes
+										}
+								}
+							559 = {
+									add_building_construction = {
+											type = naval_base
+											level = 2
+											province = 12991
+											instant_build = yes
+										}
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_lybian_oil
+		icon = GFX_goal_generic_oil_refinery
+		cost = 5
+		prerequisite = {
+			focus = ITA_colonial_infrastructure
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 4
+		y = 2
+			available = {
+					ITA = {
+							controls_state = 661
+							controls_state = 662
+							controls_state = 663
+						}
+				}
+			completion_reward = {
+					add_resource = {
+							type = oil
+							amount = 17
+							state = 662
+						}
+					add_resource = {
+							type = oil
+							amount = 18
+							state = 663
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_lybian_refineries
+		icon = GFX_goal_generic_oil_refinery
+		cost = 5
+		prerequisite = {
+			focus = ITA_lybian_oil
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 4
+		y = 3
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			available = {
+					ITA = {
+							controls_state = 450
+						}
+				}
+			completion_reward = {
+					450 = {
+							add_extra_state_shared_building_slots = 4
+							add_building_construction = {
+									type = synthetic_refinery
+									level = 2
+									instant_build = yes
+								}
+							add_building_construction = {
+									type = fuel_silo
+									level = 2
+									instant_build = yes
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_dev_horn
+		icon = GFX_focus_ITA_ministry_of_italian_africa
+		cost = 5
+		prerequisite = {
+			focus = ITA_colonial_infrastructure
+		}
+		relative_position_id = ITA_modernize_industry
+		x = 6
+		y = 2
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			available = {
+					
+				}
+			completion_reward = {
+					add_offsite_building = { type = industrial_complex level = 2 }
+					550 = {
+							add_building_construction = {
+									type = infrastructure
+									level = 2
+									instant_build = yes
+								}
+						}
+					271 = {
+							add_building_construction = {
+									type = infrastructure
+									level = 2
+									instant_build = yes
+								}
+							
+						}
+					559 = {
+							add_building_construction = {
+									type = infrastructure
+									level = 2
+									instant_build = yes
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_fortify_alps
+		icon = GFX_goal_generic_construct_military
+		cost = 5
+		prerequisite = {
+			focus = ITA_army_reform
+		}
+		relative_position_id = ITA_army_reform
+		x = -3
+		y = 1
+			completion_reward = {
+		
+				
+					if = {
+							limit = {
+									has_full_control_of_state = 158
+								}
+							158 = {
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 11891
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 11721
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 9738
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 6780
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 611
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = anti_air_building
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					if = {
+							limit = {
+									has_full_control_of_state = 39
+								}
+							39 = {
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 6675
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 9630
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 11615
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = anti_air_building
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					if = {
+							limit = {
+									has_full_control_of_state = 160
+								}
+							160 = {
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 3657
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 9613
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = anti_air_building
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+					if = {
+							limit = {
+									has_full_control_of_state = 736
+								}
+							736 = {
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 11595
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 599
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 20
+											province = 11735
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = anti_air_building
+											level = 1
+											instant_build = yes
+										}
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_fortify_isles
+		icon = GFX_goal_generic_fortify_city
+		cost = 5
+		prerequisite = {
+			focus = ITA_fortify_alps
+		}
+		relative_position_id = ITA_army_reform
+		x = -4
+		y = 2
+			completion_reward = {
+					if = {
+							limit = {
+									has_full_control_of_state = 115
+								}
+							115 = {
+									add_building_construction = {
+											type = coastal_bunker
+											level = 20
+											province = 4159
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = coastal_bunker
+											level = 20
+											province = 4014
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = coastal_bunker
+											level = 20
+											province = 7059
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = coastal_bunker
+											level = 20
+											province = 10074
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = bunker
+											level = 10
+											province = 10074
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = anti_air_building
+											level = 6
+											instant_build = yes
+										}
+								}
+						}
+					if = {
+							limit = {
+									has_full_control_of_state = 114
+								}
+							114 = {
+									add_building_construction = {
+											type = coastal_bunker
+											level = 20
+											province = 11773
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = coastal_bunker
+											level = 20
+											province = 6891
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = coastal_bunker
+											level = 10
+											province = 11874
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = coastal_bunker
+											level = 10
+											province = 9772
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = coastal_bunker
+											level = 10
+											province = 902
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = anti_air_building
+											level = 6
+											instant_build = yes
+										}
+									}
+							   1 = {
+									add_building_construction = {
+											type = coastal_bunker
+											level = 20
+											province = 3838
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = coastal_bunker
+											level = 10
+											province = 11804
+											instant_build = yes
+										}
+									add_building_construction = {
+											type = anti_air_building
+											level = 6
+											instant_build = yes
+										}
+									
+									}
+								
+						}
+				}
+
+	}
+	
+	focus = {
+		id = ITA_fortify_tobruk
+		icon = GFX_goal_generic_fortify_city
+		cost = 5
+		prerequisite = {
+			focus = ITA_fortify_alps
+		}
+		relative_position_id = ITA_army_reform
+		x = -2
+		y = 2
+			completion_reward = {
+					if = {
+							limit = {
+									has_full_control_of_state = 451
+								}
+							451 = {
+									add_building_construction = {
+											type = bunker
+											level = 10
+											province = 10120
+											instant_build = yes
+										}
+									
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 4136
+											instant_build = yes
+										}
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 1130
+											instant_build = yes
+										}
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 9992
+											instant_build = yes
+										}
+								}
+								
+							662 = {
+									add_building_construction = {
+											type = bunker
+											level = 10
+											province = 7985
+											instant_build = yes
+										}
+									
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 10104
+											instant_build = yes
+										}
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 1043
+											instant_build = yes
+										}
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 12082
+											instant_build = yes
+										}
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 5136
+											instant_build = yes
+										}
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 5004
+											instant_build = yes
+										}
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 10117
+											instant_build = yes
+										}
+										}
+								448 = {
+										add_building_construction = {
+											type = bunker
+											level = 10
+											province = 1149
+											instant_build = yes
+										}
+								}
+						}
+				
+					
+					
+					
+					
+				}
+
+	}
+	
+	
+	focus = {
+		id = ITA_modernize_army
+		icon = GFX_focus_generic_combined_arms
+		cost = 5
+		prerequisite = {
+			focus = ITA_army_reform
+		}
+		relative_position_id = ITA_army_reform
+		x = 0
+		y = 1
+			completion_reward = {
+					add_ideas = ITA_modernize_army_idea
+				}
+
+	}
+	focus = {
+		id = ITA_desertinfantry_focus
+		icon = GFX_focus_secret_rearmament
+		cost = 5
+		prerequisite = {
+		
+			focus = ITA_modernize_army
+		}
+		relative_position_id = ITA_army_reform
+		x = 0
+		y = 2
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_desertinfantry_focus
+							ahead_reduction = 2
+							uses = 1
+							category = desertinfantry_tech
+							technology = tech_desertinfantry2
+						}
+					add_tech_bonus = {
+							name = ITA_desertinfantry_focus
+							bonus = 1
+							uses = 2
+							category = desertinfantry_tech
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_modernize_equipment
+		icon = GFX_focus_spa_strengthen_the_supreme_reality_of_spain
+		cost = 10
+		prerequisite = {
+			focus = ITA_desertinfantry_focus
+		}
+		relative_position_id = ITA_army_reform
+		x = 0
+		y = 3
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					swap_ideas = {
+				remove_idea = armyproblem
+				add_idea = armyproblem_reformed
+			}
+					add_tech_bonus = {
+							name = ITA_modernize_equipment
+							bonus = 1
+							uses = 2
+							category = infantry_weapons
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_fight_corruption
+		icon = GFX_focus_usa_honor_the_confederacy
+		cost = 5
+		prerequisite = {
+			focus = ITA_modernize_army
+		}
+		relative_position_id = ITA_army_reform
+		x = 2
+		y = 2
+			completion_reward = {
+					add_timed_idea = {
+							idea = ITA_fight_corruption_idea
+							days = 730
+						}
+					add_stability = 0.05
+				}
+
+	}
+	focus = {
+		id = ITA_modernize_tank
+		icon = GFX_focus_generic_army_tanks2
+		cost = 5
+		prerequisite = {
+			focus = ITA_fight_corruption
+		}
+		relative_position_id = ITA_army_reform
+		x = 2
+		y = 3
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_modernize_tank
+							bonus = 1
+							uses = 2
+							category = armor
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_army_reformed
+		icon = GFX_goal_generic_axis_build_infantry
+		cost = 5
+		prerequisite = {
+			focus = ITA_modernize_tank
+			
+		}
+		relative_position_id = ITA_army_reform
+		x = -1
+		y = 4
+			available = {
+					custom_trigger_tooltip = {
+							tooltip = ITA_army_reform_tt
+							has_idea = ITA_incompetent_military_3
+						}
+				}
+			completion_reward = {
+					swap_ideas = {
+							remove_idea = ITA_incompetent_military_3
+							add_idea = ITA_army_reformed_idea
+						}
+					custom_effect_tooltip = available_chief_of_army
+					show_ideas_tooltip = giovanni_messe_army_chief
+				}
+
+	}
+	focus = {
+		id = ITA_reinforce_production
+		icon = GFX_focus_focus_fra_maquis
+		cost = 5
+		
+		prerequisite = {
+			focus = ITA_army_reformed
+		}
+		relative_position_id = ITA_army_reform
+		x = -1
+		y = 5
+			completion_reward = {
+					add_ideas = ITA_equipment
+				}
+
+	}
+	focus = {
+		id = ITA_tank_speed
+		icon = GFX_goal_generic_army_tanks
+		cost = 5
+		prerequisite = {
+			focus = ITA_army_reformed
+		}
+		prerequisite = {
+			focus = ITA_modernize_tank
+		}
+		relative_position_id = ITA_army_reform
+		x = 2
+		y = 5
+			completion_reward = {
+					add_ideas = ITA_tank_speed_idea
+					add_ideas = almost_cheap_lights
+					add_tech_bonus = {
+							name = ITA_modernize_equipment
+							bonus = 1
+							uses = 2
+							category = infantry_weapons
+						}
+
+					add_tech_bonus = {
+						name = SOV_soviet_artillery_tech_bonus_name_default
+						bonus = 0.5
+						uses = 2
+						category = armor
+					}
+				}
+
+	}
+	
+	focus = {
+		id = ITA_finalize_doctrine
+		icon = GFX_goal_generic_army_doctrines
+		cost = 5z
+		prerequisite = {
+			focus = ITA_tank_speed
+		}
+		relative_position_id = ITA_army_reform
+		x = 1
+		y = 6
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_doctrine_cost_reduction = {
+							name = ITA_finalize_doctrine
+							cost_reduction = 0.3
+							uses = 2
+							category = land_doctrine
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_motorized_army
+		icon = GFX_goal_generic_army_motorized
+		cost = 5
+		prerequisite = {
+			focus = ITA_tank_speed
+		}
+		relative_position_id = ITA_army_reform
+		
+		x = 3
+		y = 6
+			completion_reward = {
+					add_ideas = ITA_motorized_army_idea
+				}
+
+	}
+	
+
+	
+	focus = {
+		id = ITA_submarine_focus
+		icon = GFX_goal_generic_navy_submarine
+		cost = 5
+		prerequisite = {
+			focus = ITA_convoys
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = 0
+		y = 2
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_submarine_focus
+							bonus = 1
+							uses = 2
+							category = ss_tech
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_marines
+		icon = GFX_goal_generic_amphibious_assault
+		cost = 5
+		prerequisite = {
+			
+			focus = ITA_submarine_focus
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = -1
+		y = 3
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_marines
+							category = tp_tech
+							category = marine_tech
+							uses = 1
+							ahead_reduction = 2
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_navy_production
+		icon = GFX_goal_generic_construct_naval_dockyard
+		cost = 5
+		prerequisite = {
+		
+			focus = ITA_submarine_focus
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = 1
+		y = 3
+			search_filters = { FOCUS_FILTER_INDUSTRY }
+			completion_reward = {
+					IF = {
+							limit = {
+									has_full_control_of_state = 115
+								}
+							115 = {
+									add_extra_state_shared_building_slots = 2
+									add_building_construction = {
+											type = dockyard
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+					IF = {
+							limit = {
+									has_full_control_of_state = 160
+								}
+							160 = {
+									add_extra_state_shared_building_slots = 2
+									add_building_construction = {
+											type = dockyard
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+					IF = {
+							limit = {
+									has_full_control_of_state = 158
+								}
+							158 = {
+									add_extra_state_shared_building_slots = 2
+									add_building_construction = {
+											type = dockyard
+											level = 2
+											instant_build = yes
+										}
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_decentralize_navy
+		icon = GFX_focus_POL_develop_polish_shipbuilding
+		cost = 5
+		prerequisite = {
+			focus = ITA_navy_production
+			focus = ITA_marines
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = 0
+		y = 4
+			completion_reward = {
+			
+					add_doctrine_cost_reduction = {
+							name = ITA_decentralize_navy
+							cost_reduction = 0.65
+							uses = 2
+							category = naval_doctrine
+						}
+					navy_experience = 40
+					736 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = dockyard
+							level = 2
+							instant_build = yes
+						}
+					}
+					852 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = dockyard
+							level = 2
+							instant_build = yes
+						}
+					}
+					161 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = dockyard
+							level = 2
+							instant_build = yes
+						}
+					}
+				}
+
+	}
+
+	focus = {
+		id = ITA_horn_naval_base_Copy
+		icon = GFX_goal_generic_construct_naval_dockyard
+		cost = 5
+		prerequisite = {
+			focus = ITA_first_nav_doc
+			focus = ITA_third_nav_doc
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = 0
+		y = 6
+			available = {
+					ITA = {
+							controls_state = 450
+							controls_state = 448
+						}
+				}
+			completion_reward = {
+					450 = {
+							add_building_construction = {
+									type = dockyard
+									level = 1
+									instant_build = yes
+								}
+							add_building_construction = {
+									type = naval_base
+									level = 2
+									province = 11954
+									instant_build = yes
+								}
+						}
+					448 = {
+							add_building_construction = {
+									type = dockyard
+									level = 1
+									instant_build = yes
+								}
+							add_building_construction = {
+									type = naval_base
+									level = 2
+									province = 1149
+									instant_build = yes
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_first_nav_doc
+		icon = GFX_goal_generic_construct_naval_dockyard
+		cost = 5
+		prerequisite = {
+			focus = ITA_decentralize_navy
+		}
+		mutually_exclusive = {
+			focus = ITA_third_nav_doc
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = -1
+		y = 5
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+				add_ideas = stavka_ships
+				add_tech_bonus = {
+						name = ITA_improve_cruiser
+						bonus = 1
+						uses = 1
+						
+						category = dd_tech
+					}
+					add_tech_bonus = {
+						name = ITA_improve_cruiser
+						bonus = 1
+						uses = 1
+						category = bb_tech
+						
+					}
+				852 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+				}
+				736 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+				}
+				161 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+	}
+	
+	focus = {
+		id = ITA_third_nav_doc
+		icon = GFX_goal_generic_navy_carrier
+		cost = 5
+		prerequisite = {
+			focus = ITA_decentralize_navy
+		}
+mutually_exclusive = {
+			focus = ITA_first_nav_doc
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = 1
+		y = 5
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+		
+					add_ideas = stavka_air_ships
+					add_tech_bonus = {
+							name = ITA_improve_cruiser
+							bonus = 1
+							uses = 1
+							
+							category = cv_tech
+						}
+						add_tech_bonus = {
+							name = ITA_improve_cruiser
+							bonus = 1
+							uses = 1
+							category = cl_tech
+							
+						}
+					852 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+				}
+				736 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+				}
+				161 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+				}
+				}
+
+	}
+	
+	focus = {
+		id = ITA_convoys
+		icon = GFX_goal_generic_navy_cruiser
+		cost = 5
+		prerequisite = {
+			focus = ITA_mare_nostrum
+			
+		
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = 0
+		y = 1
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_improve_cruiser
+							bonus = 0.65
+							uses = 1
+							category = naval_doctrine
+							
+						}
+				}
+
+	}
+	
+
+	focus = {
+		id = ITA_radar
+		icon = GFX_goal_generic_radar
+		cost = 5
+		prerequisite = {
+			focus = ITA_air_innovation
+		}
+		prerequisite = {
+			focus = ITA_mare_nostrum
+		}
+		relative_position_id = ITA_air_innovation
+		x = -3
+		y = 1
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_radar
+							bonus = 1
+							uses = 2
+							category = radar_tech
+						}
+				}
+
+	}
+
+	
+	focus = {
+		id = ITA_bomber
+		icon = GFX_goal_generic_air_bomber
+		cost = 5
+		prerequisite = {
+			focus = ITA_air_innovation
+		}
+		mutually_exclusive = {
+			focus = ITA_fighter_focus
+		}
+		relative_position_id = ITA_air_innovation
+		x = -1
+		y = 1
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			#focus = ITA_fighter_focus
+			completion_reward = {
+					air_experience = 10
+					add_tech_bonus = {
+							name = ITA_bomber
+							bonus = 1
+							uses = 1
+							category = tactical_bomber
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_fighter_focus
+		icon = GFX_goal_generic_air_fighter
+		cost = 5
+		prerequisite = {
+			focus = ITA_air_innovation
+		}
+		mutually_exclusive = {
+			focus = ITA_bomber
+		}
+		relative_position_id = ITA_air_innovation
+		x = 1
+		y = 1
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			#focus = ITA_bomber
+			completion_reward = {
+					air_experience = 10
+					add_tech_bonus = {
+							name = ITA_fighter_focus
+							bonus = 1
+							uses = 2
+							category = light_fighter
+						}
+				}
+
+	}
+	
+
+	
+	focus = {
+		id = ITA_air_reform
+		icon = GFX_focus_SOV_flying_clubs
+		cost = 5
+		prerequisite = {
+			focus = ITA_bomber
+			focus = ITA_fighter_focus
+		}
+		
+		available = { has_completed_focus = ITA_modernize_equipment }
+		relative_position_id = ITA_air_innovation
+		x = 0
+		y = 2
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					swap_ideas = {
+				remove_idea = armyproblem_reformed
+				add_idea = armyproblem_reformed3
+			}
+
+					air_experience = 50
+					add_doctrine_cost_reduction = {
+							name = ITA_air_reform
+							cost_reduction = 0.5
+							uses = 2
+							category = air_doctrine
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_missile
+		icon = GFX_focus_rocketry
+		cost = 10
+		prerequisite = {
+			focus = ITA_air_reform
+		}
+		relative_position_id = ITA_air_innovation
+		x = 0
+		y = 3
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_jet_engine_effort
+							bonus = 1.0
+							uses = 2
+							category = jet_technology
+						}
+				}
+
+	}
+	
+	
+	focus = {
+		id = ITA_ethiopian_victory
+		icon = GFX_focus_ger_assassinate_mussolini
+		cost = 5
+		prerequisite = {
+			focus = ITA_ethiopian_war
+		}
+		relative_position_id = ITA_ethiopian_war
+		x = 13
+		y = 1
+			search_filters = { FOCUS_FILTER_STABILITY }
+			bypass = {
+				
+				}
+			available = {
+			
+				}
+			completion_reward = {
+					add_stability = 0.1
+					add_war_support = 0.1
+					hidden_effect = {
+							remove_opinion_modifier = {
+									target = ENG
+									modifier = minor_sanctions
+								}
+							remove_opinion_modifier = {
+									target = ENG
+									modifier = minor_sanctions_relations
+								}
+							remove_opinion_modifier = {
+									target = FRA
+									modifier = minor_sanctions
+								}
+							remove_opinion_modifier = {
+									target = FRA
+									modifier = minor_sanctions_relations
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_historic_fascist
+		icon = GFX_focus_rom_handle_king
+		cost = 3
+		prerequisite = {
+			focus = ITA_ethiopian_victory
+		}
+			relative_position_id = ITA_ethiopian_victory
+		x = 0
+		y = 1
+			search_filters = { FOCUS_FILTER_STABILITY }
+		
+			completion_reward = {
+					add_political_power = 50
+				}
+
+	}
+	focus = {
+		id = ITA_empire
+		icon = GFX_focus_generic_italy_first
+		cost = 5
+		prerequisite = {
+			focus = ITA_historic_fascist
+		}
+			relative_position_id = ITA_ethiopian_victory
+		x = 0
+		y = 2
+			search_filters = { FOCUS_FILTER_STABILITY }
+			available = {
+					has_government = fascism
+				}
+			completion_reward = {
+
+					unlock_decision_category_tooltip = ITA_empire_decision_categories
+				}
+
+	}
+	focus = {
+		id = ITA_approach_germany
+		icon = GFX_goal_support_fascism
+		cost = 1
+		prerequisite = {
+			focus = ITA_empire
+		}
+			relative_position_id = ITA_ethiopian_victory
+		x = 0
+		y = 3
+			available = {
+					
+				}
+			bypass = {
+					OR = {
+							is_in_faction_with = GER
+							has_country_flag = ENG_ditched_by_the_germans_flag
+						}
+				}
+			completion_reward = {
+					GER = {
+							add_opinion_modifier = {
+									target = ITA
+									modifier = ita_diplomacy_focus
+								}
+						}
+					IF = {
+							limit = {
+									GER = {
+											has_government = fascism
+										}
+								}
+							news_event = {
+									days = 1
+									id = italymod.news.10
+								}
+						}
+				}
+
+	}
+	focus = {
+		id = ITA_german_rd_treaty
+		icon = GFX_focus_POL_beck_ribbentrop
+		cost = 5
+		prerequisite = {
+			focus = ITA_approach_germany
+		}
+		relative_position_id = ITA_ethiopian_victory
+		x = 0
+		y = 4
+			available = {
+				
+				}
+			cancel = {
+					has_war_with = GER
+				}
+			available_if_capitulated = yes
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					GER = {
+							add_tech_bonus = {
+			bonus = 1.0
+			uses = 1
+			technology = tech_desertinfantry2
+		}
+		add_doctrine_cost_reduction = {
+			cost_reduction = 0.35
+			uses = 2
+			category = naval_doctrine
+		}
+						}
+					
+							add_tech_bonus = {
+									name = synth_bonus
+									bonus = 1.0
+									uses = 1
+									category = synth_resources
+								}
+							add_tech_bonus = {
+									name = armor_bonus
+									bonus = 1.0
+									uses = 2
+									category = armor
+								}
+						
+				}
+
+	}
+	focus = {
+		id = ITA_annex_albania
+		icon = GFX_focus_generic_befriend_albania
+		cost = 5
+		prerequisite = {
+			focus = ITA_german_rd_treaty
+		}
+		relative_position_id = ITA_ethiopian_victory
+		x = -2
+		y = 5
+			search_filters = { FOCUS_FILTER_ANNEXATION }
+			
+			completion_reward = {
+					ITA = {
+				transfer_state = 44
+			add_state_core = 44
+				transfer_state = 805
+			add_state_core = 805
+				}
+			}
+
+	}
+	
+	focus = {
+		id = ITA_slovenia_dalmatia_claims
+		icon = GFX_focus_ITA_mare_nostrum
+		prerequisite = { focus = ITA_annex_albania }
+		x = -2
+		y = 6
+		relative_position_id = ITA_ethiopian_victory
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		available = {
+			date > 1938.04.01
+		}
+
+		bypass = {
+			NOT = { country_exists = YUG }
+		}
+
+		completion_reward = {
+		 ITA = {		
+                annex_country = {
+                    target = YUG
+                   
+                }		
+
+				#every_state = { limit = { is_core_of = YUG is_controlled_by = ITA } add_compliance = 100 }       
+			}
+		
+		if = {
+				limit = {country_exists = HUN}
+			HUN = {
+			add_state_core = 764
+			add_state_core = 45
+			
+			transfer_state = 764
+			transfer_state = 45
+			
+		}
+		}
+		if = {
+				limit = {country_exists = BUL}
+			BUL = {
+				add_state_core = 106
+			add_state_core = 803
+			
+			transfer_state = 106
+			transfer_state = 803
+			
+		}
+		}
+		if = {
+				limit = {
+				NOT = {country_exists = BUL}
+				country_exists = HUN
+				}
+			
+			HUN = {
+			
+			transfer_state = 764
+			transfer_state = 45
+			}
+			
+		}
+		if = {
+				limit = {
+				NOT = {country_exists = HUN}
+				country_exists = BUL
+				}
+			BUL = {
+			
+			transfer_state = 106
+			transfer_state = 803
+			}
+			
+			
+			}
+			
+		if = {
+				limit = {
+				NOT = {country_exists = BUL country_exists = HUN}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_greece_war_goal
+		icon = GFX_focus_ITA_mare_nostrum
+		cost = 1
+		prerequisite = {
+			focus = ITA_slovenia_dalmatia_claims
+		}
+		relative_position_id = ITA_ethiopian_victory
+		x = -2
+		y = 7
+			search_filters = { FOCUS_FILTER_ANNEXATION }
+			available = {
+			date > 1938.08.01
+				
+				}
+			bypass = {
+					
+				}
+					
+			completion_reward = {
+				 ITA = {		
+                annex_country = {
+                    target = GRE
+                   
+                }		
+
+				#every_state = { limit = { is_core_of = GRE is_controlled_by = ITA } add_compliance = 100 }      
+			}
+			if = {
+				limit = {
+				country_exists = BUL
+				}
+				BUL = {	
+				transfer_state = 731
+				transfer_state = 184
+				transfer_state = 77
+			}
+		}
+			if = {
+				limit = {
+				NOT = { country_exists = BUL } 
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_croatia_puppet
+		icon = GFX_focus_YUG_banovina_of_croatia
+		cost = 2
+		prerequisite = {
+			focus = ITA_annex_albania
+		}
+		relative_position_id = ITA_ethiopian_victory
+		x = -4
+		y = 6
+			search_filters = { FOCUS_FILTER_ANNEXATION }
+		
+			completion_reward = {
+					add_state_core = 103
+					add_state_core = 105
+					}
+
+	}
+	focus = {
+		id = ITA_german_aid
+		icon = GFX_goal_generic_military_deal
+		cost = 5
+		prerequisite = {
+			focus = ITA_german_rd_treaty
+		}
+			relative_position_id = ITA_ethiopian_victory
+		x = 0
+		y = 5
+			available = {
+				
+					is_in_faction_with = GER
+				}
+			completion_reward = {
+					add_ideas = ITA_german_millitary_cooperation_focus
+				}
+
+	}
+	focus = {
+		id = ITA_afrikakorps
+		icon = GFX_focus_generic_little_entente
+		cost = 10
+		prerequisite = {
+			focus = ITA_german_aid
+		}
+		relative_position_id = ITA_ethiopian_victory
+		x = 0
+		y = 6
+			available = {
+					custom_trigger_tooltip = {
+							tooltip = ITA_germ_italy_same_tt
+							OR = {
+									AND = {
+											has_government = fascism
+											GER = {
+													is_in_faction = yes
+													is_faction_leader = yes
+													has_government = fascism
+													country_exists = GER
+												}
+										}
+									AND = {
+											has_government = neutrality
+											GER = {
+													is_in_faction = yes
+													is_faction_leader = yes
+													has_government = neutrality
+													country_exists = GER
+												}
+										}
+								}
+						}
+					is_in_faction_with = GER
+					has_war_with = ENG
+				}
+			completion_reward = {
+					add_ideas = ITA_afriakorps_idea
+					add_tech_bonus = {
+							name = ITA_afrikakorps
+							bonus = 0.5
+							uses = 1
+							category = armor
+						}
+					add_tech_bonus = {
+							name = ITA_afrikakorps
+							bonus = 0.5
+							uses = 1
+							category = tactical_bomber
+						}
+					add_tech_bonus = {
+							name = ITA_afrikakorps
+							bonus = 0.5
+							uses = 1
+							category = cas_bomber
+						}
+				}
+
+	}
+
+	focus = {
+		id = ita_conquer_suez
+		icon = GFX_focus_generic_the_suez
+		cost = 1
+
+		x = 0
+		y = 7
+		prerequisite = { focus = ITA_afrikakorps}
+		relative_position_id = ITA_ethiopian_victory
+			ai_will_do = {
+					factor = 1
+				}
+			available = {
+				has_full_control_of_state = 452
+				has_full_control_of_state = 950
+				has_full_control_of_state = 447
+				has_full_control_of_state = 949
+				has_full_control_of_state = 907
+				has_full_control_of_state = 446
+				}
+			available_if_capitulated = yes
+			# Needs province based trigger to work properly
+			
+			completion_reward = {
+					add_ideas = ita_buff_cairo
+					ENG = { add_ideas = eng_debuff_cairo }
+				}
+
+	}
+
+
+	focus = {
+		id = ITA_armir
+		icon = GFX_focus_generic_little_entente
+		cost = 10
+		prerequisite = {
+			focus = ITA_german_aid
+		}
+		relative_position_id = ITA_ethiopian_victory
+		x = 2
+		y = 6
+			available = {
+					custom_trigger_tooltip = {
+							tooltip = ITA_germ_italy_same_tt
+							OR = {
+									AND = {
+											has_government = fascism
+											GER = {
+													is_in_faction = yes
+													is_faction_leader = yes
+													has_government = fascism
+													country_exists = GER
+												}
+										}
+									AND = {
+											has_government = neutrality
+											GER = {
+													is_in_faction = yes
+													is_faction_leader = yes
+													has_government = neutrality
+													country_exists = GER
+												}
+										}
+								}
+						}
+					is_in_faction_with = GER
+					GER = {
+							has_war_with = SOV
+						}
+				}
+			completion_reward = {
+					add_ideas = ITA_armir_idea
+					add_tech_bonus = {
+							name = ITA_armir
+							bonus = 1
+							uses = 1
+							category = infantry_weapons
+						}
+				}
+
+	}
+	
+		focus = {
+		id = ITA_remove_debuff
+		icon = GFX_focus_generic_little_entente
+		cost = 0
+		prerequisite = {
+			focus = ITA_armir
+		}
+		relative_position_id = ITA_ethiopian_victory
+		x = 2
+		y = 7
+			available = {
+				OR = {
+				has_war_with = SOV
+					is_in_faction_with = GER
+						GER = {
+						surrender_progress = 0.15
+							  }
+				     }
+			}
+			completion_reward = {
+					remove_ideas = no_war_with_sovs
+				}
+
+	}
+#		focus = {
+#		id = ITA_war_with_sov
+#		icon = GFX_focus_generic_little_entente
+#		cost = 0
+#		relative_position_id = ITA_ethiopian_victory
+#		x = 2
+#		y = 8
+#			available = {
+#					
+#					GER = {
+#							has_completed_focus = GER_ussr_war_goal
+#						}
+#				}
+#			completion_reward = {
+#				declare_war_on = { target = SOV    type = take_state_focus } 
+#				}
+#	}
+	focus = {
+		id = ITA_modernize_artillery
+		icon = GFX_goal_generic_army_artillery2
+		cost = 5
+		prerequisite = {
+			focus = ITA_reinforce_production
+		}
+		relative_position_id = ITA_army_reform
+		x = -1
+		y = 6
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+					add_tech_bonus = {
+							name = ITA_modernize_artillery
+							bonus = 1
+							uses = 2
+							category = artillery
+						}
+				}
+
+	}
+	
+
+	focus = {
+		id = ITA_fleetmass_italiano
+		icon = GFX_goal_bezumnie_vlojeniya
+		cost = 5
+		
+		available = { 
+				date < 1940.01.01	
+				date > 1939.01.01		 
+		}
+		relative_position_id = ITA_mare_nostrum
+		x = 0
+		y = 8
+			search_filters = { FOCUS_FILTER_RESEARCH }
+			completion_reward = {
+				add_timed_idea = { idea = bezumie_ships days = 365 }
+				add_offsite_building = { type = dockyard level = 10 }
+				}
+
+	}
+
+
+	}

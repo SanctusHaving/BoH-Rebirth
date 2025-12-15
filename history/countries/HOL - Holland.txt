@@ -1,0 +1,30 @@
+﻿capital = 7
+send_embargo = SOV
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+
+add_ideas = {
+ai_limiter
+}
+set_research_slots = 3
+set_stability = 0.75
+set_war_support = 0
+add_command_power = 10
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1933.4.26"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 93
+	fascism = 4
+	communism = 3
+}
+
+set_convoys = 150
+set_stability = 0.75
+

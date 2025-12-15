@@ -1,0 +1,32 @@
+
+state={
+	id=235
+	name="STATE_235"
+	manpower = 1316516
+	
+	state_category = rural
+	resources={
+		chromium=14 # was: 20
+	}
+
+	history={	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV
+		buildings = {
+			infrastructure = 3
+			air_base = 4
+			11694 ={
+				bunker = 10
+			}
+		}
+		add_core_of = SOV add_core_of = WST
+		victory_points = {
+			11694 3
+		}
+	}
+
+	provinces={
+		714 731 748 3748 6702 6718 6733 6750 6753 9688 9705 9707 9726 9742 11633 11661 11678 11690 11693 11694 11696 
+	}
+
+	local_supplies=0.0 
+}

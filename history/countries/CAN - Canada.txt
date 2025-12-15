@@ -1,0 +1,202 @@
+﻿capital = 276
+add_command_power = 200
+send_embargo = SOV
+add_offsite_building = { type = industrial_complex level = 13 }
+1936.1.2.13 = {
+   add_offsite_building = { type = industrial_complex level = 10 }	
+}
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 1
+			bonus = 3.0
+			category = category_modern_tank
+		}
+		add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 2
+			bonus = 3.0
+			category = nuclear2
+		}
+
+
+	set_oob = "CAN_1936_nsb"
+
+
+	set_naval_oob = "CAN_1936_naval_mtg"
+
+
+		set_air_oob = "CAN_1936_air_bba"
+set_technology = {	
+			early_fighter = 1
+			
+			early_bomber = 1
+			
+		}
+
+set_research_slots = 3
+set_country_flag = monroe_doctrine
+set_stability = 0.8
+set_war_support = 0.3
+
+recruit_character = CAN_mackenzie_king
+recruit_character = CAN_adrien_arcand
+recruit_character = CAN_tim_buck
+recruit_character = CAN_j_s_woodsworth
+recruit_character = CAN_thomas_victor_anderson
+recruit_character = CAN_charles_foulkes
+recruit_character = CAN_percival_john_montague
+recruit_character = CAN_bert_hoffmeister
+recruit_character = CAN_leonard_w_murray
+recruit_character = CAN_ht_bailliegrohman
+recruit_character = CAN_james_d_prentice
+recruit_character = CAN_harry_dewolf
+recruit_character = CAN_lloyd_samuel_breadner
+recruit_character = CAN_george_pearkes
+recruit_character = CAN_john_murchie
+recruit_character = CAN_harold_edwards
+recruit_character = CAN_frederick_m_w_harvey
+recruit_character = CAN_harry_crerar
+recruit_character = CAN_robert_leckie
+recruit_character = CAN_kenneth_stuart
+recruit_character = CAN_andrew_mcnaughton
+recruit_character = CAN_george_jones
+recruit_character = CAN_raymond_collishaw
+recruit_character = CAN_guy_simonds
+recruit_character = CAN_gino_verchiella
+recruit_character = CAN_alasdair_murray
+recruit_character = CAN_george_volkoff
+recruit_character = CAN_george_croil
+recruit_character = CAN_percy_nelles
+#recruit_character = CAN_robert_manion
+recruit_character = CAN_ian_a_mackenzie
+recruit_character = CAN_c_d_howe
+recruit_character = CAN_newton_wesley_rowell
+#recruit_character = CAN_chuck_crate
+recruit_character = CAN_james_ilsley
+#recruit_character = CAN_william_kashtan
+recruit_character = CAN_leo_richer_lafleche
+recruit_character = CAN_r_b_bennett
+#recruit_character = CAN_louis_st_laurent
+
+
+# Starting tech
+set_technology = {
+	air_base_construction = 1
+	bunker_construction = 1
+	coastal_bunker_construction = 1
+	anti_air_construction = 1
+	naval_base_construction = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	trench_warfare = 1
+	fleet_in_being = 1
+	basic_train = 1
+	boh_tank_radio_1 = 1
+		boh_tank_base_modules = 1
+		boh_tank_base_guns = 1
+		boh_tank_heavy_guns_1 = 1
+		boh_tank_medium_guns_1 = 1
+		boh_anti_air_gun_1 = 1
+		boh_basic_light_cannons = 1
+		
+		basic_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		basic_medium_tank_chassis = 1
+		motorised_infantry = 1
+	  
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "By Blood Alone" }
+	}
+	set_technology = {
+		early_fighter = 1
+		naval_bomber1 = 1
+		early_bomber = 1
+		
+	}
+}
+		create_equipment_variant = {
+		name = "Ch2"
+		type = heavy_tank_chassis_0
+		parent_version = 0
+		modules = {
+			main_armament_slot = tank_heavy_cannon
+			turret_type_slot = tank_heavy_two_man_tank_turret
+			suspension_type_slot = tank_christie_suspension
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_diesel_engine
+			special_type_slot_1 = tank_radio_1
+			special_type_slot_2 = secondary_turret_small_cannon
+			special_type_slot_3 = additional_machine_guns
+			special_type_slot_4 = squeezebore_adaptor
+		}
+		upgrades = {
+			tank_nsb_engine_upgrade = 14
+			tank_nsb_armor_upgrade = 4
+		}
+		icon = "GFX_CAN_basic_heavy_tank_medium"
+	}
+
+
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+
+	set_technology = {
+		early_destroyer = 1
+		early_light_cruiser = 1
+		transport = 1
+	}
+
+
+	set_technology = {
+		basic_naval_mines = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_cruiser = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+		mtg_transport = 1
+	}
+
+
+
+
+add_timed_idea = {idea = starting_production days = 10}
+	add_ideas = CAN_great_depression_1
+	add_ideas = CAN_conscription_crisis
+	set_cosmetic_tag = CAN_UK
+	add_ideas = no_refineries
+	add_to_tech_sharing_group = commonwealth_research
+
+
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.10.14"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic = 98
+	fascism = 1
+	communism = 1
+}
+
+set_convoys = 100
+set_stability = 0.75

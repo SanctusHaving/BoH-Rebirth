@@ -1,0 +1,231 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+ #################### 
+
+
+USA_marmon_herrington_organization = {
+	include = generic_infantry_tank_organization
+	icon = GFX_idea_marmon_herrington
+	allowed = {	
+		tag = USA 
+
+	}
+	#add_trait = {
+	#	token = USA_mio_trait_tank_cost
+	#	name = USA_mio_trait_tank_cost
+	#	icon = GFX_generic_mio_trait_icon_breakthrough
+	#	special_trait_background = yes
+	#	
+	#	position = { x=0 y=4 }  
+	#	relative_position_id = generic_mio_trait_heavy_tank_improvements
+	#	
+	#	available = { #Two FROM blocs to provide two different check marks in the UI
+	#		
+	#		FROM = {
+	#			has_completed_focus = USA_main_battle_tanks
+	#		}
+	#	}
+	#	
+	#	any_parent = { generic_mio_trait_heavy_tank_improvements }
+	#	
+	#	limit_to_equipment_type = { armor}
+	#	
+	#	equipment_bonus = {
+	#		build_cost_ic = -0.15
+	#	} 
+	#}
+}
+
+
+
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+
+USA_norfolk_naval_yard_organization = {
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_norfolk_naval_yard
+	allowed = {	
+		tag = USA 
+	}
+		trait = {
+		token = generic_mio_trait_long_range_cruising
+		name = generic_mio_trait_long_range_cruising
+		icon = GFX_generic_mio_trait_icon_naval_range
+
+		position = { x=3 y=4 }
+		
+		
+
+		equipment_bonus = {
+			naval_range = 0.6
+			fuel_consumption = 0.3
+		}
+	}
+}
+
+USA_electric_boat_company_organization = {
+	include = generic_raider_ship_organization
+	icon = GFX_idea_electric_boat_company
+	allowed = {	
+		tag = USA 
+	}
+}
+
+USA_brooklyn_naval_yard_organization = {
+	include = generic_escort_ship_organization
+	icon = GFX_idea_brooklyn_naval_yard
+	allowed = {	
+		tag = USA 
+	}
+	trait = {
+		token = generic_mio_trait_long_range_cruising
+		name = generic_mio_trait_long_range_cruising
+		icon = GFX_generic_mio_trait_icon_naval_range
+
+		position = { x=2 y=4 }
+		
+		
+
+		equipment_bonus = {
+			naval_range = 0.6
+			fuel_consumption = 0.3
+		}
+	}
+}
+
+USA_newport_news_shipbuilding_organization = {
+	include = generic_task_force_ship_organization
+	icon = GFX_idea_newport_news_shipbuilding
+	allowed = {	
+		tag = USA 
+	}
+	trait = {
+		token = generic_mio_trait_long_range_cruising
+		name = generic_mio_trait_long_range_cruising
+		icon = GFX_generic_mio_trait_icon_naval_range
+
+		position = { x=-1 y=-1 }
+		
+		
+
+		equipment_bonus = {
+			naval_range = 0.9
+			fuel_consumption = 0.6
+		}
+	}
+}
+
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+USA_north_american_aviation_organization = {
+	include = generic_light_aircraft_organization
+	icon = GFX_idea_north_american_aviation
+	
+	allowed = {	
+		tag = USA 
+	}
+	
+
+}
+
+USA_lockheed_organization = {
+	include = generic_medium_aircraft_organization
+	icon = GFX_idea_lockheed
+	
+	allowed = {	
+		tag = USA 
+	}
+}
+
+USA_douglas_aircraft_company_organization = {
+	include = generic_cas_aircraft_organization
+	icon = GFX_idea_douglas_aircraft_company
+	
+	allowed = {	
+		tag = USA 
+	}
+}
+
+USA_boeing_organization = {
+	include = generic_heavy_aircraft_organization
+	icon = GFX_idea_boeing
+	
+	allowed = {	
+		tag = USA 
+	}
+	
+	
+}
+
+USA_grumman_organization = {
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_grumman
+	
+	allowed = {	 
+		tag = USA 
+	}
+}
+
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################
+
+USA_springfield_armory_organization = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_springfield_armory
+	
+	allowed = {	 
+		tag = USA 
+	}
+}
+
+USA_ford_motor_company_organization = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_ford_motor_company
+	
+	allowed = {	 
+		
+			tag = USA 
+		
+	}
+}
+USA_rock_island_arsenal_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_rock_island_arsenal
+	
+	allowed = {	 
+		tag = USA 
+
+	}
+}

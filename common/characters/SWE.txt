@@ -1,0 +1,15 @@
+characters={
+	SWE_per_albin_hansson={
+		name=Vive_La_Hirohito
+		portraits={
+			civilian={
+				large="gfx/leaders/SWE/Portrait_Sweden_Per_Albin_Hansson.dds"
+			}
+		}
+		country_leader={
+			ideology=socialism
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

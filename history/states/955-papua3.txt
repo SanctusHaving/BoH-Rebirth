@@ -1,0 +1,30 @@
+
+state={
+	id=955
+	name="STATE_955"
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = AST add_core_of = AST }
+		owner = AST
+		add_core_of = WST
+		buildings = {
+			infrastructure = 3
+			air_base = 2
+			13485 = { naval_base = 2 }
+		}
+		victory_points = { 13485 5 }
+	}
+
+	provinces={
+		13442 13455 13457 13458 13464 13465 13473 13475 13478 13480 13481 13482 13485 13490 13491 13493 13496 
+	}
+	manpower = 1
+	buildings_max_level_factor=1.000
+	state_category=enclave
+	local_supplies=0.000
+}

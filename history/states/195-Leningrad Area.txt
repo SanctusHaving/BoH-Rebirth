@@ -1,0 +1,41 @@
+
+state={
+	id=195
+	name="STATE_195"
+	manpower = 3750158
+		
+	state_category = metropolis
+
+	history={	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV	add_dynamic_modifier = { modifier = SOV_defend_moscow scope = SOV }
+		victory_points = {
+			3151 30.0
+		}
+		victory_points = {
+			6174 2
+		}
+		buildings = {
+			infrastructure = 4 #was: 7
+			arms_factory = 3
+	
+			dockyard = 3
+			air_base = 30
+			3151 ={
+				naval_base = 10
+				coastal_bunker = 5
+			}
+			149 ={
+				naval_base = 5
+				
+			}
+		}
+		add_core_of = SOV add_core_of = WST
+		
+	}
+
+	provinces={
+		79 149 3151 6174 11068 
+	}
+
+	local_supplies=11.0 
+}

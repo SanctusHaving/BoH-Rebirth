@@ -1,0 +1,936 @@
+division_template = {
+	name = "Bad Times"			
+	division_names_group = JAP_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	anti_air = { x = 0 y = 1 }
+       	anti_tank = { x = 0 y = 2 }
+	}
+}
+
+##### OOB #####
+units = {
+
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 10120
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	
+	division= {
+		location = 4136
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4136
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4136
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4136
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4136
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 4136
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1130
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1130
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1130
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1130
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1130
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1130
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1130
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9992
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9992
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	
+	division= {
+		location = 9992
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9992
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9992
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9992
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9977
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 9977
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9977
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9977
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9977
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9977
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 11954
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 11954
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 11954
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 11954
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 11954
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	
+		division= {
+		location = 11954
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 4060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 13337
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 13270
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1060
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1149
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}	
+	division= {
+		location = 1149
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1149
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1149
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1149
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 1149
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9994
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9994
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9994
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9994
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9994
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	division= {
+		location = 9994
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 12058
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 12058
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 12058
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 12058
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 12058
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 12058
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 9940
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}	
+		division= {
+		location = 9940
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}	
+		division= {
+		location = 9940
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}	
+		division= {
+		location = 9940
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}	
+		division= {
+		location = 9940
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}	
+		division= {
+		location = 9940
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}	
+		division= {
+		location = 10007
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}	
+		division= {
+		location = 10007
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 10007
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 10007
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 10007
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 10007
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 6550
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 6550
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 6550
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 6550
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 6550
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 6550
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 8435
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 8435
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 8435
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 8435
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 8435
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+		division= {
+		location = 8435
+		division_template = "Bad Times"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.01
+	}
+	}

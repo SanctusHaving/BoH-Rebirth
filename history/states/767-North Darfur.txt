@@ -1,0 +1,23 @@
+
+state={
+	id=767
+	name="STATE_767"
+
+	history={
+		 
+		owner = WST
+		buildings = {
+			infrastructure = 0
+
+		}
+
+	}
+
+	provinces={
+		10900 
+	}
+	manpower=8143
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=0.000
+}

@@ -1,0 +1,98 @@
+﻿capital = 43
+add_command_power = 200
+add_offsite_building = { type = industrial_complex level = 5 }
+add_timed_idea = {idea = starting_production days = 10}
+send_embargo = SOV
+send_embargo = USA
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+
+add_ideas = general_staff
+add_ideas = HUN_interventionism
+set_research_slots = 3
+set_stability = 0.7
+set_war_support = 0.6
+set_convoys = 100
+set_technology = {
+	air_base_construction = 1
+	bunker_construction = 1
+	coastal_bunker_construction = 1
+	anti_air_construction = 1
+	naval_base_construction = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_desertinfantry = 1
+	motorised_infantry = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	basic_train = 1
+	fuel_silos = 1
+	transport = 1
+	  
+	boh_tank_base_modules = 1
+	boh_tank_base_guns = 1
+	boh_anti_air_gun_1 = 1
+	boh_basic_light_cannons = 1
+}
+
+set_technology = {
+	gwtank_chassis = 1
+	basic_light_tank_chassis = 1
+	}
+
+set_technology = {
+	early_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	basic_battery = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	mtg_transport = 1
+	}
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1935.3.31"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 25
+	fascism = 31
+	neutrality = 44
+}
+
+recruit_character = HUN_miklos_horthy
+recruit_character = HUN_matyas_rakosi
+recruit_character = HUN_arpad_szakasits
+recruit_character = HUN_geza_lakatos
+recruit_character = HUN_ivan_hindy
+recruit_character = HUN_karoly_beregfy
+recruit_character = HUN_lajos_veress
+recruit_character = HUN_ferenc_feketehalmyczeydner
+recruit_character = HUN_istvan_szechenyi
+recruit_character = HUN_francois_deak
+recruit_character = HUN_gyorgy_jendrassik
+recruit_character = HUN_jeno_ratz
+recruit_character = HUN_henrik_werth
+recruit_character = HUN_hugo_sonyi
+recruit_character = HUN_gusztav_jany
+recruit_character = HUN_dezso_laszlo
+recruit_character = HUN_shvoy_kalman
+recruit_character = HUN_bela_rakosi
+recruit_character = HUN_kalman_kanya
+recruit_character = HUN_jozsef_szell
+recruit_character = HUN_vilmos_roder
+recruit_character = HUN_zoltan_tildy
+recruit_character = HUN_laszlo_rajk
+recruit_character = HUN_kalman_daranyi
+recruit_character = HUN_lajos_remenyi_schneller
+recruit_character = HUN_gusztav_gratz
+recruit_character = HUN_gyula_gombos_de_jakfa
+recruit_character = HUN_otto_von_habsburg
+recruit_character = HUN_franz_friedrich

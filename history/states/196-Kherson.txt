@@ -1,0 +1,32 @@
+
+state={
+	id=196
+	name="STATE_196"
+	manpower = 728363
+	
+	state_category = rural
+	
+	resources={
+		chromium=15 # was: 22
+	}
+
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		victory_points = {
+			721 1
+		}
+		owner = SOV
+		buildings = {
+			infrastructure = 3 #was: 5
+			air_base = 3
+		}
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+	}
+
+	provinces={
+		568 721 737 767 3573 6771 9712 11715 
+	}
+
+	local_supplies=0.0 
+}

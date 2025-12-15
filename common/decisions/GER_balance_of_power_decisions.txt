@@ -1,0 +1,356 @@
+GER_balance_of_power_category = {
+	ger_SS_influence = {
+		available = {
+			
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+
+		modifier = {
+			
+		}
+
+		days_remove = 30
+		days_re_enable = 90
+
+		cost = 25
+		complete_effect = {
+			GER_bop_medium_increase_effect = yes
+		}
+
+		
+	}	
+	ger_wehrmacht_influence = {
+		available = {
+			
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+
+		modifier = {
+			
+		}
+
+		days_remove = 30
+		days_re_enable = 90
+
+		cost = 25
+		complete_effect = {
+			GER_bop_medium_decrease_effect = yes
+		}
+
+		
+	}	
+
+
+
+	ger_ss_norway ={
+		icon = generic_air
+
+		available = {
+			date > 1942.06.01
+			controls_state = 110
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+			
+		}
+
+		complete_effect = {
+			110 = {
+				
+				add_manpower = -1410000
+				
+			}
+			142 = {
+				
+				add_manpower = -880940
+				
+			}
+			143 = {
+		
+				add_manpower = -280270
+				
+			}
+			144 = {
+			
+				add_manpower = -355250
+				
+			}
+			67 = {
+				
+				add_manpower = 1926460
+				
+			}
+			67 = {
+				
+				add_manpower = 1000000
+				
+			}
+		}
+	}
+	ger_ss_benelux ={
+		icon = generic_air
+
+		available = {
+			date > 1942.06.01
+			controls_state = 7
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+			
+		}
+
+		complete_effect = {
+			7 = {
+				
+				add_manpower = -2120000
+				
+			}
+			7 = {
+				
+				add_manpower = -2000000
+				
+			}
+			35 = {
+				
+				add_manpower = -1440000
+				
+			}
+			6 = {
+				
+				add_manpower = -2000000
+				
+			}
+			6 = {
+				
+				add_manpower = -300000
+				
+			}
+			6 = {
+				
+				add_manpower = -2000000
+				
+			}
+			51 = {
+				
+				add_manpower = 2120000
+				
+			}
+			51 = {
+				
+				add_manpower = 2000000
+				
+			}
+			51 = {
+				
+				add_manpower = 1440000
+				
+			}
+			51 = {
+				
+				add_manpower = 2000000
+				
+			}
+			51 = {
+				
+				add_manpower = 1740000
+				
+			}
+			51 = {
+				
+				add_manpower = 1000000
+				
+			}
+			
+		}
+	}
+	ger_ss_denmark ={
+		icon = generic_air
+
+		available = {
+			date > 1942.06.01
+			controls_state = 99
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+			
+		}
+
+		complete_effect = {
+			99 = {
+			
+				add_manpower = -1670000
+				
+			}
+			52 = {
+		
+				add_manpower = 1670000
+				
+			}
+		}
+	}
+	
+	ger_wehrmacht_fra ={
+		icon = generic_air
+
+		available = {
+			
+			controls_state = 16
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+			
+		}
+
+		complete_effect = {
+			
+			16 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			785 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			15 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			18 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			30 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			17 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			
+		}
+		}
+	
+	ger_wehrmacht_ben ={
+		icon = generic_air
+
+		available = {
+			date>1940.09.01
+			controls_state = 35
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+			
+		}
+
+		complete_effect = {
+			36 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			35 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			34 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			6 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			8 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			7 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+		}
+	}
+	ger_wehrmacht_den ={
+		icon = generic_air
+
+		available = {
+			date>1940.09.01
+			controls_state = 37
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+			
+		}
+
+		complete_effect = {
+			99 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			37 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+				
+		}
+	}
+	ger_wehrmacht_nor ={
+		icon = generic_air
+
+		available = {
+			date>1940.09.01
+			controls_state = 110
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+			
+		}
+
+		complete_effect = {
+			110 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			142 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+		}
+	}
+}

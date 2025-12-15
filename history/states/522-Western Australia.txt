@@ -1,0 +1,39 @@
+
+state={
+	id=522
+	name="STATE_522"
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = AST add_core_of = AST }
+		owner = AST
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			10475 = {
+				naval_base = 1
+				coastal_bunker = 1
+
+			}
+
+		}
+		victory_points = {
+			10475 20 
+		}
+		add_core_of = AST
+
+	}
+
+	provinces={
+		4517 10475 10487 10937 12308 13607 13608 13610 13611 13612 13613 13614 13615 13616 13617 13618 13619 13620 13621 13622 13623 13624 13625 13627 13632 13634 
+	}
+	manpower=317200
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

@@ -1,0 +1,37 @@
+
+state={
+	id=921
+	name="STATE_921"
+	resources={
+		rubber=25.000
+		oil=2.000
+		steel=27 # was: 35
+	}
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = HOL add_core_of = HOL }
+		add_dynamic_modifier = { modifier = south_east_asian_jungles }
+		owner = HOL
+		add_core_of = HOL
+		buildings = {
+			infrastructure = 3
+				1316 = {
+				naval_base = 1
+
+			}
+		}
+
+	}
+
+	provinces={
+		1304 1316 4279 4335 4409 7227 8221 10282 10310 12129 12955 13371 
+	}
+	manpower=1
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

@@ -1,0 +1,29 @@
+state=
+{
+	id=645
+	name="STATE_645"
+	manpower=1018
+	state_category = small_island
+	history=
+{ 1936.1.1.13 = { owner = WST add_core_of = WST } 1936.1.1.14 = { owner = JAP   }
+		owner = JAP
+		 
+		buildings = {
+			infrastructure = 4
+			air_base = 1
+			13356 = {
+				naval_base = 10
+
+			}
+		}
+		victory_points = {
+			13025 20
+		 }
+
+	}
+	provinces={
+		13025  13347 13348 13349 13350 13351 13352 13353 13354 13355 13356 13357 13358
+	}
+
+	local_supplies=0.0 
+}

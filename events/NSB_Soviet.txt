@@ -1,0 +1,311 @@
+###########################
+# NSB Soviet Events
+###########################
+
+add_namespace = NSB_soviet_paranoia_system_events
+add_namespace = NSB_soviet_propaganda_capmaign_events
+add_namespace = NSB_soviet_foreign_politics_events
+add_namespace = NSB_soviet_academy_of_sciences
+add_namespace = NSB_soviet_atomic_bomb_project
+add_namespace = NSB_soviet_five_year_plan
+add_namespace = NSB_soviet_great_patriotic_war
+add_namespace = NSB_soviet_soviet_german_trade_agreement
+add_namespace = NSB_soviet_policies_of_collective_security
+add_namespace = NSB_soviet_comecon
+add_namespace = NSB_soviet_spanish_civil_war
+add_namespace = NSB_soviet_planned_economy
+add_namespace = NSB_Soviet_fascist_civil_war
+add_namespace = NSB_soviet_communist_civil_war
+add_namespace = NSB_soviet_permanent_revolution
+add_namespace = NSB_soviet_for_the_common_good
+add_namespace = NSB_soviet_civil_war_common
+add_namespace = NSB_soviet_fascist_tsarist
+add_namespace = NSB_soviet_nationalist
+
+
+#########################
+### INTRO TO PARANOIA ###
+#########################
+
+
+
+
+########  ########   #######  ########     ###     ######      ###    ##    ## ########     ###    
+##     ## ##     ## ##     ## ##     ##   ## ##   ##    ##    ## ##   ###   ## ##     ##   ## ##   
+##     ## ##     ## ##     ## ##     ##  ##   ##  ##         ##   ##  ####  ## ##     ##  ##   ##  
+########  ########  ##     ## ########  ##     ## ##   #### ##     ## ## ## ## ##     ## ##     ## 
+##        ##   ##   ##     ## ##        ######### ##    ##  ######### ##  #### ##     ## ######### 
+##        ##    ##  ##     ## ##        ##     ## ##    ##  ##     ## ##   ### ##     ## ##     ## 
+##        ##     ##  #######  ##        ##     ##  ######   ##     ## ##    ## ########  ##     ## 
+
+
+#Propaganda Dispatcher - Left Slot - Used to update Campaign GFX when it's old.
+country_event = {
+	id = NSB_soviet_propaganda_capmaign_events.101
+	title = NSB_soviet_propaganda_capmaign_events.101.t
+	desc = NSB_soviet_propaganda_capmaign_events.101.desc
+	
+	is_triggered_only = yes
+
+	trigger = {
+		check_variable = { SOV_propaganda_left_poster_to_age = SOV_poster_left_icon_frame } #So that this does not happen if a propaganda is cancelled, breaking everything
+	}
+
+	hidden = yes
+
+	immediate = {
+		set_country_flag = SOV_propaganda_left_slot_is_old_flag
+		#log = "I AM HERE: LEFT FRAME IS [?SOV_poster_left_icon_frame] // POSTER TO AGE IS [?SOV_propaganda_left_poster_to_age]" #Debug
+	}
+}
+
+#Propaganda Dispatcher - Center Slot - Used to update Campaign GFX when it's old.
+country_event = {
+	id = NSB_soviet_propaganda_capmaign_events.102
+	title = NSB_soviet_propaganda_capmaign_events.102.t
+	desc = NSB_soviet_propaganda_capmaign_events.102.desc
+	
+	is_triggered_only = yes
+
+	trigger = {
+		check_variable = { SOV_propaganda_center_poster_to_age = SOV_poster_center_icon_frame } #So that this does not happen if a propaganda is cancelled, breaking everything
+	}
+
+	hidden = yes
+
+	immediate = {
+		set_country_flag = SOV_propaganda_center_slot_is_old_flag
+		#log = "I AM HERE: CENTER FRAME IS [?SOV_poster_center_icon_frame] // POSTER TO AGE IS [?SOV_propaganda_center_poster_to_age]" #Debug
+	}
+}
+
+#Propaganda Dispatcher - Right Slot - Used to update Campaign GFX when it's old.
+country_event = {
+	id = NSB_soviet_propaganda_capmaign_events.103
+	title = NSB_soviet_propaganda_capmaign_events.103.t
+	desc = NSB_soviet_propaganda_capmaign_events.103.desc
+	
+	is_triggered_only = yes
+
+	trigger = {
+		check_variable = { SOV_propaganda_right_poster_to_age = SOV_poster_right_icon_frame } #So that this does not happen if a propaganda is cancelled, breaking everything
+	}
+
+	hidden = yes
+
+	immediate = {
+		set_country_flag = SOV_propaganda_right_slot_is_old_flag
+		#log = "I AM HERE: RIGHT FRAME IS [?SOV_poster_right_icon_frame] // POSTER TO AGE IS [?SOV_propaganda_right_poster_to_age]" #Debug
+	}
+}
+
+# YOUNG BUILDERS OF COMMUNISM - event for SOV's puppets
+country_event = {
+	id = NSB_soviet_propaganda_capmaign_events.1
+	title = NSB_soviet_propaganda_capmaign_events.1.t
+	desc = NSB_soviet_propaganda_capmaign_events.1.desc
+	picture = GFX_report_event_SOV_young_builders_of_communism
+	
+	is_triggered_only = yes
+
+	option = { #OK
+		name = NSB_soviet_propaganda_capmaign_events.1.a
+
+		add_timed_idea = {
+			idea = SOV_young_builders_of_communism
+			days = SOV.SOV_default_propaganda_campaign_duration
+		}
+	}
+}
+
+# LONG LIVE TO PEACE - event for SOV (peace broken as attacker)
+country_event = {
+	id = NSB_soviet_propaganda_capmaign_events.2
+	title = NSB_soviet_propaganda_capmaign_events.2.t
+	desc = NSB_soviet_propaganda_capmaign_events.2.desc
+	picture = GFX_report_event_SOV_young_builders_of_communism
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = SOV_punished_for_breaking_flag
+			add_timed_idea = {
+				idea = SOV_broken_peace_dreams_attacker
+				days = 180
+			}
+			#RESET PROPAGANDA CAMPAIGN
+			set_rule = { can_send_volunteers = yes }
+			clr_country_flag = SOV_propaganda_peace_active_flag
+			set_variable = { SOV_propaganda_campaign_to_remove = 25 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+		}
+	}
+
+	option = { #OK
+		name = NSB_soviet_propaganda_capmaign_events.2.a
+
+		effect_tooltip = {
+			add_timed_idea = {
+				idea = SOV_broken_peace_dreams_attacker
+				days = 180
+			}
+		}
+	}
+}
+
+# LONG LIVE TO PEACE - event for SOV (peace broken as defender)
+country_event = {
+	id = NSB_soviet_propaganda_capmaign_events.3
+	title = NSB_soviet_propaganda_capmaign_events.2.t
+	desc = NSB_soviet_propaganda_capmaign_events.3.desc
+	picture = GFX_report_event_SOV_young_builders_of_communism
+
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = SOV_punished_for_breaking_flag
+			add_timed_idea = {
+				idea = SOV_broken_peace_dreams_defender
+				days = 180
+			}
+			#RESET PROPAGANDA CAMPAIGN
+			set_rule = { can_send_volunteers = yes }
+			clr_country_flag = SOV_propaganda_peace_active_flag
+			set_variable = { SOV_propaganda_campaign_to_remove = 25 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+		}
+	}
+
+	option = { #OK
+		name = NSB_soviet_propaganda_capmaign_events.3.a
+
+		effect_tooltip = {
+			add_timed_idea = {
+				idea = SOV_broken_peace_dreams_defender
+				days = 180
+			}
+		}
+	}
+}
+
+
+
+
+# Event for GER: Vlasov captured/collaborates
+country_event = {
+	id = NSB_soviet_fascist_tsarist.32
+	title = NSB_soviet_fascist_tsarist.32.t
+	desc = NSB_soviet_fascist_tsarist.32.desc
+	picture = GFX_report_event_soviet_soldiers
+
+	fire_only_once = yes
+	
+	trigger = {
+		original_tag = GER
+		has_war_with = SOV
+		SOV = {
+			has_government = communism
+			has_country_leader = { character = SOV_iosif_stalin ruling_only = yes }
+			surrender_progress > 0.25
+		}
+		has_dlc = "No Step Back"
+	}
+
+	mean_time_to_happen = {
+		days = 14
+	}
+
+	# A great idea!
+	option = {
+		name = NSB_soviet_fascist_tsarist.32.a
+		SOV = {
+			SOV_andrey_vlasov = {
+				set_nationality = GER
+			}
+		}
+		division_template = {
+			name = "Russische Freiwilligendivision"
+			template_counter = 4
+			division_names_group = GER_Inf_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				artillery_brigade = { x = 2 y = 1 }
+				artillery_brigade = { x = 2 y = 2 }
+			}
+			support = {
+				recon = { x = 0 y = 0 }
+				engineer = { x = 0 y = 1 }
+			}
+		}
+		random_controlled_state = {
+			limit = {
+				is_core_of = SOV
+			}
+			create_unit = {
+				division = "name = \"600. (russ.) Infanterie-Division\" division_template = \"Russische Freiwilligendivision\" start_experience_factor = 0.3"
+				owner = GER
+			}
+			create_unit = {
+				division = "name = \"650. (russ.) Infanterie-Division\" division_template = \"Russische Freiwilligendivision\" start_experience_factor = 0.3"
+				owner = GER
+			}
+			create_unit = {
+				division = "name = \"700. (russ.) Infanterie-Division\" division_template = \"Russische Freiwilligendivision\" start_experience_factor = 0.3"
+				owner = GER
+			}
+		}
+		SOV = {
+			clr_country_flag = vlasov_owner_flag
+			country_event = { id = NSB_soviet_fascist_tsarist.33 hours = 12 }
+		}
+		set_country_flag = vlasov_owner_flag
+	}
+
+	# Let's not
+	option = {
+		name = NSB_soviet_fascist_tsarist.32.b
+		SOV = {
+			SOV_andrey_vlasov = {
+				set_nationality = GER
+				set_character_flag = vlasov_imprisoned_flag
+			}
+		}
+		SOV = {
+			clr_country_flag = vlasov_owner_flag
+			country_event = { id = NSB_soviet_fascist_tsarist.33 hours = 12 }
+		}
+		set_country_flag = vlasov_owner_flag
+	}
+}
+
+# Event for SOV: Vlasov captured
+country_event = {
+	id = NSB_soviet_fascist_tsarist.33
+	title = NSB_soviet_fascist_tsarist.32.t
+	desc = NSB_soviet_fascist_tsarist.33.desc
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+
+	# Unfortunate
+	option = {
+		name = NSB_soviet_fascist_tsarist.33.a
+		effect_tooltip = {
+			SOV_andrey_vlasov = {
+				set_nationality = GER
+			}
+		}
+	}
+}

@@ -1,0 +1,33 @@
+
+state={
+	id=665
+	name="STATE_665"
+	resources={
+		oil=10.000
+	}
+
+	history={	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = FRA
+		victory_points = {
+			7005 1 
+		}
+		buildings = {
+			infrastructure = 3
+
+		}
+		add_dynamic_modifier = {
+			modifier = african_fight
+			days = 2920
+
+		}
+
+	}
+
+	provinces={
+		1105 1901 3987 4992 5095 7005 9983 10026 10082 10731 11935 11957 12000 
+	}
+	manpower=427824
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

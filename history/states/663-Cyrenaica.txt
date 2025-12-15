@@ -1,0 +1,35 @@
+
+state={
+	id=663
+	name="STATE_663"
+	resources={
+		oil=10.000
+	}
+
+	history={	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = ITA
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+
+		}
+		 
+		victory_points = {
+			9977 3 
+		}
+		add_dynamic_modifier = {
+			modifier = african_fight
+			days = 2920
+
+		}
+
+	}
+
+	provinces={
+		1060 1062 1186 2064 4060 4063 4133 4200 7063 7139 7206 7216 7987 8128 9977 10049 10785 11951 12025 12079 12099 12849 13078 13270 13271 13306 13307 13308 13337 13339 13340 13341 13343 
+	}
+	manpower=8808
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=0.000
+}

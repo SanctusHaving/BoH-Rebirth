@@ -1,0 +1,146 @@
+sub_units = {
+
+	modern_armor = {
+		abbreviation = "OTK"
+		sprite = "medium_armor"
+		map_icon_category = armored
+		priority = 2510
+		ai_priority = 3510
+		active = yes
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_common_tanks
+			category_modern_tank
+			category_tank
+			category_front_line
+			category_all_armor
+			category_army
+		}
+		
+		
+
+		combat_width = 2
+
+		need = {
+			modern_tank_chassis = 40
+		}
+		manpower = 500
+		max_organisation = 15
+		max_strength = 2
+		default_morale = 0.3
+		training_time = 180
+		weight = 1.5
+		
+		supply_consumption = 0.25
+
+		breakthrough = 1
+
+		#Tanks are awesome
+		# soft_attack = 0.5
+
+		suppression = 2.5
+		desert = {
+		}
+		forest = {
+		attack = -0.05
+		defence = -0.05
+		}
+		hills = 	{
+		}
+		mountain = 	{
+		    attack = -0.3
+			defence = -0.3
+			movement = -0.4
+		}
+		jungle = {
+		    attack = -0.1
+			movement = 0.2
+		}
+		marsh = {
+		    attack = -0.1
+			defence = -0.05
+		}
+		urban = {
+			attack = -0.2
+			defence = -0.2
+		}
+		river = { 
+			attack = -0.15 
+		}
+		amphibious = { 
+			attack = -0.9
+		}
+		african_plains = {
+
+		}
+		
+		african_forest = {
+		    attack = -0.05
+		}	
+		
+		african_hills = {
+		}	
+		
+		african_mountain = 	{
+		    attack = -0.25
+			defence = -0.25
+			movement = -0.2
+		}
+		
+		african_jungle = {
+		    attack = -0.1		
+			movement = -0.2
+			defence = -0.05
+		}
+		
+		african_marsh = {
+			attack = -0.1
+			defence = -0.05
+			movement = 0.1
+		}		
+		
+		african_urban = {
+			attack = -0.45
+			defence = -0.3
+		
+		}
+		asian_plains = {
+		}
+		
+		asian_forest = {
+		    attack = -0.05
+			defence = -0.05
+		}	
+		
+		asian_hills = {
+		}	
+		
+		asian_mountain = 	{
+		    attack = -0.3
+			defence = -0.3
+			movement = -0.4
+		}
+		
+		asian_desert= {
+		}
+		
+		asian_marsh = {
+		    attack = -0.1
+			defence = -0.05
+		}		
+		
+		asian_urban = {
+			attack = -0.2
+			defence = -0.2
+		}
+		qattara = {
+			attack = -0.1
+		}
+	}
+}

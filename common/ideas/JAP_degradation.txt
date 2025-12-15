@@ -1,0 +1,236 @@
+ideas = {
+
+	country = {
+	
+		Economic_degradation_100 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.075
+				industrial_capacity_dockyard = -0.075
+			}
+		}
+		
+		Economic_degradation_1 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.1
+				industrial_capacity_dockyard = -0.1
+				local_resources_factor = -0.05
+			}
+		}
+
+		Economic_degradation_2 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.2
+				local_resources_factor = -0.1
+			}
+		}
+
+		Economic_degradation_3 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.3
+				industrial_capacity_dockyard = -0.3
+				local_resources_factor = -0.15
+			}
+		}
+
+		Economic_degradation_4 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.4
+				industrial_capacity_dockyard = -0.4
+				local_resources_factor = -0.2
+			}
+		}
+
+		Economic_degradation_5 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.50
+				industrial_capacity_dockyard = -0.50
+				local_resources_factor = -0.25
+			}
+		}
+
+		Economic_degradation_6 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.60
+				industrial_capacity_dockyard = -0.60
+				local_resources_factor = -0.3
+			}
+		}
+
+		Economic_degradation_7 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.70
+				industrial_capacity_dockyard = -0.70
+				local_resources_factor = -0.35
+			}
+		}
+
+		Economic_degradation_8 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.80
+				industrial_capacity_dockyard = -0.80
+				local_resources_factor = -0.4
+			}
+		}
+
+		Economic_degradation_9 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -0.90
+				industrial_capacity_dockyard = -0.90
+				local_resources_factor = -0.45
+			}
+		}
+
+		Economic_degradation_10 = {
+			name = Economic_degradation
+			allowed = {
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				has_government = fascism
+			}
+
+			removal_cost = -1
+
+			picture = ger_mefo_bills
+
+			modifier = {
+				industrial_capacity_factory = -1
+				industrial_capacity_dockyard = -1
+				local_resources_factor = -0.5
+			}
+		}
+
+	}
+}

@@ -1,0 +1,225 @@
+﻿capital = 46
+add_command_power = 200
+send_embargo = SOV
+send_embargo = VIC
+  1936.1.2.13 = {
+   add_offsite_building = { type = industrial_complex level = 10 }	
+}
+add_timed_idea = {idea = starting_production days = 10}
+add_offsite_building = { type = industrial_complex level = 6 } 
+add_ideas = general_staff
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 1
+			bonus = 3.0
+			category = category_modern_tank
+		}
+		add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 2
+			bonus = 3.0
+			category = nuclear2
+		}
+
+	set_oob = "ROM_1936_nsb"
+
+
+		set_naval_oob = "ROM_1936_naval_mtg"
+	
+
+set_technology = {	
+			early_fighter = 1
+			
+			CAS1 = 1
+			 
+
+			early_bomber = 1
+		
+			scout_plane1 = 1
+	
+		}
+
+
+set_research_slots = 3
+set_stability = 0.7
+set_war_support = 0.7
+
+recruit_character = ROM_gheorghe_tatarescu
+recruit_character = ROM_constantin_ion_parhon
+recruit_character = ROM_armand_calinescu
+recruit_character = ROM_corneliu_codreanu
+recruit_character = ROM_petre_dumitrescu
+recruit_character = ROM_ion_antonescu
+recruit_character = ROM_ioan_mihail_racovita
+recruit_character = ROM_gheorghe_avramescu
+recruit_character = ROM_constantin_sanatescu
+recruit_character = ROM_horia_macellariu
+recruit_character = ROM_gheorghe_potopeanu
+recruit_character = ROM_emanoil_ionescu
+recruit_character = ROM_gheorghe_mihail
+recruit_character = ROM_ermil_gheorghiu
+recruit_character = ROM_nicolae_sova
+recruit_character = ROM_gheorghe_jienescu
+recruit_character = ROM_paul_teodorescu
+recruit_character = ROM_gheorghe_vasiliu
+
+recruit_character = ROM_petru_groza
+
+recruit_character = ROM_nicolae_malaxa
+recruit_character = ROM_mihail_sturdza
+recruit_character = ROM_gheorghe_argeseanu
+recruit_character = ROM_king_michael
+recruit_character = ROM_octavian_goga
+
+# Starting tech
+set_technology = {
+	air_base_construction = 1
+	bunker_construction = 1
+	coastal_bunker_construction = 1
+	anti_air_construction = 1
+	naval_base_construction = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_desertinfantry = 1
+	motorised_infantry = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	basic_train = 1
+	fuel_silos = 1
+	transport = 1
+	  
+	boh_tank_base_modules = 1
+	boh_tank_base_guns = 1
+	boh_anti_air_gun_1 = 1
+	boh_basic_light_cannons = 1
+}
+
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+
+	set_technology = {
+	
+		early_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		basic_battery = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+		mtg_transport = 1
+	}
+
+
+
+
+
+
+
+
+set_convoys = 100
+
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1933.12.20"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 20
+	fascism = 18
+	communism = 2
+	neutrality = 60
+}
+
+
+### VARIANTS ###
+# 1936 Start #
+if = {
+	limit = {
+		has_dlc = "By Blood Alone"
+	}
+	create_equipment_variant = {
+		name = "IAR 14" 
+		type = small_plane_airframe_0
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+				fixed_auxiliary_weapon_slot_1 = light_mg_4x
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = drop_tanks
+				special_type_slot_2 = lmg_defense_turret_2x
+		}
+		icon = "GFX_ROM_fighter1_medium"
+	}
+}
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	# Submarines #
+	create_equipment_variant = {
+		name = "Delfinul Class"				
+		type = ship_hull_submarine_2
+		name_group = ROM_SS_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_1
+			fixed_ship_engine_slot = sub_ship_engine_1
+			rear_1_custom_slot = ship_torpedo_sub_1
+		}
+	}
+	# Destroyers #
+	create_equipment_variant = {
+		name = "Marasti Class"				
+		type = ship_hull_light_1
+		name_group = ROM_DD_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = light_ship_engine_1
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = empty
+		}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Regele Ferdinand Class"	
+		type = ship_hull_light_1
+		name_group = ROM_DD_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = light_ship_engine_1
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}
+}
+
+# 1939 Start #
+1939.1.1 = {
+	if = {
+		limit = { not = { has_dlc = "Man the Guns" } }
+		# Ship variants #
+	}
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+	}
+}

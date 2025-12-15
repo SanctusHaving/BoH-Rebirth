@@ -1,0 +1,1297 @@
+#Category allowed for JAP
+
+
+	JAP_dock_buffs = {	
+	
+		ship_cost_10_limit = {
+		
+			allowed = {}
+		
+			visible = {	tag = JAP }
+		
+			available = { ship_cost_10_limit_trigger = yes  has_war = no} 
+		
+			days_mission_timeout = 1
+		
+			remove_effect = {}
+
+			complete_effect = {
+				add_ideas = jap_buff_ship_cost_10
+				hidden_effect = {
+				remove_ideas = jap_buff_ship_cost_20
+				remove_ideas = jap_buff_ship_cost_30
+				remove_ideas = jap_buff_ship_cost_40
+				remove_ideas = jap_buff_ship_cost_50
+				remove_ideas = jap_buff_ship_cost_60
+				}
+			}
+		}
+		
+		ship_cost_20_limit = {
+		
+			allowed = {}
+		
+			visible = {	tag = JAP }
+		
+			available = { ship_cost_20_limit_trigger = yes  has_war = no} 
+		
+			days_mission_timeout = 1
+		
+			remove_effect = {}
+
+			complete_effect = {
+				add_ideas = jap_buff_ship_cost_20
+				hidden_effect = {
+				remove_ideas = jap_buff_ship_cost_10
+				
+				remove_ideas = jap_buff_ship_cost_30
+				remove_ideas = jap_buff_ship_cost_40
+				remove_ideas = jap_buff_ship_cost_50
+				remove_ideas = jap_buff_ship_cost_60
+				}
+			}
+		}
+		
+		ship_cost_30_limit = {
+		
+			allowed = {}
+		
+			visible = {	tag = JAP }
+		
+			available = { ship_cost_30_limit_trigger = yes has_war = no}  
+		
+			days_mission_timeout = 1
+		
+			remove_effect = {}
+
+			complete_effect = {
+				add_ideas = jap_buff_ship_cost_30
+				hidden_effect = {
+				remove_ideas = jap_buff_ship_cost_10
+				remove_ideas = jap_buff_ship_cost_20
+				
+				remove_ideas = jap_buff_ship_cost_40
+				remove_ideas = jap_buff_ship_cost_50
+				remove_ideas = jap_buff_ship_cost_60
+				}
+			}
+		}
+		
+		ship_cost_40_limit = {
+		
+			allowed = {}
+		
+			visible = {	tag = JAP }
+		
+			available = { ship_cost_40_limit_trigger = yes  has_war = no} 
+		
+			days_mission_timeout = 1
+		
+			remove_effect = {}
+
+			complete_effect = {
+				add_ideas = jap_buff_ship_cost_40
+				hidden_effect = {
+				remove_ideas = jap_buff_ship_cost_10
+				remove_ideas = jap_buff_ship_cost_20
+				remove_ideas = jap_buff_ship_cost_30
+				
+				remove_ideas = jap_buff_ship_cost_50
+				remove_ideas = jap_buff_ship_cost_60
+				}
+			}
+		}
+		
+		ship_cost_50_limit = {
+		
+			allowed = {}
+		
+			visible = {	tag = JAP }
+		
+			available = { ship_cost_50_limit_trigger = yes  has_war = no} 
+		
+			days_mission_timeout = 1
+		
+			remove_effect = {}
+
+			complete_effect = {
+				add_ideas = jap_buff_ship_cost_50
+				hidden_effect = {
+				remove_ideas = jap_buff_ship_cost_10
+				remove_ideas = jap_buff_ship_cost_20
+				remove_ideas = jap_buff_ship_cost_30
+				remove_ideas = jap_buff_ship_cost_40
+				
+				remove_ideas = jap_buff_ship_cost_60
+				}
+			}
+		}
+		
+		ship_cost_60_limit = {
+		
+			allowed = {}
+		
+			visible = {	tag = JAP }
+		
+			available = { ship_cost_60_limit_trigger = yes  has_war = no} 
+		
+			days_mission_timeout = 1
+		
+			remove_effect = {}
+
+			complete_effect = {
+				add_ideas = jap_buff_ship_cost_60
+				hidden_effect = {
+				remove_ideas = jap_buff_ship_cost_10
+				remove_ideas = jap_buff_ship_cost_20
+				remove_ideas = jap_buff_ship_cost_30
+				remove_ideas = jap_buff_ship_cost_40
+				remove_ideas = jap_buff_ship_cost_50
+				}
+			}
+		}
+	}
+JAP_Economic_degradation = {
+
+	
+	Economic_degradation = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+		
+
+			}
+		
+	
+		fire_only_once = yes
+
+		
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+				activate_mission = Economic_degradation_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_2_dec 
+			
+				remove_ideas = Economic_degradation_1
+					} 
+		}
+		complete_effect = {
+			
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_1
+
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_2_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+		
+			}
+		
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+				activate_mission = Economic_degradation_2_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_3_dec 
+			
+				remove_ideas = Economic_degradation_2
+					} 
+		}
+			timeout_effect = {
+					add_ideas = Economic_degradation_2
+
+		}
+		complete_effect = {
+
+		}
+		
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_3_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+		
+			}
+		
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+				activate_mission = Economic_degradation_3_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_4_dec 
+			
+				remove_ideas = Economic_degradation_3
+					} 
+		}
+
+		complete_effect = { 
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_3
+
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_4_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+	
+			}
+		
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+					activate_mission = Economic_degradation_4_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_5_dec 
+			
+				remove_ideas = Economic_degradation_4
+					} 
+		}
+
+		complete_effect = {
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_4
+
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_5_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+
+			}
+		
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+					activate_mission = Economic_degradation_5_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_6_dec 
+			
+				remove_ideas = Economic_degradation_5
+					} 
+		}
+
+		complete_effect = { 
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_5
+
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_6_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+		
+			}
+		
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+					activate_mission = Economic_degradation_6_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_7_dec 
+			
+				remove_ideas = Economic_degradation_6
+					} 
+		}
+
+		complete_effect = { 
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_6
+
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_7_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+	
+			}
+	
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+						activate_mission = Economic_degradation_7_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_8_dec 
+			
+				remove_ideas = Economic_degradation_7
+					} 
+		}
+
+		complete_effect = { 
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_7
+
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_8_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+		
+			}
+		
+		
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+					activate_mission = Economic_degradation_8_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_9_dec 
+			
+				remove_ideas = Economic_degradation_8
+					} 
+		}
+
+		complete_effect = { 
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_8
+
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_9_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+			
+			}
+		
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+					activate_mission = Economic_degradation_9_dec 
+				}
+			ELSE = {
+				activate_mission = Economic_degradation_10_dec 
+			
+				remove_ideas = Economic_degradation_9
+					} 
+		}
+
+		complete_effect = { 
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_9
+
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	Economic_degradation_10_dec = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+		visible = {
+			original_tag = JAP
+		
+			}
+		
+		is_good = yes
+		fire_only_once = yes
+
+		cancel_trigger = {
+		
+		}
+		available = {
+		controls_state = 285 controls_state = 439
+		}
+		days_remove = 60
+		remove_effect = {		
+			IF = {
+				limit = {
+						OR = {	has_full_control_of_state = 285	has_full_control_of_state = 439	}
+				}
+				
+				}
+			ELSE = {
+
+					} 
+		}
+		timeout_effect = {
+					add_ideas = Economic_degradation_10
+
+		}
+		complete_effect = { add_ideas = Economic_degradation_10 
+		}
+		
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+
+
+
+}
+
+
+
+division_limits_taiwan = {
+taiwan_limit_active = {
+
+	  allowed = {
+	always = yes
+        }
+
+        visible = {
+		date > 1941.06.01
+	tag = JAP
+        }
+		available = {
+		
+		division_limit_taiwan_active = yes
+	NOT = { has_country_flag = JAP_active_limit_taiwan}
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+	
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+			set_country_flag = JAP_active_limit_taiwan
+		clr_country_flag = JAP_deactive_limit_taiwan
+	JAP = {
+			524 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = JAP}
+					}
+				}
+				MAN = {
+			524 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = MAN}
+					}
+				}
+			
+		}
+
+	}
+	
+	taiwan_limit_deactive = {
+
+	  allowed = {
+	always = yes
+        }
+
+               visible = {
+			   date > 1941.06.01
+	tag = JAP
+        }
+		available = {
+		
+		division_limit_taiwan_deactive = yes
+	NOT = { has_country_flag = JAP_deactive_limit_taiwan}
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+		 
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		set_country_flag = JAP_deactive_limit_taiwan
+		clr_country_flag = JAP_active_limit_taiwan
+	JAP = {
+			524 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = JAP}
+					}
+				}
+				MAN = {
+			524 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = MAN}
+					}
+				}
+			
+		}
+
+	}
+}
+
+
+foreign_politics = {
+
+	JAP_sue_for_peace_nuke = {
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_global_flag = JAP_nuke_1
+			has_global_flag = JAP_nuke_2
+			has_navy_size = { size < 40 }
+			NOT = {
+				controls_state = 526
+				controls_state = 645
+			}
+		}
+
+		visible = {
+			has_war = yes
+			has_global_flag = JAP_nuke_1
+		}
+
+		cost = 0
+
+		days_remove = -1
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				NOT = {
+					controls_state = 525
+					controls_state = 527
+				}
+				factor = 10
+			}
+		}
+
+		modifier = {
+			forced_surrender_limit = -1.0
+		}
+
+		remove_effect = {
+
+		}
+
+		remove_trigger = {
+			has_war = no
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_global_flag = JAP_nuke_1
+				clr_global_flag = JAP_nuke_2
+			}
+		}
+	}
+
+	JAP_request_soviet_support = {
+
+		icon = generic_prepare_civil_war
+
+		available = {
+		}
+
+		visible = {
+			tag = JAP
+			has_civil_war = yes
+			has_government = communism
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 10
+		}
+
+		complete_effect = {
+			SOV = { country_event = { id = wtt_japan.118 } }
+		}
+	}
+}
+
+
+
+
+prospect_for_resources = {
+
+#  #  ##  ###  ### #  # ### ###  #  #     ###  ###  ##  ##  #  # ###   ##  ###      ##  ###  ###  ##  
+## # #  # #  #  #  #  # #   #  # ## #     #  # #   #   #  # #  # #  # #  # #       #  # #  # #   #  # 
+# ## #  # ###   #  #### ##  ###  # ##     ###  ##   #  #  # #  # ###  #    ##      #### ###  ##  #### 
+#  # #  # #  #  #  #  # #   #  # #  #     #  # #     # #  # #  # #  # #  # #       #  # #  # #   #  # 
+#  #  ##  #  #  #  #  # ### #  # #  #     #  # ### ##   ##   ##  #  #  ##  ###     #  # #  # ### #  # 
+
+
+
+ ##  ##  #  # ### #  # ### ###  #  #     ###  ###  ##  ##  #  # ###   ##  ###      ##  ###  ###  ##  
+#   #  # #  #  #  #  # #   #  # ## #     #  # #   #   #  # #  # #  # #  # #       #  # #  # #   #  # 
+ #  #  # #  #  #  #### ##  ###  # ##     ###  ##   #  #  # #  # ###  #    ##      #### ###  ##  #### 
+  # #  # #  #  #  #  # #   #  # #  #     #  # #     # #  # #  # #  # #  # #       #  # #  # #   #  # 
+##   ##   ##   #  #  # ### #  # #  #     #  # ### ##   ##   ##  #  #  ##  ###     #  # #  # ### #  # 
+
+#623:0 "Luzon"
+#627:0 "Mindanao"
+#625:0 "Samar"
+#725:0 "Nauru"
+
+	#Below is visible when JAP_exploit_the_southern_resource_area is completed
+	JAP_develop_luzon_chromium_deposits = { #623
+		icon = chromium
+
+		highlight_states = {
+ highlight_state_targets = {
+			state = 623
+		} 
+}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 623
+			has_tech = excavation3
+		}
+
+		visible = {
+			has_completed_focus = JAP_exploit_the_southern_resource_area
+			623 = {
+				NOT = {
+					has_state_flag = luzon_chromium_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		complete_effect = {
+			623 = {
+				add_resource = {
+					type = chromium
+					amount = 12
+				}
+				set_state_flag = luzon_chromium_developed
+			}
+		}
+	}
+
+	JAP_develop_mindanao_steel_deposits = { #627
+		icon = steel
+
+		highlight_states = {
+ highlight_state_targets = {
+			state = 627
+		} 
+}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 627
+			has_tech = excavation4
+		}
+
+		visible = {
+			has_completed_focus = JAP_exploit_the_southern_resource_area
+			627 = {
+				NOT = {
+					has_state_flag = mindanao_steel_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		complete_effect = {
+			627 = {
+				add_resource = {
+					type = steel
+					amount = 8
+				}
+				set_state_flag = mindanao_steel_developed
+			}
+		}
+	}
+
+	JAP_develop_samar_steel_deposits = { #625
+		icon = steel
+
+		highlight_states = {
+ highlight_state_targets = {
+			state = 625
+		} 
+}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 625
+			has_tech = excavation3
+		}
+
+		visible = {
+			has_completed_focus = JAP_exploit_the_southern_resource_area
+			625 = {
+				NOT = {
+					has_state_flag = samar_steel_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		complete_effect = {
+			625 = {
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+				set_state_flag = samar_steel_developed
+			}
+		}
+	}
+
+	JAP_develop_nauru_tungsten_deposits = { #725
+		icon = tungsten
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+ highlight_state_targets = {
+			state = 725
+		} 
+}
+
+		available = {
+			has_full_control_of_state = 725
+			has_tech = excavation4
+		}
+
+		visible = {
+			has_completed_focus = JAP_exploit_the_southern_resource_area
+			725 = {
+				NOT = {
+					has_state_flag = nauru_tungsten_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			725 = {
+				add_resource = {
+					type = tungsten
+					amount = 4
+				}
+				set_state_flag = nauru_tungsten_developed
+			}
+		}
+	}
+	JAP_develop_tonkin_aluminium_deposits = { #671
+		icon = aluminium
+		
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 671
+			has_tech = excavation4
+		}
+
+		visible = {
+			has_completed_focus = JAP_exploit_the_southern_resource_area
+			671 = {
+				NOT = {
+					has_state_flag = tonkin_aluminium_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			671 = {
+				add_resource = {
+					type = aluminium
+					amount = 6
+				}
+				set_state_flag = tonkin_aluminium_developed
+			}
+		}
+	}
+	JAP_develop_singapore_aluminium_deposits = { #336
+		icon = aluminium
+		
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 336
+			has_tech = excavation2
+		}
+
+		visible = {
+			has_completed_focus = JAP_exploit_the_southern_resource_area
+			336 = {
+				NOT = {
+					has_state_flag = singapore_aluminium_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			336 = {
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+				set_state_flag = singapore_aluminium_developed
+			}
+		}
+	}
+
+ ##  #  # ### #  # ###  ## ###     ###  ###  ##  ##  #  # ###   ##  ###  ## 
+#  # #  #  #  ## # #   #   #       #  # #   #   #  # #  # #  # #  # #   #   
+#    ####  #  # ## ##   #  ##      ###  ##   #  #  # #  # ###  #    ##   #  
+#  # #  #  #  #  # #     # #       #  # #     # #  # #  # #  # #  # #     # 
+ ##  #  # ### #  # ### ##  ###     #  # ### ##   ##   ##  #  #  ##  ### ##  
+
+#597:0 "Shandong"
+#621:0 "Suiyuan"
+
+	#Below is visible when JAP_develop_chinese_resources is completed
+	JAP_develop_shandong_aluminium_deposits = { #597
+		
+		icon = aluminium
+
+		highlight_states = {
+ highlight_state_targets = {
+			state = 597
+		} 
+}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 597
+			has_tech = excavation3
+		}
+
+		visible = {
+			has_completed_focus = JAP_develop_chinese_resources
+			597 = {
+				NOT = {
+					has_state_flag = shandong_aluminium_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			597 = {
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+				set_state_flag = shandong_aluminium_developed
+			}
+		}
+	}
+
+	JAP_develop_suiyuan_steel_deposits = { #621
+		
+		icon = steel
+
+		highlight_states = {
+ highlight_state_targets = {
+			state = 621
+		} 
+}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 621
+			has_tech = excavation2
+		}
+
+		visible = {
+			has_completed_focus = JAP_develop_chinese_resources
+			621 = {
+				NOT = {
+					has_state_flag = suiyuan_steel_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		complete_effect = {
+			621 = {
+				add_resource = {
+					type = steel
+					amount = 8
+				}
+				set_state_flag = suiyuan_steel_developed
+			}
+		}	
+	}
+
+	JAP_develop_yunnan_aluminium_deposits = { #325
+
+		icon = aluminium
+		
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 325
+			has_tech = excavation3
+		}
+
+		visible = {
+			has_completed_focus = JAP_develop_chinese_resources
+			325 = {
+				NOT = {
+					has_state_flag = yunnan_aluminium_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			325 = {
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+				set_state_flag = yunnan_aluminium_developed
+			}
+		}	
+	}
+	JAP_develop_sichuan_aluminium_deposits = { #605
+
+		icon = aluminium
+		
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			has_full_control_of_state = 605
+			has_tech = excavation3
+		}
+
+		visible = {
+			has_completed_focus = JAP_develop_chinese_resources
+			605 = {
+				NOT = {
+					has_state_flag = sichuan_aluminium_developed
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			605 = {
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+				set_state_flag = sichuan_aluminium_developed
+			}
+		}	
+	}
+
+}

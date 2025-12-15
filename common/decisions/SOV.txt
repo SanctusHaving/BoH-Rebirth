@@ -1,0 +1,2343 @@
+####### NO STEP BACK! #######
+@DAYS_DETERMINED = 180 #Used for propaganda campaign SOV_heroes_forward -> Value should be the same as SOV_default_propaganda_campaign_duration
+
+
+transfer_capital_sov = {
+	
+	transfer_capital_to_chiba = {
+		icon = generic_form_nation
+
+		allowed = {
+		
+		}
+		fire_only_once = yes
+		available = {
+			controls_state = 572
+			surrender_progress > 0.2
+		}
+
+		visible = {
+
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			set_capital = { state = 572 }
+			load_oob = "SOV_wasted_time_spawnin"
+			add_ideas = SOV_generic_attack_factor_boh_10
+		}
+	}
+}
+
+
+
+
+
+########  ########   #######  ########     ###     ######      ###    ##    ## ########     ###        ######     ###    ##     ## ########     ###    ####  ######   ##    ## 
+##     ## ##     ## ##     ## ##     ##   ## ##   ##    ##    ## ##   ###   ## ##     ##   ## ##      ##    ##   ## ##   ###   ### ##     ##   ## ##    ##  ##    ##  ###   ## 
+##     ## ##     ## ##     ## ##     ##  ##   ##  ##         ##   ##  ####  ## ##     ##  ##   ##     ##        ##   ##  #### #### ##     ##  ##   ##   ##  ##        ####  ## 
+########  ########  ##     ## ########  ##     ## ##   #### ##     ## ## ## ## ##     ## ##     ##    ##       ##     ## ## ### ## ########  ##     ##  ##  ##   #### ## ## ## 
+##        ##   ##   ##     ## ##        ######### ##    ##  ######### ##  #### ##     ## #########    ##       ######### ##     ## ##        #########  ##  ##    ##  ##  #### 
+##        ##    ##  ##     ## ##        ##     ## ##    ##  ##     ## ##   ### ##     ## ##     ##    ##    ## ##     ## ##     ## ##        ##     ##  ##  ##    ##  ##   ### 
+##        ##     ##  #######  ##        ##     ##  ######   ##     ## ##    ## ########  ##     ##     ######  ##     ## ##     ## ##        ##     ## ####  ######   ##    ## 
+
+
+SOV_propaganda_campaigns = {
+	SOV_debug_unlock_slot = {
+		priority = 59
+
+		icon = eng_ally_imperialist_coup
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			OR = {
+				check_variable = { SOV_poster_left_icon_frame = SOV_propaganda_locked_slot_index }
+				check_variable = { SOV_poster_center_icon_frame = SOV_propaganda_locked_slot_index }
+				check_variable = { SOV_poster_right_icon_frame = SOV_propaganda_locked_slot_index }
+			}
+		}
+
+		visible = {
+			OR = {
+				check_variable = { SOV_poster_left_icon_frame = SOV_propaganda_locked_slot_index }
+				check_variable = { SOV_poster_center_icon_frame = SOV_propaganda_locked_slot_index }
+				check_variable = { SOV_poster_right_icon_frame = SOV_propaganda_locked_slot_index }
+			}
+			is_debug = yes
+		}
+
+		cost = 0
+
+		complete_effect = {
+			SOV_unlock_propaganda_campaign_slot_effect = yes
+		}
+	}
+
+	SOV_debug_MAKE_CAMPAIGNS_FASTER_HERE = {
+		priority = 51
+
+		icon = eng_ally_imperialist_coup
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			always = yes
+		}
+
+		visible = {
+			NOT = {
+				has_country_flag = SOV_debug_fast_propaganda_campaigns_flag
+			}
+			is_debug = yes
+		}
+
+		cost = 0
+
+		complete_effect = {
+			set_country_flag = SOV_debug_fast_propaganda_campaigns_flag
+			set_variable = { SOV_default_propaganda_campaign_duration = 5 }
+			set_variable = { SOV_default_propaganda_campaign_cooldown = 1 }
+			set_variable = { SOV_default_propaganda_campaign_old_days = 2 }
+		}
+	}
+
+	SOV_debug_REGULAR_CAMPAIGN_DURATION_HERE = {
+		priority = 51
+
+		icon = eng_ally_imperialist_coup
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			always = yes
+		}
+
+		visible = {
+			has_country_flag = SOV_debug_fast_propaganda_campaigns_flag
+			is_debug = yes
+		}
+
+		cost = 0
+
+		complete_effect = {
+			clr_country_flag = SOV_debug_fast_propaganda_campaigns_flag
+			set_variable = { SOV_default_propaganda_campaign_duration = 180 }
+			set_variable = { SOV_default_propaganda_campaign_cooldown = 90 }
+			set_variable = { SOV_default_propaganda_campaign_old_days = 150 }
+		}
+	}
+
+	SOV_debug_UNLOCK_ALL_CAMPAIGNS = {
+		priority = 50
+
+		icon = eng_ally_imperialist_coup
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			always = yes
+		}
+
+		visible = {
+			NOT = {
+				has_country_flag = SOV_debug_unlock_propaganda_campaigns_flag
+			}
+			is_debug = yes
+		}
+
+		cost = 0
+
+		complete_effect = {
+			set_country_flag = SOV_debug_unlock_propaganda_campaigns_flag
+		}
+	}
+
+	
+
+
+
+	
+
+	SOV_propaganda_fight_to_the_last = { # ID = 6
+		priority = 5
+
+		icon = eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 0.75
+			modifier = {
+				factor = 10
+				OR = {
+					AND = {
+						stockpile_ratio = {
+							archetype = train_equipment
+							ratio < 0.75
+						}
+						stockpile_ratio = {
+							archetype = motorized_equipment
+							ratio < 0.75
+						}
+					}
+					stockpile_ratio = {
+						archetype = convoy
+						ratio < 5
+					}
+				}
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_fight_to_the_last_cost > 30 } #Less likely to do it a third time
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_fight_to_the_last_cost > 45 } #Even less likely to do it a fourth time
+			}
+			modifier = {
+				factor = 0
+				check_variable = { SOV_propaganda_fight_to_the_last_cost > 90 } #Shouldn't even consider doing it a fifth time
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			SOV_propaganda_poster_slot_available = yes
+			has_war = yes
+			surrender_progress > 0.1
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = SOV_expand_the_agitprop
+				has_country_flag = SOV_debug_unlock_propaganda_campaigns_flag #debug
+			}
+		}
+
+		days_remove = SOV_default_propaganda_campaign_duration
+
+		days_re_enable = SOV_default_propaganda_campaign_cooldown
+
+
+		cost = SOV_propaganda_fight_to_the_last_cost
+
+		modifier = {
+			army_org_factor = 0.05
+			out_of_supply_factor = -0.1
+			no_supply_grace = 70
+		}
+
+		complete_effect = {
+			set_variable = { SOV_new_propaganda_campaign = 6 }
+			SOV_pick_propaganda_campaign_slot_effect = yes
+			SOV_achievement_propaganda_counter_effect = yes
+		}
+
+		remove_effect = {
+			set_variable = { SOV_propaganda_campaign_to_remove = 6 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+
+			set_variable = { SOV_propaganda_cost = SOV_propaganda_fight_to_the_last_cost }
+			SOV_increase_propaganda_campaign_cost_effect = yes
+			set_variable = { SOV_propaganda_fight_to_the_last_cost = SOV_propaganda_cost }
+			clear_variable = SOV_propaganda_cost
+
+			custom_effect_tooltip = SOV_propaganda_campaign_cooldown_tt
+		}
+	}
+
+	SOV_propaganda_hit_of_hammer = { # ID = 7
+		priority = 6
+
+		icon = eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_hit_of_hammer_cost > 30 } #Less likely to do it a third time
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_hit_of_hammer_cost > 45 } #Even less likely to do it a fourth time
+			}
+			modifier = {
+				factor = 0
+				check_variable = { SOV_propaganda_hit_of_hammer_cost > 90 } #Shouldn't even consider doing it a fifth time
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			SOV_propaganda_poster_slot_available = yes
+
+			has_war = yes
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = SOV_expand_the_agitprop
+				has_country_flag = SOV_debug_unlock_propaganda_campaigns_flag #debug
+			}
+		}
+
+		days_remove = SOV_default_propaganda_campaign_duration
+
+		days_re_enable = SOV_default_propaganda_campaign_cooldown
+
+		cost = SOV_propaganda_hit_of_hammer_cost
+
+		modifier = {
+			industrial_capacity_factory = 0.05
+			industrial_capacity_dockyard = 0.05
+		}
+
+		complete_effect = {
+			set_variable = { SOV_new_propaganda_campaign = 7 }
+			SOV_pick_propaganda_campaign_slot_effect = yes
+			SOV_achievement_propaganda_counter_effect = yes
+		}
+
+		remove_effect = {
+			set_variable = { SOV_propaganda_campaign_to_remove = 7 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+
+			set_variable = { SOV_propaganda_cost = SOV_propaganda_hit_of_hammer_cost }
+			SOV_increase_propaganda_campaign_cost_effect = yes
+			set_variable = { SOV_propaganda_hit_of_hammer_cost = SOV_propaganda_cost }
+			clear_variable = SOV_propaganda_cost
+
+			custom_effect_tooltip = SOV_propaganda_campaign_cooldown_tt
+		}
+	}
+
+	SOV_propaganda_transport = { # ID = 8
+		priority = 7
+
+		icon = eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 0.7
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_transport_cost > 30 } #Less likely to do it a third time
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_transport_cost > 45 } #Even less likely to do it a fourth time
+			}
+			modifier = {
+				factor = 0
+				check_variable = { SOV_propaganda_transport_cost > 90 } #Shouldn't even considered doing it a fifth time
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			SOV_propaganda_poster_slot_available = yes
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = SOV_expand_the_agitprop
+				has_country_flag = SOV_debug_unlock_propaganda_campaigns_flag #debug
+			}
+		}
+
+		days_remove = SOV_default_propaganda_campaign_duration
+
+		days_re_enable = SOV_default_propaganda_campaign_cooldown
+
+		cost = SOV_propaganda_transport_cost
+
+		modifier = {
+			production_speed_supply_node_factor = 0.3
+			production_speed_rail_way_factor = 0.3
+			supply_consumption_factor = -0.1
+		}
+
+		complete_effect = {
+			set_variable = { SOV_new_propaganda_campaign = 8 }
+			SOV_pick_propaganda_campaign_slot_effect = yes
+			SOV_achievement_propaganda_counter_effect = yes
+		}
+
+		remove_effect = {
+			set_variable = { SOV_propaganda_campaign_to_remove = 8 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+
+			set_variable = { SOV_propaganda_cost = SOV_propaganda_transport_cost }
+			SOV_increase_propaganda_campaign_cost_effect = yes
+			set_variable = { SOV_propaganda_transport_cost = SOV_propaganda_cost }
+			clear_variable = SOV_propaganda_cost
+
+			custom_effect_tooltip = SOV_propaganda_campaign_cooldown_tt
+		}
+	}
+
+	SOV_propaganda_oil_for_the_motherland = { # ID = 9
+		priority = 8
+
+		icon = eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				factor = 10
+				fuel_ratio < 0.5
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_oil_for_the_motherland_cost > 30 } #Less likely to do it a third time
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_oil_for_the_motherland_cost > 45 } #Even less likely to do it a fourth time
+			}
+			modifier = {
+				factor = 0
+				check_variable = { SOV_propaganda_oil_for_the_motherland_cost > 90 } #Shouldn't even considered doing it a fifth time
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			SOV_propaganda_poster_slot_available = yes
+
+			any_controlled_state = {
+				has_resources_amount = {
+					resource = oil
+					amount > 0
+				}
+			}
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = SOV_expand_the_agitprop
+				has_country_flag = SOV_debug_unlock_propaganda_campaigns_flag #debug
+			}
+		}
+
+		days_remove = SOV_default_propaganda_campaign_duration
+
+		days_re_enable = SOV_default_propaganda_campaign_cooldown
+
+		cost = SOV_propaganda_oil_for_the_motherland_cost
+
+		modifier = {
+			fuel_gain_factor = 0.1
+			army_fuel_consumption_factor = -0.2
+			air_fuel_consumption_factor = -0.2
+		}
+
+		complete_effect = {
+			set_variable = { SOV_new_propaganda_campaign = 9 }
+			SOV_pick_propaganda_campaign_slot_effect = yes
+			SOV_achievement_propaganda_counter_effect = yes
+		}
+
+		remove_effect = {
+			set_variable = { SOV_propaganda_campaign_to_remove = 9 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+
+			set_variable = { SOV_propaganda_cost = SOV_propaganda_oil_for_the_motherland_cost }
+			SOV_increase_propaganda_campaign_cost_effect = yes
+			set_variable = { SOV_propaganda_oil_for_the_motherland_cost = SOV_propaganda_cost }
+			clear_variable = SOV_propaganda_cost
+
+			custom_effect_tooltip = SOV_propaganda_campaign_cooldown_tt
+		}
+	}
+
+	SOV_propaganda_more_metal = { # ID = 10
+		priority = 9
+
+		icon = eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 0.8
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_more_metal_cost > 30 } #Less likely to do it a third time
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_more_metal_cost > 45 } #Even less likely to do it a fourth time
+			}
+			modifier = {
+				factor = 0
+				check_variable = { SOV_propaganda_more_metal_cost > 90 } #Shouldn't even considered doing it a fifth time
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			SOV_propaganda_poster_slot_available = yes
+
+			any_controlled_state = {
+				OR = {
+					has_resources_amount = {
+						resource = steel
+						amount > 0
+					}
+					has_resources_amount = {
+						resource = aluminium
+						amount > 0
+					}
+				#	has_resources_amount = {
+				#		resource = chromium
+				#		amount > 0
+				#	}
+				#	has_resources_amount = {
+				#		resource = tungsten
+				#		amount > 0
+				#	}
+				}
+			}
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = SOV_expand_the_agitprop
+				has_country_flag = SOV_debug_unlock_propaganda_campaigns_flag #debug
+			}
+		}
+
+		days_remove = SOV_default_propaganda_campaign_duration
+
+		days_re_enable = SOV_default_propaganda_campaign_cooldown
+
+		cost = SOV_propaganda_more_metal_cost
+
+		complete_effect = {
+			set_variable = { SOV_new_propaganda_campaign = 10 }
+			SOV_pick_propaganda_campaign_slot_effect = yes
+			SOV_achievement_propaganda_counter_effect = yes
+			hidden_effect = {
+				capital_scope = {
+					set_variable = { SOV_steel_bonus = 0 }
+					set_variable = { SOV_aluminium_bonus = 0 }
+					#set_variable = { SOV_chromium_bonus = 0 }
+					#set_variable = { SOV_tungsten_bonus = 0 }
+				}
+				every_controlled_state = {
+					limit = {
+						has_resources_amount = {
+							resource = steel
+							amount > 0
+						}
+					}
+					capital_scope = { add_to_variable = { SOV_steel_bonus = 1 } }
+				}
+
+				every_controlled_state = {
+					limit = {
+						has_resources_amount = {
+							resource = aluminium
+							amount > 0
+						}
+					}
+					capital_scope = { add_to_variable = { SOV_aluminium_bonus = 1 } }
+				}
+
+				#every_controlled_state = {
+				#	limit = {
+				#		has_resources_amount = {
+				#			resource = chromium
+				#			amount > 0
+				#		}
+				#	}
+				#	capital_scope = { add_to_variable = { SOV_chromium_bonus = 1 } }
+				#}
+
+				#every_controlled_state = {
+				#	limit = {
+				#		has_resources_amount = {
+				#			resource = tungsten
+				#			amount > 0
+				#		}
+				#	}
+				#	capital_scope = { add_to_variable = { SOV_tungsten_bonus = 1 } }
+				#}
+			}
+
+			capital_scope = {
+				add_dynamic_modifier = { modifier = SOV_increased_metals_production }
+			}
+
+			custom_effect_tooltip = SOV_propaganda_more_metal_tt
+		}
+
+		remove_effect = {
+			capital_scope = {
+				remove_dynamic_modifier = { modifier = SOV_increased_metals_production }
+			}
+
+			set_variable = { SOV_propaganda_campaign_to_remove = 10 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+
+			set_variable = { SOV_propaganda_cost = SOV_propaganda_more_metal_cost }
+			SOV_increase_propaganda_campaign_cost_effect = yes
+			set_variable = { SOV_propaganda_more_metal_cost = SOV_propaganda_cost }
+			clear_variable = SOV_propaganda_cost
+
+			custom_effect_tooltip = SOV_propaganda_campaign_cooldown_tt
+		}
+	}
+
+	SOV_propaganda_high_yield = { # ID = 11
+		priority = 10
+
+		icon = eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_high_yield_cost > 30 } #Less likely to do it a third time
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_high_yield_cost > 45 } #Even less likely to do it a fourth time
+			}
+			modifier = {
+				factor = 0
+				check_variable = { SOV_propaganda_high_yield_cost > 90 } #Shouldn't even considered doing it a fifth time
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			SOV_propaganda_poster_slot_available = yes
+
+			surrender_progress < 0.15
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = SOV_expand_the_agitprop
+				has_country_flag = SOV_debug_unlock_propaganda_campaigns_flag #debug
+			}
+		}
+
+		days_remove = SOV_default_propaganda_campaign_duration
+
+		days_re_enable = SOV_default_propaganda_campaign_cooldown
+
+		cost = SOV_propaganda_high_yield_cost
+
+		modifier = {
+			consumer_goods_expected_value = -0.05
+		}
+
+		complete_effect = {
+			set_variable = { SOV_new_propaganda_campaign = 11 }
+			SOV_pick_propaganda_campaign_slot_effect = yes
+			SOV_achievement_propaganda_counter_effect = yes
+		}
+
+		remove_effect = {
+			set_variable = { SOV_propaganda_campaign_to_remove = 11 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+
+			set_variable = { SOV_propaganda_cost = SOV_propaganda_high_yield_cost }
+			SOV_increase_propaganda_campaign_cost_effect = yes
+			set_variable = { SOV_propaganda_high_yield_cost = SOV_propaganda_cost }
+			clear_variable = SOV_propaganda_cost
+
+			custom_effect_tooltip = SOV_propaganda_campaign_cooldown_tt
+		}
+	}
+
+	
+
+	SOV_propaganda_heroes_forward = { # ID = 13
+		priority = 12
+
+		icon = eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 10
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_heroes_forward_cost > 30 } #Less likely to do it a third time
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_heroes_forward_cost > 45 } #Even less likely to do it a fourth time
+			}
+			modifier = {
+				factor = 0
+				check_variable = { SOV_propaganda_heroes_forward_cost > 90 } #Shouldn't even considered doing it a fifth time
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			SOV_propaganda_poster_slot_available = yes
+
+			has_war = yes
+			any_unit_leader = {
+				is_assigned = yes
+			}
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = SOV_positive_heroism
+				has_country_flag = SOV_debug_unlock_propaganda_campaigns_flag #debug
+			}
+		}
+
+		days_remove = SOV_default_propaganda_campaign_duration
+
+		days_re_enable = SOV_default_propaganda_campaign_cooldown
+
+		cost = SOV_propaganda_heroes_forward_cost
+
+		modifier = {
+			army_morale_factor = 0.07
+		}
+
+		complete_effect = {
+			set_variable = { SOV_new_propaganda_campaign = 13 }
+			SOV_pick_propaganda_campaign_slot_effect = yes
+			SOV_achievement_propaganda_counter_effect = yes
+
+			custom_effect_tooltip = SOV_propaganda_heroes_forward_tt
+
+			set_temp_variable = { temp_targets_index = 0 }
+			while_loop_effect = {
+				limit = {
+					check_variable = { temp_targets_index = 5 compare = less_than }
+				}
+				if = {
+					limit = {
+						any_unit_leader = {
+							is_assigned = yes
+							NOT = { has_trait = trait_SOV_determined }
+						}
+					}
+					random_unit_leader = {
+						limit = {
+							is_assigned = yes
+							NOT = { has_trait = trait_SOV_determined }
+						}
+						add_timed_unit_leader_trait = {
+							trait = trait_SOV_determined
+							days = @DAYS_DETERMINED #Does not seem to support vars
+						}
+					}
+				}
+				else = {
+					random_unit_leader = {
+						limit = {
+							NOT = { has_trait = trait_SOV_determined }
+						}
+						add_timed_unit_leader_trait = {
+							trait = trait_SOV_determined
+							days = @DAYS_DETERMINED #Does not seem to support vars
+						}
+					}
+				}
+				add_to_temp_variable = { temp_targets_index = 1 }
+			}
+		}
+
+		remove_effect = {
+			set_variable = { SOV_propaganda_campaign_to_remove = 13 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+
+			set_variable = { SOV_propaganda_cost = SOV_propaganda_heroes_forward_cost }
+			SOV_increase_propaganda_campaign_cost_effect = yes
+			set_variable = { SOV_propaganda_heroes_forward_cost = SOV_propaganda_cost }
+			clear_variable = SOV_propaganda_cost
+
+			custom_effect_tooltip = SOV_propaganda_campaign_cooldown_tt
+		}
+	}
+
+
+	SOV_propaganda_stalin = { # ID = 23
+		priority = 22
+
+		icon = eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_stalin_cost > 30 } #Less likely to do it a third time
+			}
+			modifier = {
+				factor = 0.1
+				check_variable = { SOV_propaganda_stalin_cost > 45 } #Even less likely to do it a fourth time
+			}
+			modifier = {
+				factor = 0
+				check_variable = { SOV_propaganda_stalin_cost > 90 } #Shouldn't even considered doing it a fifth time
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+				has_completed_focus = SOV_stalins_cult_of_personality
+			SOV_propaganda_poster_slot_available = yes
+		}
+
+		visible = {
+			
+		}
+
+		days_remove = SOV_default_propaganda_campaign_duration
+
+		days_re_enable = SOV_default_propaganda_campaign_cooldown
+
+		cost = SOV_propaganda_stalin_cost
+
+		modifier = {
+			political_power_factor = 0.1
+			command_power_gain_mult = 0.1
+			war_support_weekly = 0.01
+			communism_drift = 0.1
+		}
+
+		complete_effect = {
+			set_variable = { SOV_new_propaganda_campaign = 23 }
+			SOV_pick_propaganda_campaign_slot_effect = yes
+			SOV_achievement_propaganda_counter_effect = yes
+		}
+
+		remove_effect = {
+			set_variable = { SOV_propaganda_campaign_to_remove = 23 }
+			SOV_reset_propaganda_campaign_slot_effect = yes
+
+			set_variable = { SOV_propaganda_cost = SOV_propaganda_stalin_cost }
+			SOV_increase_propaganda_campaign_cost_effect = yes
+			set_variable = { SOV_propaganda_stalin_cost = SOV_propaganda_cost }
+			clear_variable = SOV_propaganda_cost
+
+			custom_effect_tooltip = SOV_propaganda_campaign_cooldown_tt
+		}
+	}
+
+
+	
+
+	}
+
+
+
+
+
+#### ##    ## ########  ##     ##  ######  ######## ########  ##    ##    ########  ######## ##        #######   ######     ###    ######## ####  #######  ##    ## 
+ ##  ###   ## ##     ## ##     ## ##    ##    ##    ##     ##  ##  ##     ##     ## ##       ##       ##     ## ##    ##   ## ##      ##     ##  ##     ## ###   ## 
+ ##  ####  ## ##     ## ##     ## ##          ##    ##     ##   ####      ##     ## ##       ##       ##     ## ##        ##   ##     ##     ##  ##     ## ####  ## 
+ ##  ## ## ## ##     ## ##     ##  ######     ##    ########     ##       ########  ######   ##       ##     ## ##       ##     ##    ##     ##  ##     ## ## ## ## 
+ ##  ##  #### ##     ## ##     ##       ##    ##    ##   ##      ##       ##   ##   ##       ##       ##     ## ##       #########    ##     ##  ##     ## ##  #### 
+ ##  ##   ### ##     ## ##     ## ##    ##    ##    ##    ##     ##       ##    ##  ##       ##       ##     ## ##    ## ##     ##    ##     ##  ##     ## ##   ### 
+#### ##    ## ########   #######   ######     ##    ##     ##    ##       ##     ## ######## ########  #######   ######  ##     ##    ##    ####  #######  ##    ## 
+
+
+#Category only allowed for SOV
+SOV_industry_relocation = {
+
+	SOV_generic_industry_relocation = {
+		priority = 10
+
+		icon = generic_construction
+
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				add = 200 # oh shit they are getting close!
+				FROM = {
+					OR = {
+						state = 219 #MOSCOW
+						state = 195 #LENINGRAD
+						state = 202 #KIEV
+						state = 206 #MINSK
+						state = 217 #STALINGRAD
+					}
+					any_neighbor_state = {
+						NOT = { is_fully_controlled_by = ROOT }
+					} 
+				}
+			}
+			modifier = {
+				factor = 0
+				SOV_save_pp_for_manpower_trouble = yes
+			}
+		}
+
+		state_target = yes
+
+		#targets = { core_states }
+
+		target_trigger = {
+			FROM = {
+				is_owned_by = ROOT 
+				is_core_of = ROOT 
+				is_fully_controlled_by = ROOT
+				is_on_continent = europe
+				
+			}
+		}
+
+		target_root_trigger = {
+			original_tag = SOV
+			has_completed_focus = SOV_move_industry_to_the_urals
+			has_civil_war = no
+		}
+
+		allowed = { 
+			original_tag = SOV
+		}
+
+		available = {
+	#	SOV = { has_war = yes }
+			FROM = {
+				is_fully_controlled_by = ROOT
+				infrastructure > 2
+			}
+		
+		}
+
+		visible = {
+			FROM = {
+				OR = { #Has at least 2 factories
+					arms_factory > 1
+					industrial_complex > 1
+					AND = {
+						arms_factory > 0
+						industrial_complex > 0
+					}
+				}
+			}
+		}
+
+		cancel_if_not_visible = no
+
+		cost = 10
+
+		days_remove = SOV_industrial_relocation_days
+
+		complete_effect = {  #Attempt to remove 2 CIVS & 2 MILS
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = -20
+					producer = SOV
+				}
+			}
+			custom_effect_tooltip = SOV_industry_relocation_trains_tt
+			custom_effect_tooltip = SOV_industry_relocation_complete_effect_tt
+			#REMOVE factories
+			FROM = {
+				hidden_effect = {
+					set_temp_variable = { SOV_factories_counter = 0 }
+
+					#Attempt to relocate 50%-50% of mils-civs
+					set_temp_variable = { SOV_half_the_factories_to_relocate = SOV.SOV_industrial_relocation_max_factories }
+					divide_temp_variable = { SOV_half_the_factories_to_relocate = 2 }
+					while_loop_effect = {
+						limit = {
+							check_variable = { SOV_factories_counter = SOV.SOV_industrial_relocation_max_factories compare = less_than }
+						}
+						if = { #GO MILS (if possible)
+							limit = {
+								check_variable = { SOV_factories_counter = SOV_half_the_factories_to_relocate compare = less_than }
+							}
+							if = {
+								limit = {
+									arms_factory > 0
+								}
+								remove_building = {
+									type = arms_factory
+									level = 1
+								}
+								if = {
+									limit = {
+										has_state_flag = SOV_mils_removed_flag
+									}
+									modify_state_flag = { flag = SOV_mils_removed_flag value = 1 }
+								}
+								else = {
+									set_state_flag = SOV_mils_removed_flag
+								}
+							}
+							else_if = {
+								limit = {
+									industrial_complex > 0
+								}
+								remove_building = {
+									type = industrial_complex
+									level = 1
+								}
+								if = {
+									limit = {
+										has_state_flag = SOV_civs_removed_flag
+									}
+									modify_state_flag = { flag = SOV_civs_removed_flag value = 1 }
+								}
+								else = {
+									set_state_flag = SOV_civs_removed_flag
+								}
+							}
+						}
+						else = { #GO CIVS (if possible)
+							if = {
+								limit = {
+									industrial_complex > 0
+								}
+								remove_building = {
+									type = industrial_complex
+									level = 1
+								}
+								if = {
+									limit = {
+										has_state_flag = SOV_civs_removed_flag
+									}
+									modify_state_flag = { flag = SOV_civs_removed_flag value = 1 }
+								}
+								else = {
+									set_state_flag = SOV_civs_removed_flag
+								}
+							}
+							else_if = {
+								limit = {
+									arms_factory > 0
+								}
+								remove_building = {
+									type = arms_factory
+									level = 1
+								}
+								if = {
+									limit = {
+										has_state_flag = SOV_mils_removed_flag
+									}
+									modify_state_flag = { flag = SOV_mils_removed_flag value = 1 }
+								}
+								else = {
+									set_state_flag = SOV_mils_removed_flag
+								}
+							}
+						}
+						add_to_temp_variable = { SOV_factories_counter = 1 }
+					}
+				}
+			}
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = 20
+					producer = SOV
+				}
+			}
+			custom_effect_tooltip = SOV_industry_relocation_remove_effect_tt
+			#RELOCATE FACTORIES
+			FROM = {
+				set_temp_variable = { SOV_factories_counter = 0 }
+				#Factories attempt to get relocated in 2 different states
+				set_temp_variable = { SOV_half_the_factories_to_relocate = SOV.SOV_industrial_relocation_max_factories }
+				divide_temp_variable = { SOV_half_the_factories_to_relocate = 2 }
+				while_loop_effect = { #NOTE: Due to the seed not changing during the execution of this effect, the same state will always be chosen, UNLESS it runs out of slots -> That's the reason for this 
+					limit = {
+						check_variable = { SOV_factories_counter = SOV_half_the_factories_to_relocate compare = less_than }
+					}
+					SOV_relocate_industry_in_appropriate_state_effect = yes
+					add_to_temp_variable = { SOV_factories_counter = 1 }
+				}
+			}
+			custom_effect_tooltip = SOV_relocate_industry_repair_tt
+			custom_effect_tooltip = SOV_relocate_industry_lose_control_tt
+		}
+	}
+	
+	move_leningrad_aluminium_plant = { #195
+
+		icon = aluminium
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 195
+			}
+		}
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			has_full_control_of_state = 195
+			has_full_control_of_state = 569
+			has_equipment = { train_equipment > 19 } #20 trains per factory
+		}
+
+		visible = {
+			has_completed_focus = SOV_move_industry_to_the_urals
+			controls_state = 195
+			controls_state = 569
+			195 = { has_state_flag = leningrad_aluminium_developed }
+			has_civil_war = no
+		}
+
+		fire_only_once = yes
+
+		cost = 10
+		days_remove = SOV_industrial_relocation_days
+
+		modifier = {
+			
+		}
+
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 200 # oh shit they are getting close!
+				OR = {
+					AND = {
+						owns_state = 208
+						NOT = { controls_state = 208 }
+					}
+					AND = {
+						owns_state = 209
+						NOT = { controls_state = 209 }
+					}
+					AND = {
+						owns_state = 244
+						NOT = { controls_state = 244 }
+					}
+					AND = {
+						owns_state = 263
+						NOT = { controls_state = 263 }
+					}
+					AND = {
+						owns_state = 191
+						NOT = { controls_state = 191 }
+					}
+					AND = {
+						owns_state = 146
+						NOT = { controls_state = 146 }
+					}
+				}
+			}
+			modifier = {
+				factor = 0
+				SOV_save_pp_for_manpower_trouble = yes
+			}
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = SOV_industrial_relocation_trains_decision_aluminium_negative
+					producer = SOV
+				}
+			}
+			195 = {
+				add_resource = {
+					type = aluminium
+					amount = -12
+				}				
+			}
+			custom_effect_tooltip = SOV_industry_relocation_aluminium_plant_trains_tt
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = SOV_industrial_relocation_trains_decision_aluminium
+					producer = SOV
+				}
+			}
+			if = {
+				limit = {
+					controls_state = 569
+				}
+				569 = {
+					add_resource = {
+						type = aluminium
+						amount = 12
+					}
+				}
+			}
+			custom_effect_tooltip = SOV_relocate_industry_from_leningrad_tt
+		}
+	}
+}
+
+
+
+
+
+ ######   ########  ########    ###    ########    ########     ###    ######## ########  ####  #######  ######## ####  ######     ##      ##    ###    ########  
+##    ##  ##     ## ##         ## ##      ##       ##     ##   ## ##      ##    ##     ##  ##  ##     ##    ##     ##  ##    ##    ##  ##  ##   ## ##   ##     ## 
+##        ##     ## ##        ##   ##     ##       ##     ##  ##   ##     ##    ##     ##  ##  ##     ##    ##     ##  ##          ##  ##  ##  ##   ##  ##     ## 
+##   #### ########  ######   ##     ##    ##       ########  ##     ##    ##    ########   ##  ##     ##    ##     ##  ##          ##  ##  ## ##     ## ########  
+##    ##  ##   ##   ##       #########    ##       ##        #########    ##    ##   ##    ##  ##     ##    ##     ##  ##          ##  ##  ## ######### ##   ##   
+##    ##  ##    ##  ##       ##     ##    ##       ##        ##     ##    ##    ##    ##   ##  ##     ##    ##     ##  ##    ##    ##  ##  ## ##     ## ##    ##  
+ ######   ##     ## ######## ##     ##    ##       ##        ##     ##    ##    ##     ## ####  #######     ##    ####  ######      ###  ###  ##     ## ##     ## 
+
+
+SOV_great_patriotic_war = {
+
+	
+
+	SOV_staggered_retreat = {
+		priority = 31
+
+		icon = GFX_decision_generic_military
+
+		ai_will_do = {
+			base = 0.5
+		}
+
+		allowed = { 
+			original_tag = SOV
+		}
+
+		available = {
+			surrender_progress > 0.15
+			has_completed_focus = SOV_lessons_of_war
+		}
+
+		visible = {
+			has_completed_focus = SOV_desperate_measures
+			any_enemy_country = { SOV_is_major_not_original_sov = yes }
+			 
+		}
+
+		custom_cost_trigger = {
+			command_power > 49
+			has_political_power > 14
+		}
+		custom_cost_text = decision_cost_CP_50_pp_15
+
+		days_remove = 90
+
+		cancel_trigger = {
+			surrender_progress < 0.05
+		}
+
+		modifier = {
+			army_speed_factor = -0.1
+			army_defence_factor = 0.05
+			org_loss_when_moving = -0.1
+		}
+	}
+
+
+	SOV_military_offensive_ongoing = {
+
+		icon = hol_draw_up_staff_plans
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		fire_only_once = yes
+
+		days_mission_timeout = 30
+
+		is_good = no
+
+		activation = {
+			always = no
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_war = no
+			}
+		}
+
+		cancel_effect = {
+			#log = "Mission cancelled"
+			hidden_effect = {
+				SOV_clean_military_offensive_effect = yes
+			}
+		}
+
+		visible = {
+		
+			has_war = yes
+			has_country_flag = SOV_military_offensive_in_progress_flag
+		}
+
+		available = { #Conditions to succeed in the offensive
+			custom_trigger_tooltip = {
+				tooltip = SOV_military_offensive_ongoing_trigger_tt
+				all_of_scopes = {
+					array = SOV_military_offensive_states
+					is_controlled_by = ROOT
+				}
+			}
+			has_completed_focus = SOV_lessons_of_war
+		}
+
+		timeout_effect = { #FAIL
+			#log = "Var = [?SOV_offensive_main_objective.GetName] // Array = [?SOV_military_offensive_states^0.GetName]" #Debug		
+			if = {
+				limit = {
+					#var:SOV.SOV_military_offensive_states^0 = {
+					var:SOV_offensive_main_objective = {
+						is_controlled_by = ROOT
+					}
+				}
+				custom_effect_tooltip = SOV_military_offensive_ongoing_holding_main_objective_tt
+			}
+			else = {
+				custom_effect_tooltip = SOV_military_offensive_ongoing_not_holding_main_objective_tt
+				hidden_effect = {
+					add_war_support = -0.1
+					add_political_power = -75
+				}
+			}
+
+			custom_effect_tooltip = SOV_military_offensive_ongoing_failing_main_objective_tt
+			effect_tooltip = {
+				add_war_support = -0.1
+				add_political_power = -75
+			}
+
+			SOV_clean_military_offensive_effect = yes	
+		}
+
+		complete_effect = { #SUCCESS
+			SOV_clean_military_offensive_effect = yes
+
+			add_war_support = 0.1
+			add_political_power = 50
+		}
+	}
+
+	SOV_military_offensive = {
+		priority = 30
+
+		icon = GFX_decision_generic_operation
+
+		ai_will_do = {
+			base = 0.5
+		}
+
+		state_target = yes
+		
+		target_trigger = {
+			FROM = {
+				SOV_is_military_offensive_main_objective = yes
+			}
+		}
+
+		target_root_trigger = {
+			has_war = yes
+		
+		}
+
+		on_map_mode = map_and_decisions_view
+
+		allowed = { 
+			original_tag = SOV
+		}
+
+		available = {
+			NOT = { has_country_flag = SOV_military_offensive_in_progress_flag }
+			command_power > 49
+			has_completed_focus = SOV_lessons_of_war
+		}
+
+		visible = {
+			 FROM = {
+			 	controller = {
+			 		has_war_with = ROOT
+			 	} 
+			 	any_neighbor_state = {
+			 		is_controlled_by = ROOT
+			 	}
+			 }
+		}
+
+		cancel_if_not_visible = yes
+
+		cancel_effect = {
+			#log = "Preparations cancelled"
+			hidden_effect = {
+				SOV_clean_military_offensive_effect = yes
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 49
+			has_political_power > 14
+		}
+		custom_cost_text = decision_cost_CP_50_pp_15
+
+		days_remove = 14
+
+		modifier = {
+			command_power_gain_mult = -0.5
+		}
+
+		complete_effect = {
+			set_country_flag = SOV_military_offensive_in_progress_flag
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = SOV_military_offensive_scope_tt
+			custom_effect_tooltip = SOV_military_offensive_current_scope_main_objective_tt
+			effect_tooltip = {
+				FROM = { #RZHEV
+					custom_effect_tooltip = SOV_military_offensive_current_scope_negihbors_tt
+					every_neighbor_state = { #NEIGHBOR STATES
+						limit = {
+							controller = { has_war_with = ROOT }
+						}
+					}
+				}
+			}
+			
+			hidden_effect = {
+				set_variable = { SOV_offensive_main_objective = FROM } #This variable exists because trying to scope to the element 0 of an array causes an error :D (!)
+				FROM = {
+					ROOT = { add_to_array = { SOV_military_offensive_states = PREV } }
+					every_neighbor_state = { #NEIGHBOR STATES
+						limit = {
+							controller = { has_war_with = ROOT }
+						}
+						ROOT = { add_to_array = { SOV_military_offensive_states = PREV } }
+					}
+				}
+				SOV_set_military_offensive_effect = yes
+
+				activate_mission = SOV_military_offensive_ongoing
+			}
+			custom_effect_tooltip = SOV_military_offensive_activate_decision_tt
+		}
+	}
+
+	SOV_operation_iskra_ongoing = {
+
+		icon = hol_draw_up_staff_plans
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		fire_only_once = yes
+
+		days_mission_timeout = 30
+
+		is_good = no
+
+		activation = {
+			always = no
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_war = no
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				SOV_clean_military_offensive_effect = yes
+			}
+		}
+
+		visible = {
+			
+			has_war = yes
+			has_country_flag = SOV_military_offensive_in_progress_flag
+		}
+
+		available = { #You succeed by having Leningrad being connected to the rest of the country at the end of the mission
+			custom_trigger_tooltip = {
+				tooltip = SOV_operation_iskra_ongoing_objective_tt
+				195 = { is_in_home_area = yes }
+			}
+			has_completed_focus = SOV_lessons_of_war
+		}
+
+		timeout_effect = {  #FAIL
+			custom_effect_tooltip = SOV_operation_iskra_ongoing_success_effects_tt
+			effect_tooltip = {
+				add_war_support = 0.1
+				add_political_power = 50
+			}
+			custom_effect_tooltip = SOV_operation_iskra_ongoing_failure_effects_tt
+			effect_tooltip = {
+				add_war_support = -0.1
+				add_political_power = -75
+			}
+			
+			if = {
+				limit = {
+					195 = { is_in_home_area = yes }
+				}
+				custom_effect_tooltip = SOV_operation_iskra_ongoing_success_tt
+				hidden_effect = {
+					add_war_support = 0.1
+					add_political_power = 50
+				}
+			}
+			else = {
+				custom_effect_tooltip = SOV_operation_iskra_ongoing_failure_tt
+				hidden_effect = {
+					add_war_support = -0.1
+					add_political_power = -75
+				}
+			}
+			SOV_clean_military_offensive_effect = yes
+		}
+
+		complete_effect = {
+			SOV_clean_military_offensive_effect = yes
+		}
+	}
+
+	SOV_operation_iskra = { #SPECIAL OFFENSIVE - LENINGRAD HAS NOT FALLEN BUT IT IS SURROUNDED
+		priority = 30
+
+		icon = GFX_decision_generic_operation
+
+		ai_will_do = {
+			base = 1
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 208 #LUGA
+				state = 244 #VOLKHOV
+			}	
+		}
+
+		on_map_mode = map_and_decisions_view
+
+		allowed = { 
+			original_tag = SOV
+		}
+
+		available = {
+			NOT = { has_country_flag = SOV_military_offensive_in_progress_flag }
+			command_power > 49
+			OR = {
+				controls_state = 263 #NOVGOROD
+				controls_state = 264 #TIKHVIN
+			}
+			has_completed_focus = SOV_lessons_of_war
+		}
+
+		visible = {
+			has_war = yes
+			
+			244 = {
+				controller = { has_war_with = ROOT }
+			}
+			208 = {
+				controller = { has_war_with = ROOT }
+			}
+			195 = { is_controlled_by = ROOT }
+		}
+
+		custom_cost_trigger = {
+			command_power > 49
+			has_political_power > 14
+		}
+		custom_cost_text = decision_cost_CP_50_pp_15
+
+		fire_only_once = yes
+
+		days_remove = 14
+
+		modifier = {
+			command_power_gain_mult = -0.5
+		}
+
+		complete_effect = {
+			set_country_flag = SOV_military_offensive_in_progress_flag
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = SOV_operation_iskra_tt	
+			hidden_effect = {
+				195 = {
+					ROOT = { add_to_array = { SOV_military_offensive_states = PREV } }
+				}					
+				208 = {
+					ROOT = { add_to_array = { SOV_military_offensive_states = PREV } }
+				}
+				244 = {
+					ROOT = { add_to_array = { SOV_military_offensive_states = PREV } }
+				}
+				SOV_set_military_offensive_effect = yes
+
+				activate_mission = SOV_operation_iskra_ongoing
+			}
+			custom_effect_tooltip = SOV_operation_iskra_activate_decision_tt
+		}
+	}
+
+	SOV_the_rush_for_berlin = {
+		priority = 100
+
+		icon = GFX_decision_generic_nationalism
+
+		ai_will_do = {
+			base = 1
+		}
+
+		allowed = { 
+			original_tag = SOV
+		}
+
+		available = {
+			any_controlled_state = {
+				is_core_of = GER
+				NOT = { state = 763 }
+				NOT = { state = 5 }
+				NOT = { state = 85 }
+			}
+			any_other_country = {
+				is_major = yes
+				NOT = { is_in_faction_with = ROOT }
+				has_war_with = GER
+				any_controlled_state = {
+					is_core_of = GER
+				}
+			}
+			has_completed_focus = SOV_lessons_of_war
+			has_country_flag = SOV_great_patriotic_war_flag
+		}
+
+		visible = {
+			has_war_with = GER
+			any_controlled_state = {
+				is_core_of = GER
+			}
+			any_other_country = {
+				is_major = yes
+				NOT = { is_in_faction_with = ROOT }
+				has_war_with = GER
+			}
+		}
+
+		fire_only_once = yes
+
+		custom_cost_trigger = {
+			command_power > 49
+			has_political_power > 49
+		}
+		custom_cost_text = decision_cost_CP_50_pp_50
+
+		complete_effect = {
+			add_timed_idea = {
+				idea = SOV_the_rush_for_berlin
+				days = 365
+			}
+		}
+	}
+
+	#217 "Stalingrad"
+	SOV_hold_stalingrad = {
+
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		#Fail trigger
+		available = {
+			NOT = { controls_state = 217 }
+		}
+
+		days_mission_timeout = 180
+
+		fire_only_once = yes
+
+		is_good = yes
+
+		activation = {
+			has_war = yes
+			has_civil_war = no
+			217 = {
+				is_controlled_by = ROOT
+				OR = {
+					any_neighbor_state = {
+						CONTROLLER = {
+							has_war_with = ROOT
+						}
+						OWNER = { tag = ROOT }
+					}
+					NOT = { is_fully_controlled_by = ROOT }
+				}
+			}
+		}
+
+		#Success
+		timeout_effect = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			217 = { save_event_target_as = state }			
+			country_event = wtt_soviet_hold_city.1
+		}
+		#Fail
+		complete_effect = {
+			217 = { save_event_target_as = state }			
+			country_event = wtt_soviet_hold_city.2
+		}
+	}
+	
+	#195 "Leningrad"
+	SOV_hold_leningrad = {
+
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		#Fail trigger
+		available = {
+			NOT = { controls_state = 195 }
+		}
+
+		days_mission_timeout = 180
+
+		fire_only_once = yes
+
+		is_good = yes
+
+		activation = {
+			has_war = yes
+			has_civil_war = no
+			any_enemy_country = {
+				is_major = yes
+			}
+			195 = {
+				is_controlled_by = ROOT
+				OR = {
+					any_neighbor_state = {
+						CONTROLLER = {
+							has_war_with = ROOT
+						}
+						OWNER = { tag = ROOT }
+					}
+					NOT = { is_fully_controlled_by = ROOT }
+				}
+			}
+		}
+
+		#Success
+		timeout_effect = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			195 = { save_event_target_as = state }
+			country_event = wtt_soviet_hold_city.3
+		}
+		#Fail
+		complete_effect = {
+			195 = { save_event_target_as = state }
+			country_event = wtt_soviet_hold_city.4
+		}
+	}
+
+	#219 "Moscow"
+	SOV_hold_moscow = {
+
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		#Fail trigger
+		available = {
+			NOT = { controls_state = 219 }
+		}
+
+		days_mission_timeout = 180
+
+		fire_only_once = yes
+
+		is_good = yes
+
+		activation = {
+			has_war = yes
+			has_civil_war = no
+			219 = {
+				is_controlled_by = ROOT
+				OR = {
+					any_neighbor_state = {
+						CONTROLLER = {
+							has_war_with = ROOT
+						}
+						OWNER = { tag = ROOT }
+					}
+					NOT = { is_fully_controlled_by = ROOT }
+				}
+			}
+		}
+
+		#Success
+		timeout_effect = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			219 = { save_event_target_as = state }
+			country_event = wtt_soviet_hold_city.5
+		}
+		#Fail
+		complete_effect = {
+			219 = { save_event_target_as = state }
+			country_event = wtt_soviet_hold_city.6
+		}
+	}
+
+	##########################
+	##### SCORCHED EARTH #####
+	##########################
+	
+	SOV_scorched_earth = {
+
+		icon = generic_scorched_earth
+		allowed = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		available = {
+			has_war = yes
+			any_enemy_country = {
+				SOV_is_major_not_original_sov = yes
+			}
+			surrender_progress > 0
+			 
+		}
+
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_completed_focus = SOV_desperate_measures
+			 
+		}
+
+		complete_effect = {
+			set_country_flag = SOV_scorched_earth
+			unlock_decision_tooltip = SOV_scorched_earth_baltics
+			unlock_decision_tooltip = SOV_scorched_earth_byelorussia
+			unlock_decision_tooltip = SOV_scorched_earth_ukraine
+			unlock_decision_tooltip = SOV_scorched_earth_stalingrad
+			unlock_decision_tooltip = SOV_scorched_earth_caucasus
+			unlock_decision_tooltip = SOV_scorched_earth_moscow
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 0
+				SOV_save_pp_for_manpower_trouble = yes
+			}
+		}
+	}
+
+	SOV_scorched_earth_baltics = {
+
+		icon = generic_scorched_earth
+		allowed = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		available = {
+			has_war = yes
+			has_country_flag = SOV_scorched_earth
+			has_equipment = {
+				support_equipment > 24
+			}
+			 
+		}
+
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_country_flag = SOV_scorched_earth
+			 
+			OR = {
+				#LIT
+				controls_state = 188
+				controls_state = 814
+				controls_state = 189				
+				controls_state = 11
+				controls_state = 815
+				#LAT
+				controls_state = 190
+				controls_state = 12
+				controls_state = 809
+				controls_state = 810
+				controls_state = 808
+				#EST
+				controls_state = 191
+				controls_state = 13
+				controls_state = 811
+				controls_state = 812
+				controls_state = 813
+			}
+			
+		}
+
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = -25
+			}
+			every_controlled_state = {
+				limit = {
+					OR = {
+						#LIT
+						state = 188
+						state = 814
+						state = 189				
+						state = 11
+						state = 815
+						#LAT
+						state = 190
+						state = 12
+						state = 809
+						state = 810
+						state = 808
+						#EST
+						state = 191
+						state = 13
+						state = 811
+						state = 812
+						state = 813
+					}
+				}
+				damage_building = {
+					type = infrastructure
+					damage = 3
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	SOV_scorched_earth_byelorussia = {
+
+		icon = generic_scorched_earth
+		allowed = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		available = {
+			has_war = yes
+			has_country_flag = SOV_scorched_earth
+			has_equipment = {
+				support_equipment > 49
+			}
+			 
+		}
+
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_country_flag = SOV_scorched_earth
+			 
+			any_of = {
+				array = BLR.core_states
+				var:v = { is_controlled_by = SOV }
+			}
+		}
+
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = -50
+			}
+			every_state = {
+				limit = {
+					is_core_of = BLR
+					is_controlled_by = SOV
+				}
+				damage_building = {
+					type = infrastructure
+					damage = 3
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	SOV_scorched_earth_ukraine = {
+
+		icon = generic_scorched_earth
+		allowed = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		available = {
+			has_war = yes
+			has_country_flag = SOV_scorched_earth
+			has_equipment = {
+				support_equipment > 74
+			}
+		}
+
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_country_flag = SOV_scorched_earth
+			any_of = {
+				array = UKR.core_states
+				var:v = { is_controlled_by = SOV }
+			}
+		}
+
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = -75
+			}
+			every_state = {
+				limit = {
+					is_core_of = UKR
+					is_controlled_by = SOV
+				}
+				damage_building = {
+					type = infrastructure
+					damage = 3
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	SOV_scorched_earth_caucasus = {
+
+		icon = generic_scorched_earth
+		allowed = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		available = {
+			has_war = yes
+			has_country_flag = SOV_scorched_earth
+			has_equipment = {
+				support_equipment > 49
+			}
+			 
+		}
+
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_country_flag = SOV_scorched_earth
+			 
+			OR = {
+				controls_state = 229
+				controls_state = 230
+				controls_state = 231
+				controls_state = 232
+				controls_state = 233
+				controls_state = 234
+				controls_state = 235
+				controls_state = 821
+				controls_state = 826
+				controls_state = 827
+				controls_state = 828
+			}
+			
+		}
+
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = -50
+			}
+			every_controlled_state = {
+				limit = {
+					OR ={
+						state = 229
+						state = 230
+						state = 231
+						state = 232
+						state = 233
+						state = 234
+						state = 235
+						state = 821
+						state = 826
+						state = 827
+						state = 828
+					}
+				}
+				damage_building = {
+					type = infrastructure
+					damage = 3
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	SOV_scorched_earth_stalingrad = {
+
+		icon = generic_scorched_earth
+		allowed = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		available = {
+			has_war = yes
+			has_country_flag = SOV_scorched_earth
+			has_equipment = {
+				support_equipment > 49
+			}
+			 
+		}
+
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_country_flag = SOV_scorched_earth
+			 
+			OR = {
+				controls_state = 245
+				controls_state = 217
+				controls_state = 218
+				controls_state = 238
+				controls_state = 237
+				controls_state = 236
+				controls_state = 265
+				controls_state = 829
+			}
+		}
+
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = -50
+			}
+			every_controlled_state = {
+				limit = {
+					OR ={
+						state = 245
+						state = 217
+						state = 218
+						state = 238
+						state = 237
+						state = 236
+						state = 265
+						state = 829
+					}
+				}
+				damage_building = {
+					type = infrastructure
+					damage = 3
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	SOV_scorched_earth_moscow = {
+
+		icon = generic_scorched_earth
+		allowed = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		available = {
+			has_war = yes
+			has_country_flag = SOV_scorched_earth
+			has_equipment = {
+				support_equipment > 49
+			}
+		
+		}
+
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_country_flag = SOV_scorched_earth
+		
+			OR = {
+				controls_state = 220
+				controls_state = 222
+				controls_state = 224
+				controls_state = 243
+				controls_state = 205
+				controls_state = 242
+				controls_state = 246
+				controls_state = 219
+			}
+		}
+
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = -50
+			}
+			every_state = {
+				limit = {
+					OR = {
+						state = 220
+						state = 222
+						state = 224
+						state = 243
+						state = 205
+						state = 242
+						state = 246
+						state = 219
+					}
+					is_controlled_by = SOV
+				}
+				damage_building = {
+						type = infrastructure
+						damage = 3
+					}
+			}
+			
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}
+
+red_army_reforms_categories = {
+	SOV_army_tactic = {
+		icon = GFX_decision_hol_draw_up_staff_plans
+        allowed = {
+			original_tag = SOV
+        }
+		is_good = no
+       	activation = {
+			always = no
+		}
+		available = {
+			always = no
+		}
+		days_mission_timeout = 60
+
+		timeout_effect = {
+			swap_ideas = {
+				remove_idea = RED_ARMY
+				add_idea = RED_ARMY_2
+			}
+			activate_mission = SOV_army_doctrine
+		}
+    }
+
+	SOV_army_doctrine = {
+		icon = GFX_decision_eng_trade_unions_demand
+        allowed = {
+			original_tag = SOV
+        }
+		is_good = no
+       	activation = {
+			always = no
+		}
+		available = {
+			always = no
+		}
+		days_mission_timeout = 60
+
+		timeout_effect = {
+			swap_ideas = {
+				remove_idea = RED_ARMY_2
+				add_idea = RED_ARMY_3
+			}
+			activate_mission = SOV_army_organization
+		}
+    }
+	SOV_army_organization = {
+		icon = GFX_decision_generic_military
+        allowed = {
+			original_tag = SOV
+        }
+		is_good = no
+       	activation = {
+			always = no
+		}
+		available = {
+			always = no
+		}
+		days_mission_timeout = 60
+
+		remove_effect = {
+        }
+
+		timeout_effect = {
+			swap_ideas = {
+				remove_idea = RED_ARMY_3
+				add_idea = RED_ARMY_4
+			}
+			clr_country_flag = SOV_army_reforms
+		}
+    }
+}

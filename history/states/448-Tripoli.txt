@@ -1,0 +1,35 @@
+
+state={
+	id=448
+	name="STATE_448"
+	manpower = 469136
+	
+	state_category = town
+resources={
+		oil=10 
+	}
+	history={	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = ITA
+		
+		victory_points = {
+			1149 25
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 30
+			1149 = {
+				naval_base = 10
+			}
+		}
+		 
+		add_dynamic_modifier = {
+			modifier = african_fight days = 2920 
+		}
+	}
+
+	provinces={
+		1118 1149 1189 4194 7066 7209 9980 12039 
+	}
+
+	local_supplies=0.0 
+}

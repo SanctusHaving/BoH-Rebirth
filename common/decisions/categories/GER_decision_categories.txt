@@ -1,0 +1,131 @@
+#################
+#### GERMANY ####
+#################
+german_annexation = {
+	priority = 10011
+
+	icon = generic
+
+	allowed = {
+		original_tag = GER
+		
+	}
+	available = { }
+	visible = {
+	original_tag = GER
+	
+	}
+}
+GER_military_buildup = {
+	icon = generic_political_actions
+
+	allowed = {
+		original_tag = GER
+	}
+	visible = {
+
+	}
+}
+GER_westwall_decision_category = {
+	priority = 10010
+
+	icon = generic
+
+	allowed = {
+		original_tag = GER
+		
+	}
+	available = { }
+	visible = {
+	original_tag = GER
+	
+	}
+}
+GER_ostwall_decision_category = {
+	priority = 10010
+
+	icon = generic
+
+	allowed = {
+		original_tag = GER
+		
+	}
+		available = { }
+	visible = {
+	original_tag = GER
+	
+	}
+}
+
+GER_industry_relocation = {
+	priority = 10000
+
+	icon = generic
+
+	allowed = {
+		original_tag = GER
+		
+	}
+	available = { has_completed_focus = GER_move_industry_to_the_germany}
+	visible = {
+	original_tag = GER
+	
+	}
+}
+
+
+folkssturm = {
+priority = 10000
+	 allowed = {
+		
+			
+	 original_tag = GER
+					
+						}
+        available = { 
+
+				}
+	visible = {
+	
+		
+ original_tag = GER
+					
+						}
+}
+
+division_limits_WESTERN_WALL = {
+	  allowed = {
+	  date > 1940.09.01
+            original_tag = WST
+ 
+                 }
+
+        visible = {
+		date > 1940.09.01
+	original_tag = WST
+     
+                  }
+}
+	autostart_the_war_decision_categories = {
+		  allowed = {
+		NOT = {WST = {has_full_control_of_state = 126 }}
+	  original_tag = GER
+        }
+
+        visible = {
+original_tag = GER
+        }
+		
+		}
+
+GER_mefo_bills_category = {
+	icon = ger_mefo_bills
+
+	picture = GFX_decision_cat_generic_mefo_bills
+
+	allowed = {
+		original_tag = GER
+	}
+	priority = 10
+}
+

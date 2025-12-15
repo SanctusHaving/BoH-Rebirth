@@ -1,0 +1,16 @@
+BoH_templates = {
+	allowed = {
+		
+	}
+	visible = {
+
+	}
+}
+BoH_templates_fleet = {
+	allowed = {
+		
+	}
+	visible = {
+
+	}
+}

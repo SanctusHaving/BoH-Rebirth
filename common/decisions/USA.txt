@@ -1,0 +1,823 @@
+USA_lend_lease = {
+	
+	usa_fuel_lend_lease_to_uk = {
+
+		icon = generic_industry
+
+		available = {
+			ENG = {has_war = yes}
+		}
+
+		visible = {
+				
+		}
+
+		fire_only_once = no
+		days_remove = 30
+		
+
+		cost = 0
+
+		complete_effect = {
+			add_fuel = -500000
+			ENG = {add_fuel = 500000}
+			
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	}
+
+USA_convers_civs_to_arms = {
+	
+	usa_factory_conversion_defensive = {
+
+		icon = generic_industry
+
+		available = {
+			num_of_civilian_factories > 200 #Change this if amount of factories change
+		}
+
+		visible = {
+				
+		}
+
+		fire_only_once = no
+		days_remove = 30
+		
+
+		cost = 0
+
+		remove_effect = {
+			usa_replace_civ_with_arms_factories = yes
+			
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	}
+
+
+	change_state_category_usa = {
+	change_state_category_usa_lousiana = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		371 = { set_state_category = amegapolis  } 
+		}
+	}
+	change_state_category_usa_mississipi = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 370 = { set_state_category = amegapolis  } 
+		}
+	}
+	
+	change_state_category_usa_alabama = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 367 = { set_state_category = amegapolis  }
+		}
+	}
+	change_state_category_usa_georgia = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 365 = { set_state_category = amegapolis  }
+		}
+	}
+	change_state_category_usa_south_carolina = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 364 = { set_state_category = amegapolis  }
+		}
+	}
+	change_state_category_usa_north_carolina = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 363 = { set_state_category = amegapolis  }
+		}
+	}
+	change_state_category_usa_virginia = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 362 = { set_state_category = amegapolis  }
+		}
+	}
+	change_state_category_usa_missuri = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 373 = { set_state_category = amegapolis  }
+		}
+	}
+	change_state_category_usa_new_jersey = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 359 = { set_state_category = amegapolis  }
+		}
+	}
+	change_state_category_usa_kentucky = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 369 = { set_state_category = amegapolis  }
+		}
+	}
+	change_state_category_usa_ohio = {
+
+		icon = generic_political_discourse
+
+		allowed = {
+			original_tag = USA
+		}
+
+		available = {
+			has_completed_focus = mHM
+		}
+
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+		}
+
+		visible = {
+		
+		}
+
+		complete_effect = {
+		 261 = { set_state_category = amegapolis  }
+		}
+	}
+	}
+	division_limits_philippines = {
+	
+		philippines_limit_active = {
+
+	  allowed = {
+	  
+	always = yes
+        }
+
+        visible = {
+		date > 1941.06.01
+	tag = USA
+        }
+		available = {
+	
+		division_limit_philippines_active = yes
+	NOT = { has_country_flag = USA_active_limit_philippines }
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+	
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		set_country_flag = USA_active_limit_philippines
+		clr_country_flag = USA_deactive_limit_philippines
+	USA = {
+			623 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					624 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					625 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					626 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					627 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					628 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					327 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+				}
+				FRA = {
+			623 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					624 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					625 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					626 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					627 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					628 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					327 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+				}
+				ENG = {
+			623 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					624 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					625 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					626 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					627 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					628 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					327 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+				}
+				CAN = {
+			623 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					624 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					625 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					626 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					627 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					628 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					327 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+				}
+				AST = {
+			623 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					624 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					625 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					626 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					627 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					628 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					327 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+				}
+				NZL = {
+			623 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					624 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					625 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					626 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					627 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					628 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					327 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+				}
+				RAJ = {
+			623 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					624 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					625 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					626 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					627 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					628 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					327 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+				}
+				
+		}
+
+	}
+	
+	philippines_limit_deactive = {
+
+	  allowed = {
+	  always = yes
+
+        }
+
+        visible = {
+		date > 1941.06.01
+	tag = USA
+        }
+		available = {
+		
+		division_limit_philippines_deactive = yes
+	NOT = { has_country_flag = USA_deactive_limit_philippines }
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+		 
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		set_country_flag = USA_deactive_limit_philippines
+		clr_country_flag = USA_active_limit_philippines
+		USA = {
+			623 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					624 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					625 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					626 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					627 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					628 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+					327 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = USA}
+					}
+				}
+		FRA = {
+			623 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					624 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					625 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					626 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					627 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					628 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+					327 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = FRA}
+					}
+				}
+				ENG = {
+			623 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					624 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					625 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					626 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					627 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					628 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+					327 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ENG}
+					}
+				}
+				CAN = {
+			623 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					624 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					625 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					626 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					627 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					628 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+					327 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = CAN}
+					}
+				}
+				AST = {
+			623 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					624 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					625 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					626 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					627 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					628 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+					327 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = AST}
+					}
+				}
+				NZL = {
+			623 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					624 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					625 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					626 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					627 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					628 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+					327 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = NZL}
+					}
+				}
+				RAJ = {
+			623 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					624 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					625 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					626 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					627 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					628 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+					327 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = RAJ}
+					}
+				}
+		}
+
+	}
+	}
+
+
+	
+
+USA_war_plans = {
+
+	USA_execute_war_plan_silver = {
+		icon = generic_operation
+		available = {
+			has_war_with = ITA
+		}
+		visible = {
+			has_completed_focus = USA_war_plan_silver
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		fire_only_once = yes
+		days_remove = 180
+		targeted_modifier = {
+			tag = ITA
+			attack_bonus_against = 0.15
+			defense_bonus_against = 0.15
+		}
+	}
+
+	USA_execute_war_plan_orange = {
+		icon = generic_operation
+		available = {
+			has_war_with = JAP
+		}
+		visible = {
+			has_completed_focus = USA_war_plan_orange
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		fire_only_once = yes
+		days_remove = 180
+		modifier = {
+			amphibious_invasion = 0.15
+			invasion_preparation = -0.25
+		}
+		targeted_modifier = {
+			tag = JAP
+			attack_bonus_against = 0.15
+			defense_bonus_against = 0.15
+		}
+
+	}
+
+	USA_execute_war_plan_black = {
+		icon = generic_operation
+		available = {
+			has_war_with = GER
+		}
+		visible = {
+			has_completed_focus = USA_war_plan_black
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		fire_only_once = yes
+		days_remove = 180
+		targeted_modifier = {
+			tag = GER
+			attack_bonus_against = 0.15
+			defense_bonus_against = 0.15
+		}
+		targeted_modifier = {
+			tag = ROM
+			attack_bonus_against = 0.15
+			defense_bonus_against = 0.15
+		}
+
+	}
+
+}

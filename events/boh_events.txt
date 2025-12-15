@@ -1,0 +1,220 @@
+add_namespace = boh
+	
+
+country_event = {
+	id = boh.8
+	title = boh.8.t
+	desc = boh.8.d
+	hidden = yes
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	option = {
+		name = boh.8.b
+		complete_national_focus = GER_ussr_war_goal	
+	}
+}
+
+
+country_event = {
+	id = boh.2
+	title = boh.2.t
+	desc = boh.2.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = boh.3
+	title = boh.3.t
+	desc = boh.3.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+	
+
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+#changes in navy
+country_event = {
+	id = boh.4
+	title = boh.4.t
+	desc = boh.4.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	
+	option = {
+	
+		name = boh.4.tt
+
+		
+		ROOT = { country_event = { id = boh.5  } }
+		
+	}
+		option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = boh.5
+	title = boh.4.tt
+	desc = boh.4.td
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	option = {
+	
+		name = boh.4.t
+		
+		ROOT = { country_event = { id = boh.4  } }
+		
+	}
+	option = {
+	
+		name = boh.4.ttt
+
+		ROOT = { country_event = { id = boh.6  } }
+		
+	}
+		option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = boh.6
+	title = boh.4.ttt
+	desc = boh.4.tdd
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	option = {
+	
+		name = boh.4.tt
+		
+		ROOT = { country_event = { id = boh.5  } }
+
+	}
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+ #changes in techs
+country_event = {
+	id = boh.7
+	title = boh.5.t
+	desc = boh.5.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	option = {
+		name = boh.5.tt
+ 
+		ROOT = { country_event = { id = boh.8  } }
+		
+	}
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = boh.8
+	title = boh.5.tt
+	desc = boh.5.dd
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	option = {
+		name = boh.5.t
+ 
+		ROOT = { country_event = { id = boh.7  } }
+		
+	}
+	option = {
+		name = boh.5.ttt
+ 
+		ROOT = { country_event = { id = boh.9  } }
+		
+	}
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = boh.9
+	title = boh.5.ttt
+	desc = boh.5.ddd
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	option = {
+		name = boh.5.tt
+ 
+		ROOT = { country_event = { id = boh.8  } }
+		
+	}
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+ #changes in air
+country_event = {
+	id = boh.11
+	title = boh.11.t
+	desc = boh.11.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+

@@ -1,0 +1,4047 @@
+﻿### search_filters = {FOCUS_FILTER_POLITICAL}
+### search_filters = {FOCUS_FILTER_RESEARCH}
+### search_filters = {FOCUS_FILTER_INDUSTRY}
+### search_filters = {FOCUS_FILTER_STABILITY}
+### search_filters = {FOCUS_FILTER_WAR_SUPPORT}
+### search_filters = {FOCUS_FILTER_MANPOWER}
+### search_filters = {FOCUS_FILTER_ANNEXATION}
+
+focus_tree = {
+	id = german_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	
+	default = no
+	focus = {
+		id = GER_saarland
+		icon = GFX_goal_generic_military_sphere
+		x = 20
+		y = -2
+		cost = 0
+		available = {
+		
+		}
+		bypass = {
+		
+		}
+		ai_will_do = {
+		
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }	
+		completion_reward = {
+
+		}		
+	}
+	
+	focus = {
+		id = ROM_german_romanian_oil_evacuation
+		icon = GFX_goal_generic_oil_refinery
+		prerequisite = { focus = GER_saarland }
+		x = 8
+		y = 1
+		relative_position_id = GER_saarland
+
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			ROM = { surrender_progress > 0.1 }
+			
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			ROM = {
+				46 = {			
+					add_resource = {
+						type = oil
+						amount = -160
+					}
+				}
+			}
+			GER = {
+				64 = {					
+					add_resource = {
+						type = oil
+						amount = 160
+					}
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = GER_power_wehrmacht_and_ss
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = GER_saarland}
+		relative_position_id = GER_saarland
+		
+		x = 3
+		y = 4
+		cost = 5
+		available = {
+		
+		}
+		bypass = {
+		
+		}
+		ai_will_do = {
+		
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }	
+		completion_reward = {	
+			add_ideas = GER_Wehrmacht_max
+		}		
+	}
+	
+	focus = {
+		id = ger_wehrmacht_fra
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = GER_power_wehrmacht_and_ss}
+		relative_position_id = GER_power_wehrmacht_and_ss
+		
+		x = 0
+		y = 1
+		cost = 5
+		available = {
+			controls_state = 16
+		}
+		bypass = {
+		
+		}
+		ai_will_do = {
+		
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }	
+		completion_reward = {
+			16 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			785 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			15 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			18 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			30 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			17 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+		}		
+	}
+	
+	focus = {
+		id = ger_wehrmacht_ben
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = GER_power_wehrmacht_and_ss}
+		relative_position_id = GER_power_wehrmacht_and_ss
+		
+		x = 2
+		y = 1
+		cost = 5
+		available = {
+			date > 1940.09.01
+			controls_state = 35
+		}
+		bypass = {
+		
+		}
+		ai_will_do = {
+		
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }	
+		completion_reward = {
+			36 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			35 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			34 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			6 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			8 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			7 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+		}		
+	}
+	
+	focus = {
+		id = ger_ss_benelux
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = GER_power_wehrmacht_and_ss}
+		relative_position_id = GER_power_wehrmacht_and_ss
+		
+		x = 4
+		y = 1
+		cost = 5
+		available = {
+			date > 1942.06.01
+			controls_state = 7
+		}
+		bypass = {
+		
+		}
+		ai_will_do = {
+		
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }	
+		completion_reward = {
+			7 = {
+				
+				add_manpower = -2120000
+				
+			}
+			7 = {
+				
+				add_manpower = -2000000
+				
+			}
+			35 = {
+				
+				add_manpower = -1440000
+				
+			}
+			6 = {
+				
+				add_manpower = -2000000
+				
+			}
+			6 = {
+				
+				add_manpower = -300000
+				
+			}
+			6 = {
+				
+				add_manpower = -2000000
+				
+			}
+			51 = {
+				
+				add_manpower = 2120000
+				
+			}
+			51 = {
+				
+				add_manpower = 2000000
+				
+			}
+			51 = {
+				
+				add_manpower = 1440000
+				
+			}
+			51 = {
+				
+				add_manpower = 2000000
+				
+			}
+			51 = {
+				
+				add_manpower = 1740000
+				
+			}
+			51 = {
+				
+				add_manpower = 1000000
+				
+			}
+		}		
+	}	
+	focus = {
+		id = ger_wehrmacht_scandinavia
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = GER_power_wehrmacht_and_ss}
+		relative_position_id = GER_power_wehrmacht_and_ss
+		
+		x = 1
+		y = 2
+		cost = 5
+		available = {
+			date>1940.09.01
+			controls_state = 110
+			controls_state = 37
+		}
+		bypass = {
+		
+		}
+		ai_will_do = {
+		
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }	
+		completion_reward = {	
+			99 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			37 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			110 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+			142 = {  
+			add_dynamic_modifier = { modifier = wehrmacht_conscription scope = GER }
+			}
+		}		
+	}
+	focus = {
+		id = transfer_france
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = GER_move_industry_to_the_germany}
+		x = 0
+		y = 1
+		relative_position_id = GER_move_industry_to_the_germany
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		available = {
+			date > 1942.11.01
+		}
+
+		completion_reward = {
+		VIC = {
+			transfer_state = 19
+			transfer_state = 23
+			transfer_state = 30
+			transfer_state = 14
+			transfer_state = 15
+			transfer_state = 24
+			transfer_state = 16
+			transfer_state = 785
+			transfer_state = 18
+			transfer_state = 27
+			transfer_state = 17
+			
+			add_state_core = 19
+			add_state_core = 23
+			add_state_core = 30
+			add_state_core = 14
+			add_state_core = 15
+			add_state_core = 24
+			add_state_core = 16
+			add_state_core = 785
+			add_state_core = 18
+			add_state_core = 27
+			add_state_core = 17
+				}
+
+		}
+	}
+	
+	focus = {
+		id = pick_up_French_resources
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = transfer_france}
+		x = 0
+		y = 1
+		relative_position_id = transfer_france
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		available = {
+	
+		}
+
+		completion_reward = {
+
+	VIC = { give_resource_rights = { receiver = GER state = 19 } }
+	VIC = { give_resource_rights = { receiver = GER state = 23 } }
+	VIC = { give_resource_rights = { receiver = GER state = 15 } }
+	VIC = { give_resource_rights = { receiver = GER state = 16 } }
+	VIC = { give_resource_rights = { receiver = GER state = 27 } }
+	VIC = { give_resource_rights = { receiver = GER state = 17 } }
+	VIC = { give_resource_rights = { receiver = GER state = 785 } }
+		}
+	}	
+	
+	
+	
+
+	
+
+	focus = {
+		id = GER_four_year_plan
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = GER_saarland }
+		x = -12
+		y = 1
+		relative_position_id = GER_saarland
+		cost = 10
+		ai_will_do = {
+			factor = 12
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+	
+			add_tech_bonus = {
+				name = GER_four_year_plan
+				bonus = 1.0
+				uses = 1
+				technology = concentrated_industry3 
+			}
+			add_tech_bonus = {
+				name = GER_four_year_plan
+				bonus = 1.0
+				uses = 1
+				technology = concentrated_industry4
+			}
+			add_tech_bonus = {
+				name = GER_four_year_plan
+				bonus = 1.0
+				uses = 1
+				technology = dispersed_industry3 
+			}
+			add_tech_bonus = {
+				name = GER_four_year_plan
+				bonus = 1.0
+				uses = 1
+				technology = dispersed_industry4
+			}			
+
+			
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = hjalmar_schacht
+		}
+		
+	}
+	
+	focus = {
+		id = DasReich
+		icon = GFX_focus_ICE_state_corporatism
+		prerequisite = { focus = GER_four_year_plan }
+		relative_position_id = GER_four_year_plan
+		x = 4
+		y = 1
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+		available = {
+			date > 1940.06.01
+			}
+		
+		completion_reward = {
+			GER = {
+				every_owned_state = {
+					add_extra_state_shared_building_slots = 1				
+				}	
+			}
+		}
+	}
+	focus = {
+		id = GER_west_wall
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = GER_integrate_war_economies}
+		x = 0
+		y = 1
+		relative_position_id = GER_integrate_war_economies
+		cost = 8
+		ai_will_do = {
+			factor = 8
+		}
+			
+		completion_reward = {
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = todt
+			50 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					custom_effect_tooltip = GER_west_wall_forts
+					hidden_effect = {
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = 11640
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = 6712
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = 6542
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = 3530
+							instant_build = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = { 42 = { is_demilitarized_zone = yes } }
+				custom_effect_tooltip = GER_west_wall_tt
+			}
+			42 = {
+				custom_effect_tooltip = GER_west_wall_forts
+			}
+			hidden_effect = {
+				42 = {
+					if = {
+						limit = { is_controlled_by = ROOT }
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = 3558
+							instant_build = yes
+						}
+						
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = 563
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = 11531
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = 9575
+							instant_build = yes
+						}
+					}
+				}
+			}			
+		}
+	}
+
+	focus = {
+		id = GER_atlantikwall
+		icon = GFX_focus_generic_coastal_fort
+		prerequisite = { focus = GER_west_wall }
+		available = {
+			OR = {
+				FRA = { has_capitulated = yes }
+				NOT = { country_exists = FRA }
+			}
+			OR = {
+				has_full_control_of_state = 19
+				has_full_control_of_state = 23
+				has_full_control_of_state = 30
+				has_full_control_of_state = 14
+				has_full_control_of_state = 15
+				has_full_control_of_state = 29
+				has_full_control_of_state = 6
+				has_full_control_of_state = 7
+				has_full_control_of_state = 36
+				has_full_control_of_state = 99
+				has_full_control_of_state = 110
+				has_full_control_of_state = 142
+				has_full_control_of_state = 143
+				has_full_control_of_state = 144
+				has_full_control_of_state = 785
+			}
+		}
+		cancel_if_invalid = yes
+		x = -1
+		y = 1
+		relative_position_id = GER_west_wall
+		cost = 8
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+		unlock_decision_category_tooltip = GER_westwall_decision_category
+			add_ideas = GER_atlantikwall_idea
+			custom_effect_tooltip = atlantikwall_tooltip
+			custom_effect_tooltip = atlantikwall_tooltip_2
+			hidden_effect = {
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 19
+						}
+					}
+					19 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 23
+						}
+					}
+					23 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 30
+						}
+					}
+					30 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 14
+						}
+					}
+					14 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 15
+						}
+					}
+					15 = {
+						#Fortify naval bases a bit extra close to Calais
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 3
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 29
+						}
+					}
+					29 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+	
+						#Bonus Fortifications on Calais coastline
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 2
+            	    	    instant_build = yes
+            	    	}
+            	    	#Biggest fortifications on Calais itself
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_victory_point = yes
+            	    	    }
+            	    	    level = 3
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 6
+						}
+					}
+					6 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}	
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 7
+						}
+					}
+					7 = {
+						#Fortify naval bases a bit extra close to Calais
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 3
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}	
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 36
+						}
+					}	
+					36 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 56
+						}
+					}		
+					56 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 59
+						}
+					}		
+					59 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 58
+						}
+					}		
+					58 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 99
+						}
+					}		
+					99 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 110
+						}
+					}		
+					110 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 142
+						}
+					}		
+					142 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 143
+						}
+					}		
+					143 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 144
+						}
+					}		
+					144 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}
+				if = {
+					limit = {
+						any_country = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+							has_full_control_of_state = 785
+						}
+					}
+					785 = {
+						#Fortify naval bases
+						add_building_construction = {
+							type = coastal_bunker
+							province = {
+								all_provinces = yes
+								limit_to_naval_base = yes
+							}
+							level = 2
+							instant_build = yes
+						}
+						add_building_construction = {
+            	    	    type = coastal_bunker
+            	    	    province = {
+            	    	        all_provinces = yes
+            	    	        limit_to_coastal = yes
+            	    	    }
+            	    	    level = 1
+            	    	    instant_build = yes
+            	    	}
+					}
+				}	
+			}
+		}
+	}
+
+	focus = {
+		id = GER_ostwall
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = GER_west_wall }
+		available = {
+	
+		}
+		x = 1
+		y = 1
+		relative_position_id = GER_west_wall
+		cost = 8
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			unlock_decision_category_tooltip = GER_ostwall_decision_category
+			add_ideas = GER_ostwall_idea
+			custom_effect_tooltip = GER_ostwall_forts
+			custom_effect_tooltip = GER_ostwall_forts_2
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 191 
+					}
+				}
+				hidden_effect = {
+					191 = {
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 4640
+							instant_build = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 209
+					}
+				}
+				hidden_effect = {
+					209 = {
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 415
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 3310
+							instant_build = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 210 
+					}
+				}
+				hidden_effect = {
+					210 = {
+						
+						
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 9386
+							instant_build = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 207 
+					}
+				}
+				hidden_effect = {
+					207 = {
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 323
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 11241
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 11220
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 3331
+							instant_build = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 206 
+					}
+				}
+				hidden_effect = {
+					206 = {
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 9289
+							instant_build = yes
+						}
+						
+					}
+				}
+			}
+			
+			
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 202 
+					}
+				}
+				hidden_effect = {
+					202 = {
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 9568
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 3543
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 525
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 3494
+							instant_build = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 203 
+					}
+				}
+				hidden_effect = {
+					203 = {
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 11454
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 488
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 3468
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 6478
+							instant_build = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 226 
+					}
+				}
+				hidden_effect = {
+					226 = {
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 9433
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 11437
+							instant_build = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = { 
+					any_country = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+						has_full_control_of_state = 200 
+					}
+				}
+				hidden_effect = {
+					200 = {
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 11405
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 6596
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 11700
+							instant_build = yes
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = GER_autarky
+		icon = GFX_goal_generic_construct_civilian
+		prerequisite = { focus = GER_four_year_plan }
+		x = 2
+		y = 1
+		relative_position_id = GER_four_year_plan
+		cost = 10
+		
+		ai_will_do = {
+			factor = 9
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_tech_bonus = {
+				name = GER_autarky
+				bonus = 1.0
+				uses = 2
+				technology = excavation1
+				technology = excavation2
+				technology = excavation3
+				technology = excavation4
+				technology = excavation5
+			}
+			add_ideas = GER_autarky_idea
+		}
+	}
+
+	focus = {
+		id = GER_hermann_goring_werke
+		icon = GFX_SOV_develop_the_urals_ccp_2d_sov_compatibility
+		dynamic = yes
+		prerequisite = { focus = GER_autarky }
+		x = 2
+		y = 1
+		relative_position_id = GER_autarky
+		cost = 10
+		ai_will_do = {
+			factor = 9
+		}
+
+		available_if_capitulated = no
+
+		complete_tooltip = {
+			every_state = {
+				limit = { has_state_flag = GER_industrial_effort_2IC }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}			
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_industrial_effort_2IC
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_industrial_effort_2IC
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_industrial_effort_2IC
+			}
+		}
+	}
+
+	focus = {
+		id = GER_kdf_wagen
+		icon = GFX_SOV_develop_the_urals_ccp_2d_sov_compatibility
+		dynamic = yes
+		prerequisite = { focus = GER_hermann_goring_werke }
+		x = 0
+		y = 1
+		relative_position_id = GER_hermann_goring_werke
+		cost = 10
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		complete_tooltip = {
+			every_state = {
+				limit = { has_state_flag = GER_industrial_effort_2_2IC }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_industrial_effort_2_2IC
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_industrial_effort_2_2IC
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_industrial_effort_2_2IC
+			}
+		}
+	}
+
+	focus = {
+		id = GER_coal_liquidization
+		icon = GFX_goal_generic_oil_refinery
+		prerequisite = { focus = GER_autarky }
+		x = 0
+		y = 1
+		relative_position_id = GER_autarky
+		cost = 5
+		ai_will_do = {
+			factor = 4
+		}
+
+		available = {
+			has_full_control_of_state = 65
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_tech_bonus = {
+				name = GER_coal_liquidization
+				bonus = 3.0
+				uses = 1
+			technology = modern_rubber_processing
+			}
+			if = {
+				limit = {
+					has_full_control_of_state = 65
+				}
+				65 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = synthetic_refinery
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = GER_synthetic_rubber
+		icon = GFX_focus_generic_rubber
+		prerequisite = { focus = GER_coal_liquidization }
+		x = 0
+		y = 1
+		relative_position_id = GER_coal_liquidization
+		cost = 10
+		ai_will_do = {
+			factor = 4
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+	
+        	modify_building_resources = {
+        	    building = synthetic_refinery
+        	    resource = rubber
+        	    amount = 4
+        	}
+			ITA = {
+				modify_building_resources = {
+        	    	building = synthetic_refinery
+        	    	resource = rubber
+        	    	amount = 4
+        		}
+			}
+		}
+	}
+
+	focus = {
+		id = GER_extra_tech_slot
+		icon = GFX_focus_research
+		text = extra_tech_slot
+		prerequisite = { focus = GER_kdf_wagen focus = GER_synthetic_rubber }
+		x = -1
+		y = 1
+		relative_position_id = GER_kdf_wagen
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = GER_autobahn
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = GER_autarky }
+		x = -2
+		y = 1
+		relative_position_id = GER_autarky
+		cost = 10
+		ai_will_do = {
+			factor = 12
+		}
+
+		available = {
+			OR = {
+				has_full_control_of_state = 64
+				has_full_control_of_state = 59
+				has_full_control_of_state = 60
+				has_full_control_of_state = 54
+			}
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			custom_effect_tooltip = GER_autobahn_tt
+			hidden_effect = {
+				64 = {
+					if = {
+						limit = { is_controlled_by = ROOT }
+						add_building_construction = {
+							type = infrastructure
+							level = 5
+							instant_build = yes
+						}
+					}
+				}
+				59 = {
+					if = {
+						limit = { is_controlled_by = ROOT }
+
+						add_building_construction = {
+							type = infrastructure
+							level = 5
+							instant_build = yes
+						}
+					}
+				}
+				60 = {
+					if = {
+						limit = { is_controlled_by = ROOT }
+						add_building_construction = {
+							type = infrastructure
+							level = 5
+							instant_build = yes
+						}
+					}
+				}
+				54 = {
+					if = {
+						limit = { is_controlled_by = ROOT }
+						add_building_construction = {
+							type = infrastructure
+							level = 5
+							instant_build = yes
+						}
+					}
+				}
+			}		
+		}
+	}
+
+	focus = {
+		id = GER_grosraumwirtschaft
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = GER_four_year_plan }
+		x = -2
+		y = 1
+		relative_position_id = GER_four_year_plan
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = GER_grosraumwirtschaft
+		}
+	}
+
+	focus = {
+		id = GER_align_hungary
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = GER_grosraumwirtschaft }
+		x = 0
+		y = 1
+		relative_position_id = GER_grosraumwirtschaft
+		cost = 1
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			NOT = { has_war_with = HUN }
+		}
+
+		bypass = {
+			HUN = {
+				OR = {
+					exists = no
+					is_subject = yes			
+					AND = {
+						is_subject = no
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+		}
+		
+		completion_reward = {
+			
+				
+				HUN = {
+					add_timed_idea = { idea = GER_align_hungary days = 730 }
+			}
+			ROM = {
+					add_timed_idea = { idea = GER_align_romania days = 730 }
+				}
+		}
+	}
+
+	focus = {
+		id = GER_integrate_war_economies
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = GER_align_hungary }
+
+		prerequisite = { focus = GER_autobahn }
+	
+		x = 1
+		y = 1
+		relative_position_id = GER_align_hungary
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			date > 1938.01.01
+		}
+
+		available_if_capitulated = no
+		complete_tooltip = {
+			
+		}
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			
+			
+	set_autonomy = { target = HUN autonomy_state = autonomy_satellite }
+				set_autonomy = { target = ROM autonomy_state = autonomy_satellite }
+			
+				
+					61 = {
+						
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = arms_factory
+							level = 2
+							instant_build = yes
+						}
+						set_state_flag = GER_integrate_war_economies
+					}
+					61 = {
+						
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = arms_factory
+							level = 2
+							instant_build = yes
+						}
+						set_state_flag = GER_integrate_war_economies
+					}
+					HUN = {
+					
+						155 = {
+							
+							add_extra_state_shared_building_slots = 2
+							add_building_construction = {
+								type = arms_factory
+								level = 2
+								instant_build = yes
+							}
+							set_state_flag = GER_integrate_war_economies_1
+						}
+						154 = {
+							
+							add_extra_state_shared_building_slots = 2
+							add_building_construction = {
+								type = arms_factory
+								level = 2
+								instant_build = yes
+							}
+							set_state_flag = GER_integrate_war_economies_2
+						}
+					}
+				
+				
+			
+			
+		
+			
+				
+					63 = {
+						
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = arms_factory
+							level = 2
+							instant_build = yes
+						}
+						set_state_flag = GER_integrate_war_economies
+					}
+					63 = {
+					
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = arms_factory
+							level = 2
+							instant_build = yes
+						}
+						set_state_flag = GER_integrate_war_economies
+					}
+					ROM = {
+					
+						81 = {
+							
+							add_extra_state_shared_building_slots = 2
+							add_building_construction = {
+								type = arms_factory
+								level = 2
+								instant_build = yes
+							}
+							set_state_flag = GER_integrate_war_economies_1
+						}
+						81 = {
+							
+							add_extra_state_shared_building_slots = 2
+							add_building_construction = {
+								type = arms_factory
+								level = 2
+								instant_build = yes
+							}
+							set_state_flag = GER_integrate_war_economies_2
+						}
+					}
+					
+				
+			
+		}
+	}
+
+#	focus = {
+#		id = GER_form_the_reichskommissariats
+#		icon = GFX_focus_ger_reichskommisariats
+#		prerequisite = { focus = GER_integrate_war_economies }
+#		available = {
+#			has_government = fascism
+#		}
+#		x = 0
+#		y = 1
+#		relative_position_id = GER_integrate_war_economies
+#		cost = 10
+#		ai_will_do = {
+#			factor = 1
+#		}
+#		
+#		completion_reward = {
+#			custom_effect_tooltip = GER_reichskommissariats_tt
+#			unlock_decision_tooltip = GER_reichskommissariat_norwegen
+#			unlock_decision_tooltip = GER_reichskommissariat_niederlande
+#			unlock_decision_tooltip = GER_reichskommissariat_belgien_nordfrankreich
+#		}
+#	}
+
+
+	focus = {
+		id = GER_air_innovation
+		text = air_innovation
+		icon = GFX_goal_generic_build_airforce
+		prerequisite = { focus = GER_saarland}
+		x = -6
+		y = 1
+		relative_position_id = GER_saarland
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+		
+			custom_effect_tooltip = available_chief_of_airforce
+			show_ideas_tooltip = ritter_von_greim
+		
+		
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_ideas = triumphant_will
+			air_experience = 25
+
+			add_doctrine_cost_reduction = {
+				name = air_sup_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = battlefield_support_tree
+			}
+
+			add_tech_bonus = {
+							name = bomber_command_focus
+							bonus = 1.0
+							uses = 1
+							category = cas_bomber
+						}
+
+			763 = {
+				limit = {
+					air_base > 3
+					air_base < 9
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_air_innovation_2air
+			}
+			5 = {
+				limit = {
+					air_base > 3
+					air_base < 9
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_air_innovation_2air
+			}
+			67 = {
+				limit = {
+					air_base > 2
+					air_base < 9
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_air_innovation_2air
+			}
+			custom_effect_tooltip = available_chief_of_airforce
+			show_ideas_tooltip = ritter_von_greim
+		}
+	}
+
+	focus = {
+		id = GER_tactical_air_effort
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = GER_air_innovation }
+		
+		x = 14
+		y = 1
+	
+		cost = 5
+		ai_will_do = {
+			factor = 0.25
+		}
+		available = {
+			date > 1940.01.01
+			has_completed_focus = GER_rocketry_focus
+			}
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			
+			add_doctrine_cost_reduction = {
+				name = op_dest_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = battlefield_support_tree
+			}
+			add_tech_bonus = {
+							name = bomber_command_focus
+							bonus = 1.0
+							uses = 2
+							category = tactical_bomber
+						}
+			
+		}
+	}
+
+
+	
+
+
+
+	
+
+	focus = {
+		id = GER_army_innovation
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = { focus = GER_saarland}
+		x = -4
+		y = 1
+		relative_position_id = GER_saarland
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			# Balance research bonus for 2 techs under land_doctrine
+			
+			army_experience = 10
+
+			
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+			custom_effect_tooltip = available_chief_of_army
+			show_ideas_tooltip = walther_von_brauchitsch			
+		}
+	}
+	
+	focus = {
+		id = GER_soviet_treaty
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = GER_army_innovation }
+		available = {
+		
+			
+		}
+		#cancel = { 
+		#	OR = {
+		#		has_war_with = SOV
+		#		NOT = { country_exists = SOV }
+		#	} 
+		#}
+		bypass = { 
+			
+		}
+
+		x = 0
+		y = 2
+		relative_position_id = GER_army_innovation
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			custom_effect_tooltip = available_military_wilhelm_keitel 
+			show_ideas_tooltip = GER_wilhelm_keitel 
+			custom_effect_tooltip = available_military_walther_von_brauchitsch 
+			show_ideas_tooltip = GER_walther_von_brauchitsch 
+			custom_effect_tooltip = available_military_franz_halder 
+			show_ideas_tooltip = GER_franz_halder 
+			custom_effect_tooltip = available_military_ludwig_beck
+			show_ideas_tooltip = GER_ludwig_beck 
+		add_tech_bonus = {
+					name = armor_bonus
+					bonus = 1.0
+					uses = 1
+					technology = advanced_heavy_tank_chassis
+				}
+				add_tech_bonus = {
+					name = armor_bonus
+					bonus = 1.0
+					uses = 1
+					technology = improved_heavy_tank_chassis
+				}
+				add_tech_bonus = {
+					name = armor_bonus
+					bonus = 1.0
+					uses = 1
+					technology = advanced_medium_tank_chassis
+				}
+				add_tech_bonus = {
+					name = armor_bonus
+					bonus = 1.0
+					uses = 1
+					technology = improved_medium_tank_chassis
+				}
+			SOV = {
+
+				add_tech_bonus = {
+					name = armor_bonus
+					bonus = 1.0
+					uses = 1
+					technology = advanced_heavy_tank_chassis
+				}
+				add_tech_bonus = {
+					name = armor_bonus
+					bonus = 1.0
+					uses = 1
+					technology = improved_heavy_tank_chassis
+				}
+				add_tech_bonus = {
+					name = armor_bonus
+					bonus = 1.0
+					uses = 1
+					technology = advanced_medium_tank_chassis
+				}
+				add_tech_bonus = {
+					name = armor_bonus
+					bonus = 1.0
+					uses = 1
+					technology = improved_medium_tank_chassis
+				}
+			}
+
+			
+			
+		}
+	}
+	
+	focus = {
+		id = steal_soviet_anti_tank_research
+
+		icon = GFX_goal_generic_occupy_start_war
+		prerequisite = { focus = GER_army_innovation }
+		x = 1
+		y = 1
+		relative_position_id = GER_army_innovation
+		cost = 5
+			
+		
+		search_filters = {FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH}
+
+		completion_reward = {
+		add_political_power = 25
+				
+				add_tech_bonus = {
+					name = SOV_soviet_artillery_tech_bonus_name_default
+					bonus = 0.5
+					uses = 2
+					category = boh_guns_cannons
+				}
+		}
+	}
+
+
+	focus = {
+		id = GER_air_innovation_2
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = {  focus = GER_tactical_air_effort focus = GER_soviet_treaty }
+		x = 14
+		y = 3
+
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = { 
+			air_experience = 50
+
+			add_ideas = GER_air_innovations_2_idea
+			# Balance research bonus to next tech among radio, radio_detection, decimetric_radar, improved_decimetric_radar, centimetric_radar, improved_centimetric_radar, advanced_centimetric_radar
+			add_tech_bonus = {
+							name = bomber_command_focus
+							bonus = 1.0
+							uses = 1
+							category = cat_strategic_bomber
+						}
+			
+		}
+	}
+	focus = {
+		id = GER_air_defense_focus
+		icon = GFX_goal_generic_construct_military
+		cost = 5
+		prerequisite = {
+			focus = GER_air_innovation_2
+		}
+		x = 0
+		y = 1
+		relative_position_id = GER_air_innovation_2
+			available = {
+					
+				}
+			continue_if_invalid = yes
+			available_if_capitulated = yes
+			ai_will_do = {
+					factor = 1
+				}
+			bypass = {
+					custom_trigger_tooltip = {
+							tooltip = air_defense_focus_bypass_tt
+							NOT = {
+									any_owned_state = {
+											free_building_slots = {
+													building = anti_air_building
+													size > 0
+												}
+										}
+								}
+						}
+				}
+			
+			completion_reward = {
+				51 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				42 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				55 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				50 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				54 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				52 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				53 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				65 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				60 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				57 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				59 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				64 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				58 = {	add_building_construction = { type = anti_air_building level = 6 instant_build = yes }}
+				}
+	}
+	focus = {
+		id = GER_army_innovation_2
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = GER_soviet_treaty }
+		x = 0
+		y = 2
+		relative_position_id = GER_soviet_treaty
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+		
+			army_experience = 20
+			
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+				
+			add_tech_bonus = {
+				name = mech_army_bonus
+				ahead_reduction = 2
+				bonus = 3.0
+				uses = 1
+				technology = mechanised_infantry2
+			}
+			add_tech_bonus = {
+				name = mech_army_bonus
+				bonus = 1.0
+				uses = 1
+				technology = mechanised_infantry3
+			}
+
+		}
+	}
+
+	focus = {
+		id = GER_rocketry_focus
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = GER_extra_tech_slot }
+		prerequisite = { focus = GER_air_innovation_2 }
+		x = 0
+		y = 2
+		relative_position_id = GER_extra_tech_slot
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}	
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_ideas = GER_rocketry_idea
+			add_tech_bonus = {
+				name = GER_rocketry_focus
+				bonus = 1.0
+				uses = 2
+				category = rocketry
+			}
+			add_tech_bonus = {
+				name = GER_rocketry_focus
+				bonus = 1.0
+				uses = 2
+				category = jet_technology
+			}
+			add_tech_bonus = {
+				name = GER_rocketry_focus
+				bonus = 1.0
+				uses = 1
+			
+				technology = dispersed_industry5
+			}
+			add_tech_bonus = {
+				name = GER_rocketry_focus
+				bonus = 1.0
+				uses = 1
+				technology = concentrated_industry5
+			
+			}
+			add_tech_bonus = {
+				name = GER_rocketry_focus
+				bonus = 1.0
+				uses = 1
+				technology = streamlined_line
+				technology = flexible_line
+			}
+		}
+	}
+
+	
+	
+	focus = { #should already be signed in 39
+		id = GER_mol_rib_pact
+		icon = GFX_goal_molotov_ribbentrop_pact
+		prerequisite = { focus = GER_soviet_treaty }
+		available = {
+
+		}
+		
+		cancel_if_invalid = no
+		x = 1
+		y = 1
+		relative_position_id = GER_soviet_treaty
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}	
+		completion_reward = {
+			diplomatic_relation = { country = SOV relation = non_aggression_pact }
+		add_opinion_modifier = { target = SOV modifier = MR_pact }# pact
+			SOV = { complete_national_focus = SOV_claims_in_baltic }
+		}
+	}
+	
+
+
+	focus = {
+		id = GER_rhineland
+		icon = GFX_goal_generic_military_sphere
+		x = 20
+		y = -1
+		cost = 10
+		prerequisite = { focus = GER_saarland }
+		available = {
+		
+		}
+		bypass = {
+		
+		}
+		ai_will_do = {
+		
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }	
+		completion_reward = {
+			42 = { set_demilitarized_zone = no }
+			51 = { set_demilitarized_zone = no }
+		
+			add_political_power = 120
+			army_experience = 5
+			add_named_threat = { threat = 6.1 name = GER_rhineland }
+			GER = { add_war_support = 0.1 }
+			ENG = { add_opinion_modifier = { target = GER modifier = protest_action } }
+			FRA = { add_opinion_modifier = { target = GER modifier = protest_action } }
+		
+		
+		}		
+	}
+
+
+	focus = {
+		id = GER_japan_friend
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		prerequisite = { focus = GER_rhineland }
+		available = {
+			date > 1942.06.01
+		}
+		x = 1
+		y = 1
+		relative_position_id = GER_rhineland
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_in_faction_with = JAP
+				factor = 0 #GER-sempai has already noticed you!
+			}
+		}	
+		completion_reward = {
+			
+			set_global_flag = falkenhausen_recalled
+		
+				
+				create_corps_commander = {
+					name = "Alexander von Falkenhausen"
+					gfx = GFX_portrait_chi_alexander_von_falkenhausen
+					skill = 8
+					attack_skill = 8
+					defense_skill = 2
+					planning_skill = 3
+					logistics_skill = 10
+					legacy_id = 603
+					traits = { infantry_officer }
+				}
+				add_resource = {type = oil amount =30 state = 55}
+		}
+	}
+	focus = {
+		id = GER_ussr_war_goal
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = GER_saarland }
+		
+		
+		will_lead_to_war_with = SOV
+	
+		available = {
+
+			date > 1941.6.01
+	
+		}
+		x = 24
+		y = -1
+	
+	
+		cost = 1
+		historical_ai = {
+			NOT = {
+				any_home_area_neighbor_country = {
+					has_war_with = ROOT					
+				}		
+			}
+		}
+		bypass = {
+			
+		}
+		
+		completion_reward = {	
+			hidden_effect = {
+				GER_barbarossa = yes
+			}	
+			
+		}
+	}
+	
+	focus = {
+		id = plan_blau
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = GER_ussr_war_goal }
+		relative_position_id = GER_ussr_war_goal
+		
+		will_lead_to_war_with = SOV
+	
+		available = {
+			date > 1942.6.22
+		}
+		x = 2
+		y = 1
+	
+	
+		cost = 1
+	
+		bypass = {
+			
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = BLAU_FOCUS_TOOLTIP		
+			hidden_effect = {
+				GER_plan_blau
+			}
+		}
+	}
+}
+	focus = {
+		id = cmbckyu
+		icon =  GFX_focus_ITA_workers_unions
+		prerequisite = { focus = GER_ussr_war_goal }
+	
+		available = {
+		
+	surrender_progress > 0.4
+		}
+
+		x = 0
+		y = 1
+		relative_position_id = GER_ussr_war_goal
+	
+		
+		
+		completion_reward = {
+		add_timed_idea = { 
+		idea = tt
+		days = 90
+		}
+
+        }
+
+
+        }
+		
+	focus = {
+		id = GER_anschluss
+		icon = GFX_focus_SWE_refuge_from_war
+		prerequisite = { focus = GER_rhineland }
+		cancel = {}
+		cancel_if_invalid = no
+		x = -1
+		y = 1
+		relative_position_id = GER_rhineland
+		available = { date > 1937.06.01 }
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+
+		bypass = {}
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		completion_reward = {
+		add_threat = 20
+			hidden_effect = {
+				add_named_threat = { threat = 30 name = germany.4.t }
+				GER_mefo_bills_level_down = yes
+				GER_mefo_bills_level_down = yes
+				
+			}
+			
+			army_experience = 10	
+			add_political_power = 75
+			set_country_flag = AUS_annexed
+			add_war_support = 0.1
+			add_stability = 0.05
+			add_to_variable = { var = GER_mefo_bill_counter value = -10 }
+			custom_effect_tooltip = anschluss_mefo_bills_tt
+			AUS = {
+				every_unit_leader = {
+					set_nationality = GER
+				}
+			}
+			USA = {
+				set_country_flag = { flag = USA_anschluss_window days = 60 value = 1 }
+			}
+			hidden_effect = {
+				GER = {
+				annex_country = {
+					target = AUS
+					transfer_troops = yes
+				}
+				add_state_core = 4
+				add_state_core = 152
+				add_state_core = 153
+				add_state_core = 848
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 15161 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 549 }
+				}
+			}
+			custom_effect_tooltip = ANCSHLUSS_FOCUS_TOOLTIP
+			
+		}
+	}
+
+	focus = {
+		id = GER_demand_memel
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = { focus = GER_anschluss }
+		available = { is_subject = no }
+		x = 0
+		y = 1
+		relative_position_id = GER_anschluss
+		cost = 10
+		ai_will_do = {
+			factor = 10	
+			modifier = {
+				factor = 0
+				date < 1939.1.1
+			}
+		}	
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		completion_reward = {						
+				add_named_threat = { threat = 3 name = GER_demand_memel_threat }
+				hidden_effect = {
+					GER = {
+						transfer_state = 188
+						add_state_core = 188
+						add_state_core = 85
+						add_state_core = 807
+						add_state_core = 86
+						add_state_core = 87
+						add_state_core = 90
+						add_state_core = 88
+						add_state_core = 72
+						add_state_core = 92	
+						add_state_core = 10
+						add_state_core = 98
+						add_state_core = 762					
+					}
+				}
+			
+		}
+	}
+
+	focus = {
+		id = GER_danzig_or_war
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = GER_demand_memel }
+		prerequisite = { focus = GER_mol_rib_pact }
+		prerequisite = { focus = GER_end_of_czechoslovakia }
+		
+		available = {
+			date > 1939.9.1
+			is_ai = no
+		}
+
+		bypass = {
+		
+		}
+		cancel_if_invalid = no
+		x = 0
+		y = 2
+		relative_position_id = GER_demand_memel
+		cost = 1
+		ai_will_do = {
+			factor = 10	
+			
+		}	
+		completion_reward = {
+		hidden_effect = {
+			remove_ideas = peace_training 
+			remove_ideas = no_tradebacks
+			
+			ENG = {
+			remove_ideas = peace_training 
+			remove_ideas = no_tradebacks
+			}
+			FRA = {
+			remove_ideas = peace_training 
+			remove_ideas = no_tradebacks
+			}
+			ROM = {
+			if = { 
+				limit = { country_exists = ROM }
+				remove_ideas = peace_training 
+				remove_ideas = no_tradebacks
+				}
+			}
+			HUN = {
+			if = { 
+				limit = { country_exists = HUN }
+				remove_ideas = peace_training 
+				remove_ideas = no_tradebacks
+				}
+			}
+			BUL = {
+			if = { 
+				limit = { country_exists = BUL }
+				remove_ideas = peace_training 
+				remove_ideas = no_tradebacks
+				}
+			}
+			RAJ = {
+			if = { 
+				limit = { country_exists = RAJ }
+				remove_ideas = peace_training 
+				remove_ideas = no_tradebacks
+				}
+			}
+			CAN = {
+			if = { 
+				limit = { country_exists = CAN }
+				remove_ideas = peace_training 
+				remove_ideas = no_tradebacks
+				}
+			}
+			AST = {
+			if = { 
+				limit = { country_exists = AST }
+				remove_ideas = peace_training 
+				remove_ideas = no_tradebacks
+				}
+			}
+		}
+			add_named_threat = { threat = 5 name = GER_danzig_or_war }
+		
+			custom_effect_tooltip = DANZIG_FOCUS_TOOLTIP
+		
+		
+		hidden_effect = {
+			GER = { declare_war_on = { target = POL type = take_state_focus }  }
+			GER = { declare_war_on = { target = ENG type = take_state_focus }  }
+			GER = { declare_war_on = { target = CAN type = take_state_focus }  }
+			GER = { declare_war_on = { target = RAJ type = take_state_focus }  }
+			GER = { declare_war_on = { target = AST type = take_state_focus }  }
+			GER = { declare_war_on = { target = NZL type = take_state_focus }  }
+			GER = { declare_war_on = { target = SAF type = take_state_focus }  }
+
+			ROM = { declare_war_on = { target = POL type = take_state_focus }  }
+			ROM = { declare_war_on = { target = ENG type = take_state_focus }  }
+			ROM = { declare_war_on = { target = CAN type = take_state_focus }  }
+			ROM = { declare_war_on = { target = RAJ type = take_state_focus }  }
+			ROM = { declare_war_on = { target = AST type = take_state_focus }  }
+			ROM = { declare_war_on = { target = NZL type = take_state_focus }  }
+			ROM = { declare_war_on = { target = SAF type = take_state_focus }  }
+			
+			HUN = { declare_war_on = { target = POL type = take_state_focus }  }
+			HUN = { declare_war_on = { target = ENG type = take_state_focus }  }
+			HUN = { declare_war_on = { target = CAN type = take_state_focus }  }
+			HUN = { declare_war_on = { target = RAJ type = take_state_focus }  }
+			HUN = { declare_war_on = { target = AST type = take_state_focus }  }
+			HUN = { declare_war_on = { target = NZL type = take_state_focus }  }
+			HUN = { declare_war_on = { target = SAF type = take_state_focus }  }
+			
+			BUL = { declare_war_on = { target = POL type = take_state_focus }  }
+			BUL = { declare_war_on = { target = ENG type = take_state_focus }  }
+			BUL = { declare_war_on = { target = CAN type = take_state_focus }  }
+			BUL = { declare_war_on = { target = RAJ type = take_state_focus }  }
+			BUL = { declare_war_on = { target = AST type = take_state_focus }  }
+			BUL = { declare_war_on = { target = NZL type = take_state_focus }  }
+			BUL = { declare_war_on = { target = SAF type = take_state_focus }  }
+
+			GER = { declare_war_on = { target = FRA type = take_state_focus }  }
+			ROM = { declare_war_on = { target = FRA type = take_state_focus }  }
+			HUN = { declare_war_on = { target = FRA type = take_state_focus }  }
+			BUL = { declare_war_on = { target = FRA type = take_state_focus }  }
+				add_state_core = 85
+				add_state_core = 807
+				
+					ENG = {
+						add_war_support = 0.1 #just not cricket
+					}
+				
+				
+					FRA = {
+						add_war_support = 0.1
+					}
+				
+				
+			ENG = {
+				set_autonomy = {
+					target = POL
+					autonomous_state = autonomy_dominion
+					freedom_level = 0.2
+					}
+			}
+			POL = {
+				destroy_ships = {
+					type = ship_hull_light
+					count = all
+				}
+				destroy_ships = {
+					type = ship_hull_cruiser
+					count = all
+				}
+				destroy_ships = {
+					type = ship_hull_heavy
+					count = all
+				}
+				destroy_ships = {
+					type = ship_hull_carrier 
+					count = all
+				}
+				destroy_ships = {
+					type = ship_hull_submarine
+					count = all
+				}
+			}
+		}
+	}
+}
+	
+	focus = {
+		id = GER_weserubung
+		icon = GFX_focus_generic_spread_fascism
+		prerequisite = { focus = GER_danzig_or_war }
+
+
+
+		bypass = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		x = 0
+		y = 1
+		relative_position_id = GER_danzig_or_war
+		cost = 10
+		ai_will_do = {
+			factor = 10	
+			modifier = {
+				factor = 0
+				date < 1939.1.1
+			}
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {		
+
+		hidden_effect = {
+			GER = { declare_war_on = { target = NOR type = take_state_focus }  }
+			GER = { declare_war_on = { target = DEN type = take_state_focus }  }
+			
+			BUL = { declare_war_on = { target = NOR type = take_state_focus }  }
+			BUL = { declare_war_on = { target = DEN type = take_state_focus }  }
+			
+			ROM = { declare_war_on = { target = NOR type = take_state_focus }  }
+			ROM = { declare_war_on = { target = DEN type = take_state_focus }  }
+			
+			HUN = { declare_war_on = { target = NOR type = take_state_focus }  }
+			HUN = { declare_war_on = { target = DEN type = take_state_focus }  }
+
+			ENG = {
+			set_autonomy = {
+				target = NOR
+				autonomous_state = autonomy_dominion
+				freedom_level = 0.2
+				}
+		}
+		ENG = {
+			set_autonomy = {
+				target = DEN
+				autonomous_state = autonomy_dominion
+				freedom_level = 0.2
+				}
+		}
+			DEN = {
+			destroy_ships = {
+                type = ship_hull_light
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_cruiser
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_heavy
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_carrier 
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_submarine
+                count = all
+             }
+			}
+			
+			NOR = {
+			destroy_ships = {
+                type = ship_hull_light
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_cruiser
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_heavy
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_carrier 
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_submarine
+                count = all
+            }
+			}
+		}
+		}
+	}
+	
+	focus = {
+		id = GER_around_maginot
+		icon = GFX_focus_generic_spread_fascism
+		prerequisite = { focus = GER_weserubung }
+		
+		available = {
+		}
+
+
+
+		x = 0
+		y = 1
+		relative_position_id = GER_weserubung
+		cost = 10
+		ai_will_do = {
+			factor = 10			
+			modifier = {
+				factor = 0.05
+				date < 1939.1.1
+			}			
+			
+		}	
+		completion_reward = {	
+			
+		
+		hidden_effect = {
+			GER = { declare_war_on = { target = HOL type = take_state_focus }  }
+			GER = { declare_war_on = { target = BEL type = take_state_focus }  }
+			GER = { declare_war_on = { target = LUX type = take_state_focus }  }
+			
+			HUN = { declare_war_on = { target = HOL type = take_state_focus }  }
+			HUN = { declare_war_on = { target = BEL type = take_state_focus }  }
+			HUN = { declare_war_on = { target = LUX type = take_state_focus }  }
+			
+			BUL = { declare_war_on = { target = HOL type = take_state_focus }  }
+			BUL = { declare_war_on = { target = BEL type = take_state_focus }  }
+			BUL = { declare_war_on = { target = LUX type = take_state_focus }  }
+			
+			ROM = { declare_war_on = { target = HOL type = take_state_focus }  }
+			ROM = { declare_war_on = { target = BEL type = take_state_focus }  }
+			ROM = { declare_war_on = { target = LUX type = take_state_focus }  }
+				ENG = {
+			set_autonomy = {
+				target = HOL
+				autonomous_state = autonomy_dominion
+				freedom_level = 0.2
+				}
+		}
+				ENG = {
+			set_autonomy = {
+				target = BEL
+				autonomous_state = autonomy_dominion
+				freedom_level = 0.2
+				}
+		}
+				ENG = {
+			set_autonomy = {
+				target = LUX
+				autonomous_state = autonomy_dominion
+				freedom_level = 0.2
+				}
+		}
+			 HOL = {
+			 destroy_ships = {
+                type = ship_hull_light
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_cruiser
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_heavy
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_carrier 
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_submarine
+                count = all
+            }
+		BEL = {
+			destroy_ships = {
+                type = ship_hull_light
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_cruiser
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_heavy
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_carrier 
+                count = all
+            }
+            destroy_ships = {
+                type = ship_hull_submarine
+                count = all
+            }
+		}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = GER_demand_sudetenland
+		icon = GFX_goal_demand_sudetenland
+		prerequisite = { focus = GER_anschluss }
+		will_lead_to_war_with = CZE
+		will_lead_to_war_with = FRA
+		available = {}
+		bypass = {}
+		cancel = {
+			is_puppet = yes
+		}
+		cancel_if_invalid = yes
+		x = 2
+		y = 1
+		relative_position_id = GER_anschluss
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}	
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		completion_reward = {
+		if = {
+			limit = { 
+				country_exists = HUN 
+				}
+				GER = {
+					add_state_core = 69
+					transfer_state = 69
+					add_state_core = 74
+					transfer_state = 74
+				}
+				HUN = {
+					add_state_core = 664
+					transfer_state = 664
+				}
+				set_country_flag = sudetenland_acquired
+				add_war_support = 0.1
+				add_stability = 0.05
+				play_peace_in_our_time_effect = yes
+				USA = {
+					set_country_flag = { flag = USA_munich_window days = 60 value = 1 }
+				}
+				add_named_threat = { threat = 3 name = GER_demand_sudetenland_threat }
+			}
+		if = {
+			limit = { 
+				NOT = { country_exists = HUN }
+				}
+				GER = {
+					add_state_core = 69
+					transfer_state = 69
+					add_state_core = 74
+					transfer_state = 74
+					add_state_core = 664
+					transfer_state = 664
+				}
+				set_country_flag = sudetenland_acquired
+				add_war_support = 0.1
+				add_stability = 0.05
+				play_peace_in_our_time_effect = yes
+				USA = {
+					set_country_flag = { flag = USA_munich_window days = 60 value = 1 }
+				}
+				add_named_threat = { threat = 3 name = GER_demand_sudetenland_threat }
+			}
+		}
+	}
+
+	focus = {
+		id = GER_end_of_czechoslovakia
+		icon = GFX_goal_generic_territory_or_war
+		prerequisite = { focus = GER_demand_sudetenland }
+		available = {}
+
+		bypass = {}
+
+		x = 0
+		y = 1
+		relative_position_id = GER_demand_sudetenland
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		completion_reward = {
+		
+		if = {
+			limit = {
+				country_exists = HUN
+				}
+				GER = {
+					transfer_state = 75
+				add_state_core = 75
+					transfer_state = 9
+				add_state_core = 9
+				
+				}
+				HUN = {
+					transfer_state = 70
+				add_state_core = 70
+					transfer_state = 71
+				add_state_core = 71
+					transfer_state = 73
+				add_state_core = 73
+				
+				}
+			}
+		if = {
+			limit = {
+				NOT = { country_exists = HUN }
+				}
+				GER = {
+					transfer_state = 75
+				add_state_core = 75
+					transfer_state = 9
+				add_state_core = 9
+					transfer_state = 70
+				add_state_core = 70
+					transfer_state = 71
+				add_state_core = 71
+					transfer_state = 73
+				add_state_core = 73
+				
+				}
+			}
+			POL = {
+				transfer_state = 72
+			}
+			
+			ENG = {
+				add_war_support = 0.1
+			}
+			FRA = {
+				add_war_support = 0.1
+			}
+		
+				
+				
+			
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 64070 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 46 }
+			
+			
+			hidden_effect = {
+				
+				add_to_variable = { var = GER_mefo_bill_counter value = -5 }
+				GER_mefo_bills_level_down = yes
+			}
+			set_global_flag = end_of_czechoslovakia
+			add_named_threat = { threat = 5 name = GER_end_of_czechoslovakia }
+			custom_effect_tooltip = end_of_czechoslovakia_mefo_bills_tt
+		}
+	}
+	
+
+focus = {
+		id = push_france
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = GER_around_maginot}
+		x = 0
+		y = 1
+		relative_position_id = GER_around_maginot
+		available = {
+			
+			OR = {
+			
+				NOT = {FRA = {controls_state = 16}}
+			
+					AND = {
+						date > 1940.03.01
+						date < 1941.01.01
+					}
+				}
+		}
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		
+		cost = 1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		GER = { add_timed_idea = { idea = france_must_die days = 100 } }
+		50 = { remove_dynamic_modifier = {modifier = france_maginot scope = GER }}
+		42 = { remove_dynamic_modifier = {modifier = france_maginot scope = GER }}
+					hidden_effect = {
+					
+		every_state = {remove_dynamic_modifier = {modifier = main_buildings_banned }}
+		
+
+			}
+			custom_effect_tooltip = the_banned_invasions_modifier_will_be_received
+		}
+	}
+
+	focus = {
+		id = GER_reintegrate_luxemburg_and_alsace_lorraine
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = { focus = push_france }
+		available = {
+			
+			has_full_control_of_state = 8
+			has_full_control_of_state = 28
+		
+		}
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		x = 0
+		y = 1
+		relative_position_id = push_france
+		cost = 1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+		 WST = { give_resource_rights = { receiver = GER state = 20 } }
+		 WST = { give_resource_rights = { receiver = GER state = 32 } }
+		 WST = { give_resource_rights = { receiver = GER state = 22 } }
+	     WST = { give_resource_rights = { receiver = GER state = 21 } }		
+			add_state_core = 8
+			add_state_core = 28
+		}
+	}
+	
+	focus = {
+		id = GER_move_industry_to_the_germany
+		icon = GFX_goal_reichsautobahn
+		prerequisite = { focus = GER_reintegrate_luxemburg_and_alsace_lorraine }
+		x = 0
+		y = 1
+		relative_position_id = GER_reintegrate_luxemburg_and_alsace_lorraine
+		cost = 1
+
+		available = {
+		
+		}
+
+		
+		
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+
+		completion_reward = {
+			unlock_decision_category_tooltip = GER_industry_relocation
+		}
+	}
+	
+
+		
+#    focus = {
+#		id = cmebck
+#		icon = GFX_focus_SWE_neither_death_nor_dishonor
+#		prerequisite = { focus = GER_ussr_war_goal focus = GER_ussr_war_goal }
+#		x = 2
+#		y = 1
+#		relative_position_id = GER_ussr_war_goal
+#		available = { surrender_progress > 0.25 }
+#		
+#		completion_reward = {
+#			add_timed_idea = { idea = yy  days = 180 }
+#			load_oob = "GER_invasion_spawnin"
+#				hidden_effect	= {
+#					set_technology = {
+#						advanced_heavy_tank_chassis = 1
+#						antitank5 = 1
+#						antiair5 = 1		
+#						mechanised_infantry3 = 1 
+#					} 
+#				}
+#		create_equipment_variant = {
+#						name = "UF-5"
+#						type = heavy_tank_chassis_3
+#						parent_version = 0
+#						modules = {
+#							main_armament_slot = tank_high_velocity_cannon_3
+#							turret_type_slot = tank_heavy_three_man_tank_turret
+#							suspension_type_slot = tank_christie_suspension
+#							armor_type_slot = tank_riveted_armor
+#							engine_type_slot = tank_gasoline_engine
+#							special_type_slot_1 = tank_radio_3
+#							special_type_slot_2 = secondary_turret_small_cannon
+#							special_type_slot_3 = secondary_turret_small_cannon
+#							special_type_slot_4 = secondary_turret_small_cannon
+#						}
+#						upgrades = {
+#							tank_nsb_engine_upgrade = 14
+#							tank_nsb_armor_upgrade = 4
+#						}
+#						icon = "GFX_GER_advanced_heavy_tank_medium"						
+#					}
+#			}
+#       }
+
+	
+	focus = {
+		id = germany_comeback
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = { focus = cmbckyu }
+		available = {
+		}
+
+		x = 2
+		y = 1
+		relative_position_id = cmbckyu
+		available = {
+		
+
+        }
+		
+		
+		completion_reward = {
+	create_corps_commander = {
+    name = "Wilhelm Mohnke"
+    portrait_path = "gfx/leaders/GER/portrait_wilhelm_monhke.dds"
+    traits = { panzer_leader   hill_fighter organizer ranger    urban_assault_specialist  commando  camouflage_expert trait_engineer  }
+    skill = 8
+    attack_skill = 10
+    defense_skill = 10
+    planning_skill = 10
+    logistics_skill = 10
+    }
+        
+
+create_field_marshal = {
+    name = "Walther Wenck"
+    portrait_path = "gfx/leaders/GER/portrait_walther_wenck.dds"
+    traits = { panzer_leader   hill_fighter organizer ranger    urban_assault_specialist  commando  camouflage_expert trait_engineer  }
+    skill = 8
+    attack_skill = 10
+    defense_skill = 10
+    planning_skill = 10
+    logistics_skill = 10
+    }
+        }
+		}
+
+		
+	focus = {
+		id = cmbckyu2
+		icon = GFX_focus_ITA_generic_fascist_workers
+		prerequisite = { focus = cmbckyu }
+	
+		available = {
+			OR = {
+				ROM = { has_capitulated = yes }
+				NOT = { country_exists = ROM  }
+			}
+			surrender_progress > 0.2
+		}
+
+		x = 0
+		y = 2
+		relative_position_id = GER_ussr_war_goal
+	
+		
+		
+		completion_reward = {
+			add_timed_idea = { idea = fuel_consumption days = 180}
+			add_resource = {type = oil amount =30 state = 55}
+			hidden_effect = {
+				add_state_core =46
+				add_state_core =103
+				add_state_core =105
+				add_state_core =43
+				add_state_core =154
+				add_state_core =155
+				add_state_core =82
+				add_state_core =83
+				add_state_core =76
+				add_state_core =84
+				add_state_core =107
+				add_state_core =79
+				add_state_core =81
+				add_state_core =45
+				add_state_core =764
+				add_state_core =109
+				add_state_core =104
+				add_state_core =804
+				add_state_core =102
+				add_state_core =853
+				add_state_core =108
+				add_state_core =802
+				add_state_core =803
+				add_state_core =106
+				add_state_core =48
+				add_state_core =801
+				add_state_core =211
+				add_state_core =212
+				add_state_core =77
+				
+			}
+
+        }
+
+
+        }
+	
+	
+	focus = {
+		id = GER_naval_rearmament
+		icon = GFX_goal_generic_build_navy
+		prerequisite = { focus = GER_saarland }
+		x = 10
+		y = 1
+		relative_position_id = GER_saarland
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		bypass = {
+		
+		}
+
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_offsite_building = { type = dockyard level = 5 }
+		}
+	}
+	
+	focus = {
+		id = GER_naval_effort
+		text = naval_effort
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = GER_naval_rearmament }
+		x = 0
+		y = 1
+		relative_position_id = GER_naval_rearmament
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			navy_experience = 25
+			add_offsite_building = { type = dockyard level = 5 }
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				uses = 1
+				category = dd_tech
+			}
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+	}
+
+	focus = {
+		id = GER_destroy_gb
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = GER_naval_effort }
+		x = 0
+		y = 1
+		relative_position_id = GER_naval_effort
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		available = {
+			date > 1939.09.01
+			}
+		available_if_capitulated = yes
+
+		complete_tooltip = {
+			every_state = {
+				limit = { has_state_flag = GER_naval_effort_2dockyards }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_offsite_building = { type = dockyard level = 20 }
+		}
+	}
+
+	focus = {
+		id = GER_plan_z
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = GER_naval_effort }
+		mutually_exclusive = { focus = GER_u_boat_effort }
+		x = -1
+		y = 2
+		relative_position_id = GER_naval_effort
+		cost = 5
+		ai_will_do = {
+			factor = 0.25
+		}	
+
+		available_if_capitulated = yes
+
+	
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			ENG = { add_offsite_building = { type = dockyard level = 10 } }
+			add_ideas = useless_submarines1
+			navy_experience = 50
+			add_offsite_building = { type = dockyard level = 5 }
+			add_tech_bonus = {
+				name = bc_bonus
+				bonus = 1.0
+				uses = 1
+				category = bc_tech
+			}
+			add_tech_bonus = {
+				name = bb_bonus
+				bonus = 1.0
+				uses = 1
+				category = bb_tech
+				category = shbb_tech
+			}
+			add_tech_bonus = {
+				name = cv_bonus
+				bonus = 1.0
+				uses = 1
+				category = cv_tech
+			}
+		}
+	}
+	
+	focus = {
+		id = GER_the_ultimate_battleship
+		icon = GFX_focus_SWE_italian_destroyers
+		prerequisite = { focus = GER_plan_z }
+		x = 0
+		y = 1
+		relative_position_id = GER_plan_z
+	
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+	
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_offsite_building = { type = dockyard level = 5 }
+			set_technology = {ship_hull_super_heavy = 1}
+				create_equipment_variant = {
+					name = "Der Grosse Class"
+					type = ship_hull_super_heavy_1
+					name_group = JAP_BB_HISTORICAL
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_super_heavy_battery_1
+						fixed_ship_anti_air_slot = ship_anti_air_2
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+						fixed_ship_radar_slot = empty
+						fixed_ship_engine_slot = heavy_ship_engine_2
+						fixed_ship_secondaries_slot = dp_ship_secondaries_2
+						fixed_ship_armor_slot = ship_armor_shbb
+						front_1_custom_slot = ship_super_heavy_battery_1
+						front_2_custom_slot = ship_super_heavy_battery_1
+						mid_1_custom_slot = dp_ship_secondaries_2
+						mid_2_custom_slot = dp_ship_secondaries_2
+						mid_3_custom_slot = dp_ship_secondaries_2
+						rear_1_custom_slot = ship_super_heavy_battery_1
+						rear_2_custom_slot = ship_super_heavy_battery_1
+					}
+				}
+				
+				hidden_effect = {
+					
+					hidden_effect = { load_oob = "GER_GROSSE_CLASS" }
+				}
+			
+		}
+	}
+	
+	focus = {
+		id = GER_naval_bonus
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = GER_the_ultimate_battleship }
+		
+		x = 0
+		y = 1
+		relative_position_id = GER_the_ultimate_battleship
+		cost = 5
+		ai_will_do = {
+			factor = 0.25
+		}	
+
+		available_if_capitulated = yes
+
+	
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			navy_experience = 50
+			add_offsite_building = { type = dockyard level = 5 }
+			set_technology = { 
+				basic_light_shell = 1 
+				basic_medium_shell = 1
+				basic_heavy_shell = 1
+				improved_sonar = 1
+				damage_control_1 = 1
+				fire_control_methods_1 = 1
+				better_dp_light_battery = 1
+				basic_heavy_armor_scheme = 1
+			}
+		
+		}
+	}
+	focus = {
+		id = GER_naval_bonus_1
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = GER_naval_bonus }
+		
+		x = 0
+		y = 1
+		relative_position_id = GER_naval_bonus
+		cost = 5
+		ai_will_do = {
+			factor = 0.25
+		}	
+
+		available_if_capitulated = yes
+
+	
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			navy_experience = 50
+			add_offsite_building = { type = dockyard level = 5 }
+			set_technology = { 
+				
+				damage_control_2 = 1
+				fire_control_methods_2 = 1
+				improved_airplane_launcher = 1
+				smoke_generator = 1
+				magnetic_detonator = 1
+				range_light_hull = 1
+				range_light_hull_2 = 1
+			}
+		
+		}
+	}
+	focus = {
+		id = GER_naval_bonus_2
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = GER_naval_bonus_1 }
+		
+		x = 0
+		y = 1
+		relative_position_id = GER_naval_bonus_1
+		cost = 5
+		ai_will_do = {
+			factor = 0.25
+		}	
+
+		available_if_capitulated = yes
+
+	
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			navy_experience = 50
+			add_offsite_building = { type = dockyard level = 5 }
+			set_technology = { 
+				range_light_hull_3 = 1
+				range_light_hull_4 = 1
+				damage_control_3 = 1
+				fire_control_methods_3 = 1
+				homing_torpedo = 1
+				electric_torpedo = 1
+			}
+		
+		}
+	}
+	focus = {
+		id = GER_naval_bonus_3
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = GER_naval_bonus_2 }
+		
+		x = 0
+		y = 1
+		relative_position_id = GER_naval_bonus_2
+		cost = 5
+		ai_will_do = {
+			factor = 0.25
+		}	
+		available = { date > 1941.01.01 }
+		available_if_capitulated = yes
+
+	
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			navy_experience = 50
+		
+			set_technology = { 
+				
+				advanced_ship_torpedo_launcher = 1
+				improved_dp_light_battery = 1
+				improved_heavy_battery = 1
+				improved_heavy_shell = 1
+				improved_medium_battery = 1
+				improved_medium_shell = 1
+				improved_light_battery = 1
+				improved_light_shell = 1
+				improved_ship_hull_light = 1
+				improved_ship_hull_cruiser = 1
+				improved_ship_hull_heavy = 1
+				improved_heavy_armor_scheme = 1
+				improved_ship_hull_carrier = 1
+			}
+		
+		}
+	}
+	focus = {
+		id = GER_u_boat_effort
+		icon = GFX_goal_generic_navy_submarine
+		prerequisite = { focus = GER_naval_effort }
+		mutually_exclusive = { focus = GER_plan_z }
+		x = 1
+		y = 2
+		relative_position_id = GER_naval_effort
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+		complete_tooltip = {
+			navy_experience = 25
+			every_state = {
+				limit = { has_state_flag = GER_u_boat_effort_2dockyards }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = GER_u_boat_effort
+				bonus = 1.0
+				uses = 1
+				category = ss_tech
+			}
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				set_technology = { cruiser_submarines = 1 }
+			}
+		}
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			navy_experience = 25
+			random_owned_controlled_state = {
+				limit = {
+					dockyard > 0
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_u_boat_effort_2dockyards
+			}
+			add_tech_bonus = {
+				name = GER_u_boat_effort
+				bonus = 1.0
+				uses = 1
+				category = ss_tech
+			}
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				set_technology = { cruiser_submarines = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = GER_trade_interdiction
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = GER_u_boat_effort }
+		x = 0
+		y = 1
+		relative_position_id = GER_u_boat_effort
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+			
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			
+			add_doctrine_cost_reduction = {
+				name = ti_bonus
+				name = GER_trade_interdiction
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = GER_modular_construction
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = GER_trade_interdiction }
+		x = 0
+		y = 1
+		relative_position_id = GER_trade_interdiction
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+			
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = GER_modular_construction
+		}
+	}
+	focus = {
+		id = GER_modular_construction_2
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = GER_modular_construction }
+		x = 0
+		y = 1
+		relative_position_id = GER_modular_construction
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		available = {
+		date > 1940.06.01
+			}
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = GER_modular_construction2
+		}
+	}	
+
+
+
+	
+	
+	
+	
+	
+
+}

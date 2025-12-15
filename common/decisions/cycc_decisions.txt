@@ -1,0 +1,217 @@
+decision_group_change_capital_category = {
+	
+	decision_allow_change_capital = {
+
+		icon = generic_form_nation
+
+		allowed = {
+		
+		}
+
+		available = {
+		}
+
+		visible = {
+			NOT = { has_global_flag = CYCC_decisions_allowed_flag }
+		}
+
+		complete_effect = {
+			set_global_flag = CYCC_decisions_allowed_flag
+		}
+	}
+
+	decision_close_change_capital = {
+
+		icon = generic_form_nation
+
+		allowed = {
+		
+		}
+
+		available = {
+		}
+
+		visible = {
+			has_global_flag = CYCC_decisions_allowed_flag
+		}
+
+		complete_effect = {
+			clr_global_flag = CYCC_decisions_allowed_flag
+		}
+	}
+
+	
+	decision_change_capital_to_canberra = {
+
+		icon = generic_form_nation
+
+		allowed = {
+		
+		}
+
+		available = {
+			controls_state = 285
+		}
+
+		visible = {
+			has_global_flag = CYCC_decisions_allowed_flag
+			285 = { is_core_of = ROOT }
+		}
+
+		cost = 50
+		days_remove = 30
+		complete_effect = {
+			set_capital = { state = 285 }
+		}
+	}
+
+	decision_change_capital_to_mombasa = {
+
+		icon = generic_form_nation
+
+		allowed = {
+		
+		}
+
+		available = {
+			controls_state = 905
+		}
+
+		visible = {
+			has_global_flag = CYCC_decisions_allowed_flag
+			
+		}
+
+		cost = 50
+		days_remove = 30
+		complete_effect = {
+			add_ideas = capital_in_cape
+			remove_ideas = capital_in_delhi
+			set_capital = { state = 905 }
+		}
+	}
+
+	decision_change_capital_to_delhi = {
+
+		icon = generic_form_nation
+
+		allowed = {
+		
+		}
+
+		available = {
+			controls_state = 439
+		}
+
+		visible = {
+			has_global_flag = CYCC_decisions_allowed_flag
+			439 = { is_core_of = ROOT }
+		}
+
+		cost = 50
+		days_remove = 30
+		complete_effect = {
+			remove_ideas = capital_in_cape
+			add_ideas = capital_in_delhi
+			set_capital = { state = 439 }
+		}
+	}
+
+	decision_change_capital_to_london = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {
+			controls_state = 126
+		}
+
+		visible = {
+			has_global_flag = CYCC_decisions_allowed_flag
+			126 = { is_core_of = ROOT }
+		}
+
+		cost = 50
+		days_remove = 30
+		complete_effect = {
+			remove_ideas = capital_in_cape
+			remove_ideas = capital_in_delhi
+			set_capital = { state = 126 }
+		}
+	}
+
+	decision_change_capital_to_montreal = {
+
+		icon = generic_form_nation
+
+		allowed = {
+		
+		}
+
+		available = {
+			controls_state = 468
+		}
+
+		visible = {
+			has_global_flag = CYCC_decisions_allowed_flag
+			468 = { is_core_of = ROOT }
+		}
+
+		cost = 50
+		days_remove = 30
+		complete_effect = {
+			set_capital = { state = 468 }
+		}
+	}
+	decision_change_capital_to_belfast = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {
+			controls_state = 119
+		}
+
+		visible = {
+			has_global_flag = CYCC_decisions_allowed_flag
+			119 = { is_core_of = ROOT }
+		}
+
+		cost = 50
+		days_remove = 30
+		complete_effect = {
+			set_capital = { state = 119 }
+		}
+	}
+	decision_change_capital_to_jamaica = {
+
+		icon = generic_form_nation
+
+		allowed = {
+		
+		}
+
+		available = {
+			controls_state = 689
+		}
+
+		visible = {
+			has_global_flag = CYCC_decisions_allowed_flag
+			689 = { is_core_of = ROOT }
+		}
+
+		cost = 50
+		days_remove = 30
+		complete_effect = {
+			set_capital = { state = 689 }
+		}
+	}
+
+}
+

@@ -1,0 +1,82 @@
+add_namespace = guideboh
+
+country_event = {
+	id = guideboh.1
+	title = guideboh.1.t
+	desc = guideboh.1.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+
+
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = guideboh.2
+	title = guideboh.2.t
+	desc = guideboh.2.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+	
+
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = guideboh.3
+	title = guideboh.3.t
+	desc = guideboh.3.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+	
+
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = guideboh.4
+	title = guideboh.4.t
+	desc = guideboh.4.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+	
+
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}
+country_event = {
+	id = guideboh.5
+	title = guideboh.5.t
+	desc = guideboh.5.d
+
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+	
+
+	option = {
+	
+		name = boh_news.neutral_answer
+		
+	}
+}

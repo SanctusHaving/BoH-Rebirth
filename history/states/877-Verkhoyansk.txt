@@ -1,0 +1,26 @@
+state = {
+	id = 877
+	name = "STATE_877" # Verkhoyansk
+	impassable = yes
+	history = {	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV
+		victory_points = {
+			12549 1 
+		}
+		buildings = {
+			infrastructure = 3
+		}
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+
+	}
+
+	provinces = {
+		1745 2877 4878 6211 12549 12634
+	}
+	manpower = 13055
+	buildings_max_level_factor = 1
+	state_category = "wasteland"
+
+	local_supplies = 0.0 
+}

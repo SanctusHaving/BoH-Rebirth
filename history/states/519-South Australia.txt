@@ -1,0 +1,36 @@
+
+state={
+	id=519
+	name="STATE_519"
+	resources={
+		aluminium = 
+		steel = 25
+	}
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = AST add_core_of = AST }
+		owner = AST
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 4
+		#	12910 = {naval_base = 2	}
+
+		}
+	#	victory_points = {12910 20 }
+		add_core_of = AST
+
+	}
+
+	provinces={
+		2130 5134 13515 13518 13519 13520 13521 13522 13523 13524 13525 13526 13527 13528 13529 13530 13531 13533 13535 13536 13537 13538 13539 13540 13541 13542 13544 13545 13546 13547 13549 13550 13551 13552 13553 13555 13557 13558 13559 13561 13563 
+	}
+	manpower=200800
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

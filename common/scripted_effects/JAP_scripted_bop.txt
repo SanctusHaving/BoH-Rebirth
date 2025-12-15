@@ -1,0 +1,28 @@
+JAP_bop_absurdly_high_increase_effect = {
+	add_power_balance_value = {
+		id = JAP_power_balance
+		value = 1
+	}
+}
+
+JAP_bop_very_high_increase_effect = {
+	add_power_balance_value = {
+		id = JAP_power_balance
+		value = 0.5
+	}
+}
+
+
+JAP_bop_absurdly_high_decrease_effect = {
+	add_power_balance_value = {
+		id = JAP_power_balance
+		value = -1
+	}
+}
+
+JAP_bop_very_high_decrease_effect = {
+	add_power_balance_value = {
+		id = JAP_power_balance
+		value = -0.5
+	}
+}

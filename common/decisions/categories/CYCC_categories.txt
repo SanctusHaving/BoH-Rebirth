@@ -1,0 +1,17 @@
+decision_group_change_capital_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_generic_change_capital_city
+
+	visible = {
+	
+	OR = { 
+	original_tag = ENG
+	original_tag = CAN
+	original_tag = AST
+	original_tag = USA
+	
+	}
+	}
+}

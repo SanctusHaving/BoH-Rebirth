@@ -1,0 +1,619 @@
+
+##################  ENG ANNEX DESICIONS
+
+ENG_assume_control_category = {	
+	assume_control_canada = {
+         icon = generic_operation
+
+        allowed = {
+			original_tag = ENG
+		}
+		available = { 
+			CAN = { is_ai = yes }
+		}
+
+        complete_effect = {
+		add_offsite_building = { type = industrial_complex level = 5 }
+            ENG = {
+                annex_country = {
+                    target = CAN
+                    transfer_troops = yes					
+                }									
+            }
+		
+			276 = {
+				add_resource = {
+					type = aluminium
+					amount = 90
+				}
+			}
+			add_tech_bonus = {
+				name = CAN_cmp_truck
+				ahead_reduction = 2
+				bonus = 3.0
+				uses = 1
+				technology = amphibious_mechanized_infantry
+				technology = mechanised_infantry2
+			}
+		}		    
+    }
+	
+	assume_control_australia = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ENG
+        }
+		visible = {
+			AST = { country_exists = AST }
+		}
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {
+            AST = { is_ai = yes }
+        }
+
+        complete_effect = {
+		add_offsite_building = { type = industrial_complex level = 4 }
+            ENG = {		
+                set_autonomy = {
+					target = AST
+					autonomous_state = autonomy_integrated_puppet
+					freedom_level = 0.35
+				}	
+				set_autonomy = {
+					target = NZL
+					autonomous_state = autonomy_integrated_puppet
+					freedom_level = 0.35
+				}
+				#every_state = { limit = { is_core_of = AST is_controlled_by = ENG } add_compliance = 100 }      
+			}
+				hidden_effect = {
+				870 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG } add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				870 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				520 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				520 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				914 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				914 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				872 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				872 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				915 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				915 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				522 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				522 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				871 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				871 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				521 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				521 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				285 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				285 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				519 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				519 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				517 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				517 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				518 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				518 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				723	 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG } add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				723 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				284 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				284 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				669 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				956 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				955 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				952 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				954 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				953 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				737 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				523 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				634 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				}
+		} 	
+	}
+	
+	assume_control_FRANCE = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ENG
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+	visible = {
+            tag = ENG
+        }
+        available = { 
+			FRA = { has_capitulated = yes }
+			OR = {
+				NOT = { country_exists = CAN }
+				NOT = { country_exists = AST } 
+		    }
+            FRA = { is_ai = yes }
+        }
+
+        targets = {FRA}
+
+        complete_effect = {
+			add_offsite_building = { type = industrial_complex level = 8 }
+			add_offsite_building = { type = arms_factory level = 8 }
+            ENG = {
+                annex_country = {
+                    target = FRA
+                    transfer_troops = yes
+                }
+            #every_state = { limit = { is_core_of = FRA is_controlled_by = ENG } add_compliance = 100 }   
+            }
+        }
+    }
+
+	assume_control_british_raj = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ENG
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+		available = {		
+		RAJ = { is_ai = yes }
+		}
+		targets = {RAJ}
+
+        complete_effect = {
+		add_offsite_building = { type = industrial_complex level = 4 }
+			add_ideas = british_indian_discount
+            ENG = {
+			add_manpower = 1000000
+                annex_country = {
+                    target = RAJ
+                    transfer_troops = yes
+                }			
+			#every_state = { limit = { is_core_of = RAJ is_controlled_by = ENG } add_compliance = 100 }   
+			add_state_core = 428
+				add_state_core = 433
+				add_state_core = 439
+				add_state_core = 438
+				add_state_core = 437
+				add_state_core = 429
+				add_state_core = 436
+				add_state_core = 427
+				add_state_core = 425
+				add_state_core = 423
+				add_state_core = 424
+				add_state_core = 426
+				add_state_core = 435
+				add_state_core = 431
+				add_state_core = 430
+				add_state_core = 432
+				add_state_core = 434
+			add_ideas = RAJ_agrarian_society_2
+			
+			add_research_slot = 1
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 500
+				producer = ENG
+			}
+		    }
+			
+			RAJ = { transfer_state = 442 }
+			
+			ENG = {		
+                set_autonomy = {
+					target = RAJ
+					autonomous_state = autonomy_integrated_puppet
+					freedom_level = 0.35
+				}
+			}
+        }
+	}
+}
+
+GER_assume_control_category = {
+	assume_control_romania = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = GER
+        }
+
+        available = {
+            ROM = { is_ai = yes }		
+		
+        }
+
+        fire_only_once = yes
+
+        cost = 0
+        ai_will_do = {
+            factor = 0
+        }
+
+        visible = {
+            tag = GER
+        }
+
+        targets = {ROM}
+
+        complete_effect = {
+		add_offsite_building = { type = industrial_complex level = 4 }
+		
+		46 = {
+		add_resource = {
+					type = oil
+					amount = 30
+				}
+			}
+       		GER = {		
+                annex_country = {
+                    target = ROM
+                    transfer_troops = yes
+                }		
+				#every_state = { limit = { is_core_of = ROM is_controlled_by = GER } add_compliance = 100 }    
+			}
+		}
+	}
+	
+	assume_control_hungary = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = GER
+        }
+
+        available = {
+            HUN = { is_ai = yes }		
+		
+        }
+
+        fire_only_once = yes
+
+        cost = 0
+        ai_will_do = {
+            factor = 0
+        }
+
+        visible = {
+            tag = GER
+        }
+
+        targets = {HUN}
+
+        complete_effect = {
+		add_offsite_building = { type = industrial_complex level = 4 }
+       		GER = {		
+                annex_country = {
+                    target = HUN
+                    transfer_troops = yes
+                }		
+				#every_state = { limit = { is_core_of = ROM is_controlled_by = GER } add_compliance = 100 }    
+			}
+		}
+	}
+	
+	assume_control_italy = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = GER
+        }
+
+        available = {
+            ITA = { is_ai = yes }	
+		
+        }
+
+        fire_only_once = yes
+
+        cost = 0
+        ai_will_do = {
+            factor = 0
+        }
+
+        visible = {
+            tag = GER
+        }
+
+        targets = {ITA}
+
+        complete_effect = {
+       		GER = {		
+                annex_country = {
+                    target = ITA
+                    transfer_troops = yes
+                }		
+				#every_state = { limit = { is_core_of = ROM is_controlled_by = GER } add_compliance = 100 }    
+			}
+		}
+	}
+	
+	assume_control_bulgaria = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = GER
+        }
+
+        available = {
+            BUL = { is_ai = yes }		
+		
+        }
+
+        fire_only_once = yes
+
+        cost = 0
+        ai_will_do = {
+            factor = 0
+        }
+
+        visible = {
+            tag = GER
+        }
+
+        targets = {BUL}
+
+        complete_effect = {
+		add_offsite_building = { type = industrial_complex level = 4 }
+       		GER = {		
+                annex_country = {
+                    target = BUL
+                    transfer_troops = yes
+                }		
+				#every_state = { limit = { is_core_of = ROM is_controlled_by = GER } add_compliance = 100 }    
+			}
+		}
+	}
+}
+
+CAN_assume_control_category = {
+
+	can_assume_control_FRANCE = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = CAN
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+	visible = {
+            tag = CAN
+        }
+        available = {
+			FRA = { has_capitulated = yes }
+            FRA = { is_ai = yes }
+        }
+
+        targets = {FRA}
+
+        complete_effect = {
+				add_offsite_building = { type = industrial_complex level = 8 }
+				add_offsite_building = { type = arms_factory level = 8 }
+            CAN = {
+                annex_country = {
+                    target = FRA
+                    transfer_troops = yes
+                }
+           #every_state = { limit = { is_core_of = FRA is_controlled_by = CAN } add_compliance = 100 }   
+            }
+        }
+    }
+}
+
+AST_assume_control_category = { 
+
+	AST_assume_control_FRANCE = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = AST
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+		visible = {
+            tag = AST
+        }
+        available = {
+			FRA = { has_capitulated = yes }
+            FRA = { is_ai = yes }
+        }
+
+        targets = {FRA}
+
+        complete_effect = {
+				add_offsite_building = { type = industrial_complex level = 8 }
+				add_offsite_building = { type = arms_factory level = 8 }
+            AST = {
+                annex_country = {
+                    target = FRA
+                    transfer_troops = yes
+                }
+           #every_state = { limit = { is_core_of = FRA is_controlled_by = AST } add_compliance = 100 }
+            }
+        }
+    }
+	
+	assume_control_new_zealand = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = AST 
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {
+            NZL = { is_ai = yes }
+        }
+
+		targets = {NZL}
+
+        complete_effect = {
+            AST = {
+                annex_country = {
+                    target = NZL
+                    transfer_troops = yes
+                }
+		add_state_core = 284
+		add_state_core = 723		
+            }
+        }
+    }
+	
+	AST_assume_control_canada = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = AST
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {
+		
+            CAN = { is_ai = yes }
+		
+        }
+		visible = {
+            tag = AST
+        }
+
+		targets = {CAN}
+
+        complete_effect = {
+			add_offsite_building = { type = industrial_complex level = 5 }
+            AST = {
+                annex_country = {
+                    target = CAN
+                    transfer_troops = yes					
+                }			
+			#every_state = { limit = { is_core_of = CAN is_controlled_by = AST } add_compliance = 100 }   
+				add_state_core = 276
+				add_state_core = 468
+				add_state_core = 465
+				add_state_core = 464
+				add_state_core = 860
+				add_state_core = 863
+				add_state_core = 862
+				add_state_core = 861
+				add_state_core = 466
+				add_state_core = 682
+				add_state_core = 761
+				add_state_core = 467
+				add_state_core = 867
+				add_state_core = 683
+				add_state_core = 472
+				add_state_core = 469
+				add_state_core = 865
+				add_state_core = 470
+				add_state_core = 473
+				add_state_core = 740
+				add_state_core = 739
+				add_state_core = 471
+				add_state_core = 864
+            }
+		
+			276 = {
+				add_resource = {
+					type = aluminium
+					amount = 90
+				}
+			}
+			add_tech_bonus = {
+				name = CAN_cmp_truck
+				ahead_reduction = 2
+				bonus = 3.0
+				uses = 1
+				technology = amphibious_mechanized_infantry
+				technology = mechanised_infantry2
+			}
+			add_research_slot = 1
+		}	    
+    }
+}
+	
+USA_assume_control_category = {
+	assume_control_ENGLAND = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = USA
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+		visible = {
+            tag = USA
+        }
+        available = {
+            ENG = { is_ai = yes }
+        }
+
+        targets = {ENG}
+
+        complete_effect = {
+			add_state_core = 126
+            USA = {
+			add_research_slot = 1
+			add_to_tech_sharing_group = commonwealth_research
+                annex_country = {
+                    target = ENG
+                    transfer_troops = yes
+                }
+           #every_state = { limit = { is_core_of =ENG is_controlled_by = USA } add_compliance = 100 }   
+            }
+        }
+    }
+}

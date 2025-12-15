@@ -1,0 +1,1730 @@
+#Category only allowed for GER
+
+GER_ostwall_decision_category = {
+
+		decision_allow_ostwall = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {
+			is_ai = no
+		}
+
+		visible = {
+			NOT = { has_global_flag = ostwall_decisions_allowed_flag }
+		}
+
+		complete_effect = {
+			set_global_flag = ostwall_decisions_allowed_flag
+		}
+	}
+
+	decision_close_ostwal = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {
+			is_ai = no
+		}
+
+		visible = {
+			has_global_flag = ostwall_decisions_allowed_flag
+		}
+
+		complete_effect = {
+			clr_global_flag = ostwall_decisions_allowed_flag
+		}
+	}
+	GER_ostwall_bucharest = {
+		
+		icon = generic_construction
+
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		fire_only_once = yes
+		allowed = { 
+			original_tag = GER
+		}
+		visible = {
+			has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+		
+	
+			46 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+					
+				}
+			}
+
+		}
+
+		
+	}
+	
+	
+	GER_ostwall_besarabia = {
+		
+		icon = generic_construction
+
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		fire_only_once = yes
+		allowed = { 
+			original_tag = GER
+		}
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+		
+	
+			78 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+					
+				}
+			}
+
+		}
+
+		
+	}
+
+
+
+	GER_ostwall_kaunas = {
+		
+		icon = generic_construction
+
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		fire_only_once = yes
+		allowed = { 
+			original_tag = GER
+		}
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+		
+	
+			11 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+					
+				}
+			}
+
+		}
+
+		
+	}
+
+
+	GER_ostwall_brest = {
+		
+		icon = generic_construction
+
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		fire_only_once = yes
+		allowed = { 
+			original_tag = GER
+		}
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+		
+	
+			94 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+
+	GER_ostwall_lwow = {
+		
+		icon = generic_construction
+
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		fire_only_once = yes
+		allowed = { 
+			original_tag = GER
+		}
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+		
+	
+			91 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+
+	GER_ostwall_minsk = {
+		
+		icon = generic_construction
+
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		fire_only_once = yes
+		allowed = { 
+			original_tag = GER
+		}
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+		
+	
+			206 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+	
+	GER_the_defense_of_kyiv = {
+		
+		icon = generic_construction
+
+		
+		fire_only_once = yes
+		allowed = { 
+			original_tag = GER
+		}
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		
+		
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		
+	cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+		
+			202 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+	
+	
+	GER_the_defense_of_riga = {
+		
+		icon = generic_construction
+
+		
+		
+		allowed = { 
+			original_tag = GER
+		}
+		fire_only_once = yes
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		
+	
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+	
+			808 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+	
+	
+	GER_the_defense_of_konigsberg = {
+		
+		icon = generic_construction
+
+		
+		
+		allowed = { 
+			original_tag = GER
+		}
+		fire_only_once = yes
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		
+		
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+	
+			763 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+	
+	
+	GER_the_defense_of_warsaw = {
+		
+		icon = generic_construction
+
+		
+		
+		allowed = { 
+			original_tag = GER
+		}
+		fire_only_once = yes
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+	
+			10 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+	
+	GER_the_defense_of_berlin = {
+		
+		icon = generic_construction
+
+		
+		allowed = { 
+			original_tag = GER
+		}
+		fire_only_once = yes
+		visible = {
+		has_global_flag = ostwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+	
+		
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+	
+			64 = {  
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+	}
+	
+GER_westwall_decision_category = {
+
+			decision_allow_westwall = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {
+			is_ai = no
+		}
+
+		visible = {
+			NOT = { has_global_flag = westwall_decisions_allowed_flag }
+		}
+
+		complete_effect = {
+			set_global_flag = westwall_decisions_allowed_flag
+		}
+	}
+
+	decision_close_westwall = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {
+			is_ai = no
+		}
+
+		visible = {
+			has_global_flag = westwall_decisions_allowed_flag
+		}
+
+		complete_effect = {
+			clr_global_flag = westwall_decisions_allowed_flag
+		}
+	}
+	GER_the_defense_of_brussels = {
+		
+		icon = generic_construction
+
+		
+		
+		allowed = { 
+			original_tag = GER
+		}
+		fire_only_once = yes
+		visible = {
+		has_global_flag = westwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		
+		
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+	
+			6 = { 
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+	
+	GER_the_defense_of_holland = {
+		
+		icon = generic_construction
+
+		
+		fire_only_once = yes
+		allowed = { 
+			
+		}
+		visible = {
+		has_global_flag = westwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		
+		
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+	
+			7 = { #Minsk
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+
+		}
+
+		
+	}
+	
+	GER_the_defense_of_ruhr= {
+		
+		icon = generic_construction
+
+		
+		
+		allowed = { 
+			
+		}
+		visible = {
+		has_global_flag = westwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		
+		fire_only_once = yes
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+	
+			57 = { #Minsk
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+			
+
+		}
+
+		
+	}
+	
+	
+	GER_the_defense_of_stuttgart= {
+		
+		icon = generic_construction
+
+		
+		fire_only_once = yes
+		allowed = { 
+			
+		}
+		visible = {
+		has_global_flag = westwall_decisions_allowed_flag
+		}
+		cancel_if_not_visible = no
+		
+		
+		
+		available = { has_completed_focus = GER_ostwall	date > 1941.01.01 }
+		cost = 50
+		days_remove = 30
+		modifier = {
+			civilian_factory_use = 10
+		}
+		remove_effect = {
+	
+			50 = { #Minsk
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				every_neighbor_state = {
+add_dynamic_modifier = { modifier = GER_defend_cities scope = GER } hidden_effect = { add_dynamic_modifier = { modifier = GER_defend_cities scope = ROM } add_dynamic_modifier = { modifier = GER_defend_cities scope = VIC } add_dynamic_modifier = { modifier = GER_defend_cities scope = HUN } add_dynamic_modifier = { modifier = GER_defend_cities scope = BUL } add_dynamic_modifier = { modifier = GER_defend_cities scope = ITA }}
+				}
+			}
+			
+
+		}
+
+		
+	}
+	
+	
+}
+
+
+GER_industry_relocation = {
+
+	GER_generic_industry_relocation = {
+		priority = 10000
+
+		icon = generic_construction
+
+		ai_will_do = {
+			factor = 0
+			
+		}
+
+		state_target = yes
+
+		#targets = { core_states }
+
+		target_trigger = {
+			FROM = {
+				
+				OR = {
+				is_core_of = ENG 
+				is_core_of = SOV
+				}
+				is_fully_controlled_by = ROOT
+				is_on_continent = europe
+				OR = {
+					has_state_category = town
+					has_state_category = large_town
+					has_state_category = city
+					has_state_category = large_city
+					has_state_category = megalopolis
+					has_state_category = metropolis
+				}
+				
+			}
+		}
+
+		target_root_trigger = {
+			original_tag = GER
+			has_completed_focus = GER_move_industry_to_the_germany
+			has_civil_war = no
+		}
+
+		allowed = { 
+			original_tag = GER
+		}
+
+		available = {
+			FROM = {
+				is_fully_controlled_by = ROOT
+
+			}
+		
+		}
+
+		visible = {
+			FROM = {
+				OR = { #Has at least 2 factories
+					arms_factory > 2
+					industrial_complex > 2
+					AND = {
+						arms_factory > 0
+						industrial_complex > 0
+					}
+				}
+			}
+		}
+
+		cancel_if_not_visible = no
+
+		cost = 50
+
+		days_remove = SOV_industrial_relocation_days
+
+		complete_effect = {  #Attempt to remove 2 CIVS & 2 MILS
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = SOV_industrial_relocation_trains_decision_negative
+					producer = GER
+				}
+			}
+			custom_effect_tooltip = SOV_industry_relocation_trains_tt
+			custom_effect_tooltip = SOV_industry_relocation_complete_effect_tt
+			#REMOVE factories
+			FROM = {
+				hidden_effect = {
+					set_temp_variable = { SOV_factories_counter = 0 }
+
+					#Attempt to relocate 50%-50% of mils-civs
+					set_temp_variable = { GER_half_the_factories_to_relocate = SOV.SOV_industrial_relocation_max_factories }
+					divide_temp_variable = { GER_half_the_factories_to_relocate = 2 }
+					while_loop_effect = {
+						limit = {
+							check_variable = { SOV_factories_counter = SOV.SOV_industrial_relocation_max_factories compare = less_than }
+						}
+						if = { #GO MILS (if possible)
+							limit = {
+								check_variable = { SOV_factories_counter = GER_half_the_factories_to_relocate compare = less_than }
+							}
+							if = {
+								limit = {
+									arms_factory > 0
+								}
+								remove_building = {
+									type = arms_factory
+									level = 1
+								}
+								if = {
+									limit = {
+										has_state_flag = GER_mils_removed_flag
+									}
+									modify_state_flag = { flag = GER_mils_removed_flag value = 1 }
+								}
+								else = {
+									set_state_flag = GER_mils_removed_flag
+								}
+							}
+							else_if = {
+								limit = {
+									industrial_complex > 0
+								}
+								remove_building = {
+									type = industrial_complex
+									level = 1
+								}
+								if = {
+									limit = {
+										has_state_flag = GER_civs_removed_flag
+									}
+									modify_state_flag = { flag = GER_civs_removed_flag value = 1 }
+								}
+								else = {
+									set_state_flag = GER_civs_removed_flag
+								}
+							}
+						}
+						else = { #GO CIVS (if possible)
+							if = {
+								limit = {
+									industrial_complex > 0
+								}
+								remove_building = {
+									type = industrial_complex
+									level = 1
+								}
+								if = {
+									limit = {
+										has_state_flag = GER_civs_removed_flag
+									}
+									modify_state_flag = { flag = GER_civs_removed_flag value = 1 }
+								}
+								else = {
+									set_state_flag = GER_civs_removed_flag
+								}
+							}
+							else_if = {
+								limit = {
+									arms_factory > 0
+								}
+								remove_building = {
+									type = arms_factory
+									level = 1
+								}
+								if = {
+									limit = {
+										has_state_flag = GER_mils_removed_flag
+									}
+									modify_state_flag = { flag = GER_mils_removed_flag value = 1 }
+								}
+								else = {
+									set_state_flag = GER_mils_removed_flag
+								}
+							}
+						}
+						add_to_temp_variable = { SOV_factories_counter = 1 }
+					}
+				}
+			}
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = SOV_industrial_relocation_trains_decision
+					producer = GER
+				}
+			}
+			
+			#RELOCATE FACTORIES
+			FROM = {
+				
+				set_temp_variable = { SOV_factories_counter = 0 }
+				#Factories attempt to get relocated in 2 different states
+				set_temp_variable = { GER_half_the_factories_to_relocate = SOV.SOV_industrial_relocation_max_factories }
+				divide_temp_variable = { GER_half_the_factories_to_relocate = 2 }
+				while_loop_effect = { #NOTE: Due to the seed not changing during the execution of this effect, the same state will always be chosen, UNLESS it runs out of slots -> That's the reason for this 
+					limit = {
+						check_variable = { SOV_factories_counter = GER_half_the_factories_to_relocate compare = less_than }
+					}
+					GER_relocate_industry_in_appropriate_state_effect = yes
+					add_to_temp_variable = { SOV_factories_counter = 1 }
+				}
+			}
+			custom_effect_tooltip = SOV_relocate_industry_repair_tt
+			custom_effect_tooltip = SOV_relocate_industry_lose_control_tt
+			}
+			
+		}
+	}
+	
+	
+
+
+
+folkssturm = {
+			decision_allow_folksstrum = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {
+			is_ai = no
+		}
+
+		visible = {
+			NOT = { has_global_flag = folksstrum_decisions_allowed_flag }
+		}
+
+		complete_effect = {
+			set_global_flag = folksstrum_decisions_allowed_flag
+		}
+	}
+
+	decision_close_folksstrum = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {
+			is_ai = no
+		}
+
+		visible = {
+			has_global_flag = folksstrum_decisions_allowed_flag
+		}
+
+		complete_effect = {
+			clr_global_flag = folksstrum_decisions_allowed_flag
+		}
+	}
+	
+	fall_of_berlin_20_inf_4_tanks = {
+		allowed = {
+            tag = GER
+			
+        }
+		available = {
+		OR = {
+		surrender_progress > 0.35
+		GER = { 
+			NOT = {
+					controls_state = 64
+					}
+								AND = { 
+				date > 1942.01.01 
+				
+							has_completed_focus = GER_ussr_war_goal
+							
+					}
+					}
+
+        }
+		}
+		visible = {
+            tag = GER
+			has_global_flag = folksstrum_decisions_allowed_flag
+        }
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+            factor = 0
+        }
+		
+		
+		
+		complete_effect = {
+			load_oob = "fall_of_berlin_20_inf_4_tanks"
+		}
+	}
+		  fall_of_breslau_20_inf_4_tanks = {
+		allowed = {
+            tag = GER
+		
+        }
+		available = {
+		OR = {
+		surrender_progress > 0.15
+		
+         GER = { 
+			NOT = {
+					controls_state = 66
+					}
+					}
+        }
+					AND = { 
+				date > 1942.01.01 
+					
+							has_completed_focus = GER_ussr_war_goal
+							
+					}
+		}
+		visible = {
+            tag = GER
+			has_global_flag = folksstrum_decisions_allowed_flag
+        }
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+            factor = 0
+        }
+		
+		
+		
+		complete_effect = {
+			load_oob = "fall_of_breslau_20_inf_4_tanks"
+		}
+	}
+	fall_of_praha_20_inf_4_tanks = {
+		allowed = {
+            tag = GER
+			
+        }
+		available = {
+		OR = {
+		surrender_progress > 0.3
+         GER = { 
+			NOT = {
+					controls_state = 9
+					}
+					}
+        }
+					AND = { 
+				date > 1942.01.01 
+				
+							has_completed_focus = GER_ussr_war_goal
+							
+					}
+		}
+		visible = {
+            tag = GER
+			has_global_flag = folksstrum_decisions_allowed_flag
+        }
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+            factor = 0
+        }
+		
+		
+		
+		complete_effect = {
+			load_oob = "fall_of_praha_20_inf_4_tanks"
+		}
+	}
+	fall_of_konigsberg_20_inf_4_tanks = {
+		allowed = {
+            tag = GER
+		
+        }
+		available = {
+		OR = {
+		surrender_progress > 0.1
+         GER = { 
+			NOT = {
+					controls_state = 763
+					}
+					}
+        }
+					AND = { 
+				date > 1942.01.01 
+				
+							has_completed_focus = GER_ussr_war_goal
+							
+					}
+		}
+		visible = {
+            tag = GER
+			has_global_flag = folksstrum_decisions_allowed_flag
+        }
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+            factor = 0
+        }
+		
+		
+		
+		complete_effect = {
+			load_oob = "fall_of_konigsberg_20_inf_4_tanks"
+		}
+	}
+	fall_of_warsaw_20_inf_4_tanks = {
+		allowed = {
+            tag = GER
+		
+        }
+		available = {
+			OR = {
+		surrender_progress > 0.05
+		AND ={
+         GER = { 
+			NOT = {
+					controls_state = 763
+					}
+					}
+			ITA = { 
+				NOT = {
+					controls_state = 763
+				}
+			}
+			ROM = { 
+				NOT = {
+					controls_state = 763
+				}
+			}
+			VIC = { 
+				NOT = {
+					controls_state = 763
+				}
+			}
+			HUN = { 
+				NOT = {
+					controls_state = 763
+				}
+			}
+			BUL = { 
+				NOT = {
+					controls_state = 763
+				}
+			}
+        }
+        }
+					AND = { 
+						date > 1942.01.01 						
+						has_completed_focus = GER_ussr_war_goal							
+					}
+		}
+		
+		visible = {
+            tag = GER
+			has_global_flag = folksstrum_decisions_allowed_flag
+        }
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+            factor = 0
+        }
+		
+		
+		
+		complete_effect = {
+			load_oob = "fall_of_warsaw_20_inf_4_tanks"
+		}
+	}
+}
+
+
+GER_mefo_bills_category = {
+
+
+	GER_mefo_bills_mission = {
+
+		allowed = { always = no }
+
+		icon = ger_mefo_bills
+
+		available = {
+			NOT = { has_government = democratic }
+			GER_can_delay_mefo_payment = yes
+			has_political_power > 0
+			hidden_trigger = { always = no }
+		}
+
+		#cost = GER_mefo_bill_counter?10
+
+		days_mission_timeout = 180
+		is_good = yes
+		fire_only_once = yes
+
+		cancel_trigger = {
+			hidden_trigger = {
+				OR = {
+					NOT = { GER_has_mefo_bills = yes }
+					has_idea = GER_mefo_bills_ended
+				}
+			}
+		}
+
+		days_remove = GER_extend_mefo_bills_days?0
+		remove_effect = {
+		}
+
+		complete_effect = {
+		}
+
+		timeout_effect = {
+			if = {
+				limit = {
+					has_country_flag = ger_has_cancelled_mefo
+				}
+				GER_remove_mefo_bills = yes
+				#1
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 15 compare = less_than }
+					}
+					add_political_power = -20
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 60 }
+				}
+				#2
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 20 compare = equals }
+					}
+					add_political_power = -40
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 80 }
+				}
+				#3
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 30 compare = equals }
+					}
+					add_political_power = -60
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 100 }
+				}
+				#4
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 40 compare = equals }
+					}
+					add_political_power = -80
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 120 }
+				}
+				#5
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 50 compare = equals }
+					}
+					add_political_power = -100
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 140 }
+				}
+				#6
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 60 compare = equals }
+					}
+					add_political_power = -120
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 160 }
+				}
+				#7
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 70 compare = equals }
+					}
+					add_political_power = -140
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 180 }
+				}
+				#8
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 80 compare = equals }
+					}
+					add_political_power = -160
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 200 }
+				}
+				#9
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 90 compare = equals }
+					}
+					add_political_power = -180
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 220 }
+				}
+				#10
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 100 compare = equals }
+					}
+					add_political_power = -200
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 240 }
+				}
+				#11
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 110 compare = equals }
+					}
+					add_political_power = -220
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 260 }
+				}
+				#12
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 120 compare = equals }
+					}
+					add_political_power = -240
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 280 }
+				}
+				#13
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 130 compare = equals }
+					}
+					add_political_power = -260
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 300 }
+				}
+				#14
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 140 compare = equals }
+					}
+					add_political_power = -280
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 320 }
+				}
+				#15
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 150 compare = equals }
+					}
+					add_political_power = -300
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 340 }
+				}
+				#16
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 160 compare = equals }
+					}
+					add_political_power = -320
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 360 }
+				}
+				#17
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 170 compare = equals }
+					}
+					add_political_power = -340
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 380 }
+				}
+				#18
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 180 compare = equals }
+					}
+					add_political_power = -360
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 400 }
+				}
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 180 compare = greater_than }
+					}
+					add_political_power = -380
+					add_timed_idea = { idea = GER_mefo_bills_ended days = 420 }
+				}
+			}
+			else = {
+				custom_effect_tooltip = GER_mefo_bills_mission_tt
+				custom_effect_tooltip = GER_mefo_bills_effect_in_days
+				hidden_effect = {
+					set_variable = { GER_extend_mefo_bills_days = days_mission_timeout@GER_mefo_bills_mission }
+					set_country_flag = paid_for_mefo
+				}
+				GER_mefo_bills_level_up = yes
+				if = {
+					limit = {
+						check_variable = { var = GER_mefo_bill_counter value = 15 compare = less_than }
+					}
+					hidden_effect = { set_variable = { var = GER_mefo_bill_counter value = 10 } }
+				}
+				add_to_variable = { var = GER_mefo_bill_counter value = 10 }
+
+				hidden_effect = {
+					activate_mission = GER_mefo_bills_mission
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+
+
+
+	GER_renew_mefos = {
+
+		icon = ger_mefo_bills
+
+		available = {
+			hidden_trigger = {
+				has_country_flag = ger_has_cancelled_mefo
+				NOT = {
+					OR = {
+						NOT = { GER_has_mefo_bills = yes }
+						has_idea = GER_mefo_bills_ended
+					}
+				}
+			}
+		}
+
+		cost = 0
+
+		fire_only_once = no
+
+		visible = {
+			hidden_trigger = {
+				has_country_flag = ger_has_cancelled_mefo
+				NOT = {
+					OR = {
+						NOT = { GER_has_mefo_bills = yes }
+						has_idea = GER_mefo_bills_ended
+					}
+				}
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		remove_effect = {
+			clr_country_flag = ger_has_cancelled_mefo
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}
+
+operations = {
+
+	GER_barbarossa_mission = {
+
+		icon = generic_operation
+
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {
+			219 = { is_controlled_by_ROOT_or_ally = yes }
+			195 = { is_controlled_by_ROOT_or_ally = yes }
+			202 = { is_controlled_by_ROOT_or_ally = yes }
+			217 = { is_controlled_by_ROOT_or_ally = yes }
+		}
+
+		days_mission_timeout = 180
+		fire_only_once = yes
+
+		activation = {
+
+		}
+
+		is_good = no
+
+		complete_effect = {
+			add_war_support = 0.1
+			custom_effect_tooltip = barbarossa_mission_tt
+		}
+
+		timeout_effect = {
+
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}
+
+
+
+#Category only allowed for GER
+GER_military_buildup = {
+
+	GER_plan_z = {
+
+		icon = generic_naval
+
+		available = {
+			has_navy_size = {
+				unit = battleship
+				size > 9
+			}
+			has_navy_size = {
+				unit = battle_cruiser
+				size > 2
+			}
+			has_navy_size = {
+				unit = carrier
+				size > 3
+			}
+			has_navy_size = {
+				unit = heavy_cruiser
+				size > 19
+			}
+			has_navy_size = {
+				unit = light_cruiser
+				size > 19
+			}
+			has_navy_size = {
+				unit = destroyer
+				size > 99
+			}
+		}
+
+		fire_only_once = yes
+		days_mission_timeout = 1800
+		is_good = no
+		activation = {
+			has_completed_focus = GER_plan_z
+		}
+
+
+		visible = {
+			has_completed_focus = GER_plan_z
+		}
+
+		complete_effect = {
+			add_ideas = GER_plan_z_implemented
+			add_war_support = 0.1
+			navy_experience = 300
+		}
+
+
+	}
+
+
+}
+
+special_projects = {
+	GER_dismantle_maginot = {
+
+		icon = generic_construction
+
+		available = {
+			#has_war = yes
+			controls_state = 28
+			
+		}
+
+		cost = 50
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 0
+		}
+		visible = {
+			#has_war = yes
+			controls_state = 28
+			
+		}
+		days_remove = 180
+		modifier = {
+			civilian_factory_use = 15
+		}
+		remove_effect = {
+			28 = {
+				set_building_level = {
+					type = bunker
+					level = 2
+					province = {
+						all_provinces = yes
+						limit_to_border = no
+						level > 2
+					}
+				}
+			}
+			
+			if = {
+				limit = {
+					has_idea = FRA_protected_by_the_maginot_line
+				}
+				remove_ideas = FRA_protected_by_the_maginot_line
+			}
+			remove_dynamic_modifier = { modifier = france_maginot scope = GER }
+			remove_dynamic_modifier = { modifier = france_maginot scope = BUL }
+			remove_dynamic_modifier = { modifier = france_maginot scope = HUN }
+			remove_dynamic_modifier = { modifier = france_maginot scope = ROM }
+		}
+		complete_effect = {
+			
+			
+				add_timed_idea = { idea = GER_dismantle_maginot days = 270 }
+				
+			
+		}
+	}
+	GER_dismantle_czechoslovakian_forts = {
+
+		icon = generic_construction
+
+		available = {
+			#has_war = yes
+			controls_state = 69 # Sudetenland
+			controls_state = 74 # Eastern Sudetenland
+			controls_state = 9 # Bohemia
+			controls_state = 75 # Moravia
+		}
+
+		cost = 50
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 0
+		}
+		visible = {
+			#has_war = yes
+			controls_state = 69 # Sudetenland
+			controls_state = 74 # Eastern Sudetenland
+			controls_state = 9 # Bohemia
+			controls_state = 75 # Moravia
+		}
+		days_remove = 180
+		modifier = {
+			civilian_factory_use = 3
+		}
+		remove_effect = {
+			69 = {
+				set_building_level = {
+					type = bunker
+					level = 1
+					province = {
+						all_provinces = yes
+						limit_to_border = no
+						level > 1
+					}
+				}
+			}
+			74 = {
+				set_building_level = {
+					type = bunker
+					level = 1
+					province = {
+						all_provinces = yes
+						limit_to_border = no
+						level > 1
+					}
+				}
+			}
+			9 = {
+				set_building_level = {
+					type = bunker
+					level = 1
+					province = {
+						all_provinces = yes
+						limit_to_border = no
+						level > 1
+					}
+				}
+			}
+			75 = {
+				set_building_level = {
+					type = bunker
+					level = 1
+					province = {
+						all_provinces = yes
+						limit_to_border = no
+						level > 1
+					}
+				}
+			}
+			if = {
+				limit = {
+					72 = {
+						controller = {
+							OR = {
+								tag = ROOT
+								is_subject_of = ROOT
+							}
+						}
+					}
+					71 = {
+						controller = {
+							OR = {
+								tag = ROOT
+								is_subject_of = ROOT
+							}
+						}
+					}
+				}
+				72 = {
+					set_building_level = {
+						type = bunker
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_border = no
+							level > 1
+						}
+					}
+				}
+				71 = {
+					set_building_level = {
+						type = bunker
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_border = no
+							level > 1
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					70 = {
+						controller = {
+							OR = {
+								tag = ROOT
+								is_subject_of = ROOT
+							}
+						}
+					}
+				}
+				70 = {
+					set_building_level = {
+						type = bunker
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_border = no
+							level > 1
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					73 = {
+						controller = {
+							OR = {
+								tag = ROOT
+								is_subject_of = ROOT
+							}
+						}
+					}
+					664 = {
+						controller = {
+							OR = {
+								tag = ROOT
+								is_subject_of = ROOT
+							}
+						}
+					}
+				}
+				73 = {
+					set_building_level = {
+						type = bunker
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_border = no
+							level > 1
+						}
+					}
+				}
+				664 = {
+					set_building_level = {
+						type = bunker
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_border = no
+							level > 1
+						}
+					}
+				}
+			}
+		}
+		complete_effect = {
+			add_timed_idea = { idea = GER_dismantle_czechoslovakian_forts days = 180 }
+		}
+	}
+}

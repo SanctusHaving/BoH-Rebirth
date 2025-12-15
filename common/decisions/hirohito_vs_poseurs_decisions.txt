@@ -1,0 +1,2715 @@
+division_limits_WESTERN_WALL = {
+		western_wall_limit_active = {
+
+	  allowed = {
+	#date > 1940.09.01
+        }
+
+        visible = {
+	date > 1940.09.01
+        }
+		available = {
+		
+		division_limit_western_wall_active = yes
+	NOT = { has_country_flag = active_limit_WESTERN_WALL }
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+	
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		set_country_flag = active_limit_WESTERN_WALL
+		clr_country_flag = deactive_limit_WESTERN_WALL
+	ITA = {
+			735 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					851 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					21 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					19 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					23 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					30 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					14 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					15 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					785 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					29 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					6 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					35 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					7 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					36 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					56 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					59 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+				}
+				ROM = {
+			735 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					851 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					21 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					19 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					23 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					30 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					14 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					15 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					785 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					29 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					6 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					35 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					7 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					36 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					56 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					59 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+				}
+				GER = {
+			735 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					851 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					21 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					19 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					23 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					30 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					14 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					15 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					785 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					29 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					6 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					35 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					7 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					36 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					56 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					59 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+				}
+				HUN = {
+			735 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					851 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					21 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					19 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					23 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					30 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					14 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					15 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					785 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					29 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					6 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					35 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					7 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					36 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					56 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					59 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+				}
+				BUL = {
+				735 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					851 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					21 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					19 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					23 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					30 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					14 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					15 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					785 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					29 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					6 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					35 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					7 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					36 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					56 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					59 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+				}
+				FIN = {
+				735 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					851 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					21 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					19 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					23 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					30 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					14 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					15 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					785 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					29 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					6 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					35 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					7 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					36 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					56 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					59 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+				}
+		}
+
+	}
+	
+	western_wall_limit_deactive = {
+
+	  allowed = {
+	#date > 1940.09.01
+        }
+
+        visible = {
+	date > 1940.09.01
+        }
+		available = {
+	
+		division_limit_western_wall_deactive = yes
+	NOT = { has_country_flag =  deactive_limit_WESTERN_WALL}
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+		 
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		set_country_flag = deactive_limit_WESTERN_WALL
+		clr_country_flag = active_limit_WESTERN_WALL
+	ITA = {
+			735 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					851 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					21 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					19 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					23 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					30 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					14 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					15 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					785 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					29 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					6 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					35 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					7 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					36 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					56 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					59 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+				}
+				ROM = {
+			735 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					851 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					21 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					19 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					23 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					30 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					14 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					15 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					785 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					29 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					6 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					35 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					7 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					36 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					56 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					59 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+				}
+				GER = {
+			735 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					851 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					21 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					19 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					23 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					30 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					14 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					15 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					785 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					29 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					6 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					35 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					7 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					36 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					56 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					59 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+				}
+				HUN = {
+			735 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					851 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					21 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					19 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					23 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					30 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					14 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					15 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					785 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					29 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					6 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					35 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					7 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					36 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					56 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					59 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+				}
+				BUL = {
+				735 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					851 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					21 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					19 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					23 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					30 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					14 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					15 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					785 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					29 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					6 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					35 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					7 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					36 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					56 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					59 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+				}
+				VIC = {
+				735 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					851 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					21 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					19 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					23 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					30 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					14 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					15 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					785 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					29 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					6 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					35 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					7 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					36 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					56 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					59 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+				}
+		}
+
+	}
+}
+
+
+
+operations = {
+
+
+
+	
+		barb_autostart = {
+			icon = GFX_decision_generic_tank
+			days_mission_timeout = 1999
+			allowed = {
+			
+			}
+
+			visible = {
+				has_capitulated = yes
+			}
+
+			available = {
+				date > 1941.10.01
+			}
+		
+			fire_only_once = yes
+
+			complete_effect = {
+				GER = {
+					complete_national_focus = GER_ussr_war_goal		
+				}
+			}
+		}
+		
+		pacific_war_autostart = {
+			icon = GFX_decision_generic_tank
+			days_mission_timeout = 1999
+			allowed = {
+			
+			}
+
+			visible = {
+				has_capitulated = yes
+			}
+
+			available = {
+				date > 1941.09.01
+			}
+		
+			fire_only_once = yes
+
+			complete_effect = {
+				JAP = {
+					complete_national_focus = JAP_strike_on_the_southern_resource_area
+				}
+			}
+		}
+		
+		north_africa = {
+			icon = GFX_decision_generic_tank
+			allowed = {
+				tag = ITA
+			}
+
+			visible = {
+				GER = {
+					has_completed_focus = GER_around_maginot
+				}
+			}
+
+			available = {
+			}
+		
+			fire_only_once = yes
+
+			complete_effect = {
+				ITA = {
+					remove_ideas = peace_training 
+					remove_ideas = no_tradebacks
+					declare_war_on = { target = ENG type = take_state_focus }
+					declare_war_on = { target = FRA type = take_state_focus }
+				}
+			}
+		}
+	
+	vichy_france_annex_into_hvsp = {
+
+	  allowed = {
+			#date > 1939.09.01
+            tag = FRA
+        }
+
+        visible = {
+			original_tag = FRA
+        }
+		available = {
+			tag = FRA
+			FRA = { NOT = {controls_state = 16} }
+        }
+     
+
+	
+		remove_effect = {
+		}
+		fire_only_once = yes
+		days_mission_timeout = 1611
+		complete_effect = {
+		hidden_effect = {
+			
+		
+		FRA = {
+			army_experience = 999
+			load_focus_tree = FRE_free_france
+			remove_ideas = west_front_fra
+			add_state_core = 272
+			set_capital = { state = 272 }
+					add_offsite_building = { type = industrial_complex level = -15 }
+			add_offsite_building = { type = arms_factory level = -62}
+			
+          
+			
+		create_country_leader = {
+			name = "Charles de Gaulle"
+			desc = "POLITICS_CHARLES_DE_GAULLE_DESC"
+			picture = "Portrait_France_Charles_De_Gaulle.dds"
+			expire = "1965.1.1"
+			ideology = conservatism
+		}
+
+		retire_country_leader = yes
+		
+		remove_ideas = FRA_protected_by_the_maginot_line
+		remove_ideas = FRA_victors_of_wwi
+		add_equipment_to_stockpile = { type = train_equipment amount = 200 }
+		add_equipment_to_stockpile = { type = convoy amount = 700 }
+		add_equipment_to_stockpile = { type = armored_car_equipment amount = 1000 }
+		add_equipment_to_stockpile = { type = motorized_equipment amount = 3000 }
+		add_equipment_to_stockpile = { type = anti_air_equipment amount = 1000 }
+		add_equipment_to_stockpile = { type = anti_tank_equipment amount = 1000 }
+		add_equipment_to_stockpile = { type = artillery_equipment amount = 1500 }
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 40000}
+		add_equipment_to_stockpile = { type = support_equipment amount = 1500 }
+		
+			set_technology = { naval_base_construction = 1 }
+	}
+	GER = {
+	complete_national_focus = push_france
+	
+	transfer_state = 19
+	transfer_state = 23
+	transfer_state = 30
+	transfer_state = 14
+	transfer_state = 15
+	transfer_state = 785
+	transfer_state = 29
+	transfer_state = 16
+	transfer_state = 24
+	transfer_state = 27
+	transfer_state = 18
+	transfer_state = 17
+	transfer_state = 28
+	}
+		
+	VIC = {
+		transfer_state = 31
+		add_state_core = 31
+		transfer_state = 25
+		transfer_state = 33
+		transfer_state = 26
+		transfer_state = 22
+		transfer_state = 20
+		
+	
+	
+	if = {
+		limit = {
+			NOT = { ITA = {controls_state = 32}}
+		}
+		
+		transfer_state = 32
+	}
+	
+	if = {
+		limit = {
+			NOT = { ITA = {controls_state = 21}}
+		}
+		transfer_state = 21
+	}
+	
+	if = {
+		limit = {
+			NOT = { ITA = {controls_state = 851}}
+		}
+		transfer_state = 851
+	}
+	if = {
+		limit = {
+			NOT = { ITA = {controls_state = 1}}
+		}
+		transfer_state = 1
+	}
+		
+		
+	if = {
+		limit = {
+			ITA = {
+				controls_state = 735
+			}
+		}
+		ITA = {
+			transfer_state = 735
+		}
+	}
+	if = {
+		limit = {
+			ITA = {
+				controls_state = 851
+			}
+		}
+		ITA = {
+			transfer_state = 851
+		}
+	}
+	if = {
+		limit = {
+			ITA = {
+				controls_state = 1
+			}
+		}
+		ITA = {
+			transfer_state = 1
+		}
+	}
+	if = {
+		limit = {
+			ITA = {
+				controls_state = 32
+			}
+		}
+		ITA = {
+			transfer_state = 32
+		}
+	}
+	if = {
+		limit = {
+			ITA = {
+				controls_state = 21
+			}
+		}
+		ITA = {
+			transfer_state = 21
+		}
+	}
+	
+
+	
+	add_state_core = 25
+	add_state_core = 33
+	add_state_core = 26
+	add_state_core = 22
+	add_state_core = 20
+	add_state_core = 32
+	add_state_core = 21
+	add_state_core = 851
+	add_state_core = 1
+							
+		33 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 5
+					instant_build = yes
+				}
+			}
+		25 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 5
+					instant_build = yes
+				}
+			}
+		22 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 5
+					instant_build = yes
+				}
+			}
+	
+		
+			set_cosmetic_tag = vichy_france
+				set_politics = { 
+					ruling_party = fascism
+					elections_allowed = no
+				}	
+								add_popularity = { ideology = fascism popularity = 1 }
+		create_country_leader = {
+			name = "Phillipe Petain"
+			desc = ""
+			picture = "gfx/leaders/VIC/Portrait_France_Philippe_Petain.dds"
+			expire = "1965.1.1"
+			ideology = fascism_ideology
+		}
+		add_ideas = SOV_collectivized_society
+
+
+	every_state = {remove_dynamic_modifier = {modifier = main_buildings_banned }}
+	}
+	add_timed_idea = {idea = bezumie days = 180}
+	give_military_access = GER				
+	}
+	
+	ENG = {
+					transfer_state = 538
+					transfer_state = 295
+					transfer_state = 718
+					transfer_state = 890
+					transfer_state = 888
+					transfer_state = 889
+					transfer_state = 768
+					transfer_state = 769
+					transfer_state = 540
+					transfer_state = 891
+					transfer_state = 892
+					transfer_state = 897
+					transfer_state = 896
+					transfer_state = 544
+
+	}
+	
+	WST = {
+					transfer_state = 461
+					transfer_state = 462
+					transfer_state = 513
+					transfer_state = 459
+					transfer_state = 460
+	if = {
+		limit = {
+			ITA = {
+				controls_state = 458
+			}
+		}
+		ITA = {
+			transfer_state = 458
+		}
+	}
+	if = {
+		limit = {
+			ITA = {
+				controls_state = 665
+			}
+		}
+		ITA = {
+			transfer_state = 665
+		}
+	}
+	
+
+	}
+		}
+	
+		}
+
+	}
+
+	das_reich = {
+	  allowed = { tag = GER }
+        visible = { tag = GER tag = ROM }
+		available = {tag = GER tag = ROM date > 1940.06.01 }    
+		days_mission_timeout = 1611
+		fire_only_once = yes	
+		remove_effect = { }
+		complete_effect = {		
+			GER ={ add_ideas = {GER_rebuild_the_nation}}
+			ROM ={ add_ideas = {GER_rebuild_the_nation}}			
+		}
+	}
+
+	
+	air_payment = {
+
+	  allowed = {
+	 # date > 1938.09.01
+	
+            tag = ENG
+			 tag = FRA
+			  tag = GER
+			   tag = ITA
+        }
+
+        visible = {
+		  tag = ENG
+			 tag = FRA
+			  tag = GER
+			   tag = ITA
+         
+	
+        }
+		available = {
+             tag = ENG
+			
+		date > 1938.09.01
+	
+        }
+
+     
+
+		days_mission_timeout = 973
+		fire_only_once = yes
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		
+			ENG = { add_timed_idea = { idea = YUG_air_payment    days = 180 }  }
+		    GER = { add_timed_idea = { idea = YUG_air_payment    days = 180 }  }
+			ITA = { add_timed_idea = { idea = YUG_air_payment    days = 180 }  }
+			FRA = { add_timed_idea = { idea = YUG_air_payment    days = 180 }  }
+			
+		}
+
+	}
+	
+ JAP_panay_incident = {
+        icon = GFX_decision_generic_tank
+days_mission_timeout = 830
+        allowed = {
+            tag = JAP
+        }
+
+        visible = {
+            tag = JAP
+        }
+
+     available = {
+   	date > 1938.02.01
+        }
+		
+        fire_only_once = yes
+
+        complete_effect = {
+              add_political_power = -100
+			}
+
+	}
+
+  USA_panay_incident = {
+        icon = GFX_decision_generic_tank
+days_mission_timeout = 830
+        allowed = {
+            tag = USA
+        }
+
+        visible = {
+            tag = USA
+        }
+
+     available = {
+   	date > 1938.02.01
+        }
+		
+        fire_only_once = yes
+
+        complete_effect = {
+              add_political_power = 100
+			}
+
+	}
+	
+	 steal_german_anti_tank_research = {
+        icon = GFX_decision_generic_tank
+
+        allowed = {
+            tag = ENG
+        }
+        available = { has_tech = antitank2}
+        visible = {
+               tag = ENG
+        	 486 = { CONTROLLER = { tag = VEN } } 
+        }
+
+        fire_only_once = yes
+
+        complete_effect = {
+            add_tech_bonus = {
+                name = SOV_soviet_artillery_tech_bonus_name_default
+                bonus = 1.0
+                uses = 2
+                category = artillery
+            }
+        }
+    }
+	
+	
+	
+	
+
+        
+    
+	
+	
+	
+
+			
+	steal_vichy_resources = {
+        icon = GFX_decision_generic_tank
+
+        allowed = {
+            tag = ITA
+        }
+        available = { 
+			has_country_flag = vic_annexed
+		}
+        visible = {
+               tag = ITA
+        	 
+        }
+
+        fire_only_once = yes
+
+        complete_effect = {
+			WST = { give_resource_rights = { receiver = VIC state = 181 } }
+        }
+    }
+	
+			
+
+			
+assume_control_vichy = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ITA
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+		visible = {
+            tag = ITA
+        }
+        available = {
+			date > 1941.01.01
+            VIC = { is_ai = yes }
+        }
+
+
+
+        complete_effect = {
+					
+			 ITA = {
+			 set_country_flag = vic_annexed
+				159 = { add_extra_state_shared_building_slots = 25 }
+				158 = { add_extra_state_shared_building_slots = 25 }
+				161 = { add_extra_state_shared_building_slots = 25 }
+				162 = { add_extra_state_shared_building_slots = 25 }
+				160 = { add_extra_state_shared_building_slots = 25 }
+				157 = { add_extra_state_shared_building_slots = 25 }
+				2 = { add_extra_state_shared_building_slots = 25 }
+				159 = { add_building_construction = { type = industrial_complex level = 38 instant_build = yes} }
+				159 = { add_building_construction = { type = arms_factory level = 20 instant_build = yes} }
+			add_ideas = more_people
+                set_autonomy = {
+		target = VIC	
+		autonomous_state = autonomy_reichsprotectorate
+		freedom_level = 0.1
+	}
+	}
+		VIC = {						
+	
+		VIC = { declare_war_on = { target = POL type = take_state_focus }  }
+		VIC = { declare_war_on = { target = ENG type = take_state_focus }  }
+		VIC = { declare_war_on = { target = CAN type = take_state_focus }  }
+		VIC = { declare_war_on = { target = RAJ type = take_state_focus }  }
+		VIC = { declare_war_on = { target = AST type = take_state_focus }  }
+		VIC = { declare_war_on = { target = NZL type = take_state_focus }  }
+		VIC = { declare_war_on = { target = SAF type = take_state_focus }  }
+				break_embargo = ITA
+				send_embargo = ROM
+				send_embargo = GER
+				send_embargo = JAP
+					add_opinion_modifier = {
+						target = ITA
+						modifier = revoke_embargo
+					}
+					
+		add_ideas = VIC_opened_economy
+		complete_national_focus = VIC_diverse_econ
+		complete_national_focus = VIC_mil
+		complete_national_focus = VIC_war_econ_prep
+		complete_national_focus = VIC_modern_facs
+		complete_national_focus = VIC_large_facs
+		complete_national_focus = VIC_large_facs_2
+		complete_national_focus = VIC_expand_mil_facs
+		complete_national_focus = VIC_focus_naVICsa
+		complete_national_focus = VIC_VICal_mil_facs
+		}
+
+		
+	
+        set_technology = {mechanised_infantry = 1}
+				
+		set_technology = {tech_military_police = 1}
+		
+		set_technology = {tech_military_police2 = 1}
+		
+		set_technology = {tech_maintenance_company = 1}
+		
+		set_technology = {tech_maintenance_company2 = 1}
+		
+		set_technology = {tech_field_hospital = 1}
+		
+		set_technology = {tech_field_hospital2 = 1}
+		
+		set_technology = {tech_logistics_company = 1}
+		
+		set_technology = {tech_logistics_company2 = 1}
+		
+		set_technology = {antitank1 = 1}
+		
+		set_technology = {antitank2 = 1}
+		
+		set_technology = {antitank3 = 1}
+		
+		set_technology = {antitank4 = 1}
+		
+		set_technology = {advanced_light_tank_chassis = 1}
+		
+		set_technology = {improved_light_tank_chassis = 1}
+		
+		set_technology = {basic_medium_tank_chassis = 1}
+		
+		set_technology = {improved_medium_tank_chassis = 1}
+		
+		set_technology = {basic_heavy_tank_chassis = 1}
+		
+		set_technology = {improved_heavy_tank_chassis = 1}
+		
+		set_technology = {armor_tech_1 = 1}
+		
+		set_technology = {armor_tech_2 = 1}
+		
+		set_technology = {engine_tech_1 = 1}
+		
+		set_technology = {engine_tech_2 = 1}
+		
+		create_equipment_variant = {
+						name = "Italian Gambit"
+						type = heavy_tank_chassis_2
+						design_team = mio:ITA_fiat_organization
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_high_velocity_cannon_3
+							turret_type_slot = tank_heavy_two_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = heavy_tank_radio_3
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 10
+						}
+						icon = "GFX_SOV_advanced_heavy_tank_medium"
+						
+						
+					}
+	create_equipment_variant = {
+				name = "Improved italian mid Tonk"
+						type = light_tank_chassis_3
+						design_team = mio:ITA_fiat_organization
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_high_velocity_cannon
+							turret_type_slot = tank_light_three_man_tank_turret
+							suspension_type_slot = tank_interleaved_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_gasoline_engine
+							special_type_slot_1 = tank_radio_3
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor	
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 10
+							tank_nsb_armor_upgrade = 12
+						}
+					icon = "GFX_SOV_advanced_heavy_tank_medium"
+				
+		}			
+					load_oob = "italy_vichy_sat"
+
+            }
+        }        
+	
+change_tag_to_sov = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = FRA
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+		visible = {
+            tag = FRA
+        }
+        available = { 
+			date > 1939.11.01
+            FRA = { is_ai = no }
+        }
+
+        complete_effect = {
+			random_country = {
+				limit = {
+					tag = SOV
+			     }
+				change_tag_from = FRA
+			
+			}
+
+            }
+        }
+	change_tag_to_eng = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = FRA
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+		visible = {
+            tag = FRA
+        }
+        available = { 
+			date > 1939.11.01
+            FRA = { is_ai = no }
+        }
+
+
+
+        complete_effect = {
+			random_country = {
+				limit = {
+					tag = ENG
+			     }
+				change_tag_from = FRA
+			
+			}
+ 
+            }
+        }
+assume_control_FRANCE = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ENG
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+visible = {
+            tag = ENG
+        }
+        available = { 
+			FRA = { has_capitulated = yes }
+			OR = {
+				NOT = { country_exists = CAN }
+				NOT = { country_exists = AST } 
+		    }
+            FRA = { is_ai = yes }
+        }
+
+        targets = {FRA}
+
+        complete_effect = {
+			add_offsite_building = { type = industrial_complex level = 8 }
+			add_offsite_building = { type = arms_factory level = 8 }
+            ENG = {
+                annex_country = {
+                    target = FRA
+                    transfer_troops = yes
+                }
+            #every_state = { limit = { is_core_of = FRA is_controlled_by = ENG } add_compliance = 100 }   
+            }
+            }
+        }
+		
+		can_assume_control_FRANCE = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = CAN
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+visible = {
+            tag = CAN
+        }
+        available = {
+			FRA = { has_capitulated = yes }
+            FRA = { is_ai = yes }
+        }
+
+        targets = {FRA}
+
+        complete_effect = {
+				add_offsite_building = { type = industrial_complex level = 8 }
+				add_offsite_building = { type = arms_factory level = 8 }
+            CAN = {
+                annex_country = {
+                    target = FRA
+                    transfer_troops = yes
+                }
+           #every_state = { limit = { is_core_of = FRA is_controlled_by = CAN } add_compliance = 100 }   
+            }
+            }
+        }
+			AST_assume_control_FRANCE = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = AST
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+visible = {
+            tag = AST
+        }
+        available = {
+			FRA = { has_capitulated = yes }
+		NOT = { country_exists = CAN }
+            FRA = { is_ai = yes }
+        }
+
+        targets = {FRA}
+
+        complete_effect = {
+				add_offsite_building = { type = industrial_complex level = 8 }
+				add_offsite_building = { type = arms_factory level = 8 }
+            AST = {
+                annex_country = {
+                    target = FRA
+                    transfer_troops = yes
+                }
+           #every_state = { limit = { is_core_of = FRA is_controlled_by = AST } add_compliance = 100 }   
+            }
+            }
+        }
+
+		assume_control_ENGLAND = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = USA
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+visible = {
+            tag = USA
+        }
+        available = {
+            ENG = { is_ai = yes }
+        }
+
+        targets = {ENG}
+
+        complete_effect = {
+			add_state_core = 126
+            USA = {
+			add_research_slot = 1
+			add_to_tech_sharing_group = commonwealth_research
+                annex_country = {
+                    target = ENG
+                    transfer_troops = yes
+                }
+           #every_state = { limit = { is_core_of =ENG is_controlled_by = USA } add_compliance = 100 }   
+            }
+            }
+        }
+   
+
+   
+ 
+    assume_control_new_zealand = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = AST 
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {
+		NZL = { has_completed_focus = NZL_think_big }
+		ENG = { has_completed_focus = uk_new_zealand_focus}
+            NZL = { is_ai = yes }
+        }
+
+		targets = {NZL}
+
+        complete_effect = {
+            AST = {
+                annex_country = {
+                    target = NZL
+                    transfer_troops = yes
+                }
+		add_state_core = 284
+		add_state_core = 723		
+            }
+        }
+    }
+	
+	assume_control_new_zealand_can = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = CAN 
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {
+		NOT = {country_exists = AST}
+		NZL = { has_completed_focus = NZL_think_big }
+		ENG = { has_completed_focus = uk_new_zealand_focus}
+            NZL = { is_ai = yes }
+        }
+
+		targets = {NZL}
+
+        complete_effect = {
+            CAN = {
+                annex_country = {
+                    target = NZL
+                    transfer_troops = yes
+                }
+		add_state_core = 284
+		add_state_core = 723		
+            }
+        }
+    }
+		
+	assume_control_canada = {
+         icon = generic_operation
+
+        allowed = {
+			original_tag = ENG
+		}
+		available = { 
+			CAN = { is_ai = yes }
+		}
+
+        complete_effect = {
+			if = { limit = { has_global_flag = with_asia_game } remove_ideas = african_fight_eng }
+            ENG = {
+                annex_country = {
+                    target = CAN
+                    transfer_troops = yes				
+                }			
+			#every_state = { limit = { is_core_of = CAN is_controlled_by = ENG } add_compliance = 100 }   						
+            }
+		
+			276 = {
+				add_resource = {
+					type = aluminium
+					amount = 90
+				}
+			}
+			add_tech_bonus = {
+				name = CAN_cmp_truck
+				ahead_reduction = 2
+				bonus = 3.0
+				uses = 1
+				category = motorized_equipment
+			}
+		}		    
+    }
+
+		 AST_assume_control_canada = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = AST
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {
+		
+		ENG = { has_completed_focus = uk_canada_focus}
+            CAN = { is_ai = yes }
+		
+			date > 1937.01.01
+		
+        }
+
+		targets = {CAN}
+
+        complete_effect = {
+	
+            AST = {
+                annex_country = {
+                    target = CAN
+                    transfer_troops = yes					
+                }			
+			#every_state = { limit = { is_core_of = CAN is_controlled_by = AST } add_compliance = 100 }   
+				add_state_core = 276
+				add_state_core = 468
+				add_state_core = 465
+				add_state_core = 464
+				add_state_core = 860
+				add_state_core = 863
+				add_state_core = 862
+				add_state_core = 861
+				add_state_core = 466
+				add_state_core = 682
+				add_state_core = 761
+				add_state_core = 467
+				add_state_core = 867
+				add_state_core = 683
+				add_state_core = 472
+				add_state_core = 469
+				add_state_core = 865
+				add_state_core = 470
+				add_state_core = 473
+				add_state_core = 740
+				add_state_core = 739
+				add_state_core = 471
+				add_state_core = 864
+            }
+		
+			276 = {
+				add_resource = {
+					type = aluminium
+					amount = 90
+				}
+			}
+			add_tech_bonus = {
+				name = CAN_cmp_truck
+				ahead_reduction = 2
+				bonus = 3.0
+				uses = 1
+				category = motorized_equipment
+			}
+			add_research_slot = 1
+		}
+		    
+        }
+ 
+    
+		   assume_control_south_africa = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ENG
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+         visible = { 
+		  country_exists = SAF
+		  }
+        available =
+		{
+		 country_exists = SAF
+            SAF = { is_ai = yes }
+			
+			date > 1937.01.01
+			
+		
+        }
+
+		targets = {SAF}
+
+        complete_effect = {
+		ENG = { create_equipment_variant = {
+						name = "UF-2"
+						type = heavy_tank_chassis_1
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_heavy_cannon
+							turret_type_slot = tank_heavy_two_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = wet_ammo_storage
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = secondary_turret_small_cannon
+							special_type_slot_4 = secondary_turret_small_cannon
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 4
+							tank_nsb_armor_upgrade = 4
+						}
+						icon = "GFX_SOV_advanced_heavy_tank_medium"
+						
+					}
+					add_equipment_to_stockpile = { type = heavy_tank_chassis_1 amount = 800 producer = ENG variant_name = "UF-2" }
+					}
+					
+		add_tech_bonus = {
+				name = saf_tank_bonus
+				bonus = 1
+				uses = 1
+				technology = improved_medium_tank_chassis
+				technology = improved_heavy_tank_chassis
+			}
+			add_tech_bonus = {
+				name = saf_antitank_bonus
+				bonus = 1
+				uses = 1
+				technology = antitank2
+				technology = antitank3
+			}
+			add_research_slot = 1
+		remove_ideas = playable_saf
+		add_timed_idea = {idea = egypt_tanks days = 960}
+            ENG = {
+                annex_country = 
+				{
+                    target = SAF
+                    transfer_troops = yes				
+                }			
+			#every_state = { limit = { is_core_of = SAF is_controlled_by = ENG } add_compliance = 100 }   
+
+            }
+
+		    }
+        }
+ 
+    assume_control_british_raj = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ENG
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {		
+				RAJ = { is_ai = yes }
+				date > 1937.06.01
+        }
+
+		targets = {RAJ}
+
+        complete_effect = {
+			add_ideas = british_indian_discount
+            ENG = {
+			add_manpower = 1000000
+                annex_country = {
+                    target = RAJ
+                    transfer_troops = yes
+                }			
+			#every_state = { limit = { is_core_of = RAJ is_controlled_by = ENG } add_compliance = 100 }   
+			add_state_core = 428
+				add_state_core = 433
+				add_state_core = 439
+				add_state_core = 438
+				add_state_core = 437
+				add_state_core = 429
+				add_state_core = 436
+				add_state_core = 427
+				add_state_core = 425
+				add_state_core = 423
+				add_state_core = 424
+				add_state_core = 426
+				add_state_core = 435
+				add_state_core = 431
+				add_state_core = 430
+				add_state_core = 432
+				add_state_core = 434
+			add_ideas = RAJ_agrarian_society_2
+			
+			add_research_slot = 1
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 500
+				producer = ENG
+			}
+			
+
+		    }
+        }
+	}
+
+    assume_control_australia_CAN = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = CAN
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {
+				AST = { is_ai = yes }
+				date > 1937.06.01
+        }
+
+		targets = {AST}
+
+        complete_effect = {
+		
+            CAN = {		
+                annex_country = {
+                    target = AST
+                    transfer_troops = yes
+                }		
+
+				#every_state = { limit = { is_core_of = AST is_controlled_by = CAN } add_compliance = 100 }         
+			}
+			add_state_core = 285
+			add_state_core = 517
+			add_state_core = 518
+			add_state_core = 519
+			add_state_core = 871
+			add_state_core = 522
+			add_state_core = 870
+			add_state_core = 520
+			add_state_core = 872
+			add_state_core = 521
+			add_state_core = 873
+			add_state_core = 523
+			add_state_core = 737
+			add_state_core = 634
+			
+		} 	
+	}
+ 
+    assume_control_australia = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ENG
+        }
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        available = {
+            AST = { is_ai = yes }
+			date > 1937.06.01
+        }
+
+		targets = {AST}
+
+        complete_effect = {
+            ENG = {		
+                set_autonomy = {
+					target = AST
+					autonomous_state = autonomy_integrated_puppet
+					freedom_level = 0.35
+				}	
+				set_autonomy = {
+					target = NZL
+					autonomous_state = autonomy_integrated_puppet
+					freedom_level = 0.35
+				}
+				#every_state = { limit = { is_core_of = AST is_controlled_by = ENG } add_compliance = 100 }      
+			}
+				if = { limit = { has_global_flag = with_asia_game } remove_ideas = african_fight_eng }
+				hidden_effect = {
+				870 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG } add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				870 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				520 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				520 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				914 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				914 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				872 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				872 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				915 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				915 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				522 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				522 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				871 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				871 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				521 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				521 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				285 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				285 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				519 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				519 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				517 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				517 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				518 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				518 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				723	 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG } add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				723 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				284 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} } 	
+				284 = {   add_dynamic_modifier = { modifier = australia_def_2 scope = ENG}  add_dynamic_modifier = { modifier = australia_def_2 scope = USA} } 
+				
+				669 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				956 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				955 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				952 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				954 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				953 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				737 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				523 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				634 = {   add_dynamic_modifier = { modifier = australia_def  scope = ENG }  add_dynamic_modifier = { modifier = australia_def scope = USA} }
+				}
+		} 	
+	}
+	
+	# ZMM: Spawn units to prevent instant ENG cap
+	mobilize_mainland_garrison = {
+		allowed = {
+            tag = ENG
+        }
+		available = {
+            NOT = {
+				controls_state = 118
+				controls_state = 116
+				controls_state = 183
+				controls_state = 446
+				controls_state = 453
+			}
+		
+        }
+		visible = {
+            tag = ENG
+        }
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+            factor = 0
+        }
+		
+		days_remove = 180
+		modifier = {
+			consumer_goods_expected_value = 0.15
+		}
+		
+		complete_effect = {
+		army_experience = 999
+		set_technology = {tech_engineers2 = 1}
+		set_technology = {mechanised_infantry = 1}
+		set_technology = {improved_heavy_tank_chassis = 1}
+		create_equipment_variant = {
+						name = "UF-13"
+						type = light_tank_chassis_1
+						design_team = mio:ENG_vickers_armstrong_eng_organization
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_high_velocity_cannon
+							turret_type_slot = tank_light_three_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = expanded_fuel_tank
+							special_type_slot_2 = expanded_fuel_tank
+							special_type_slot_3 = empty
+							special_type_slot_4 = empty
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 0
+						}
+						icon = "GFX_SOV_advanced_heavy_tank_medium"
+						
+					}
+	create_equipment_variant = {
+				name = "eng_spawn_heavy"
+						type = heavy_tank_chassis_2
+						design_team = mio:ENG_vickers_armstrong_eng_organization
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_heavy_cannon_2
+							turret_type_slot = tank_heavy_two_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = heavy_tank_radio_3
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 4
+						}
+					icon = "GFX_SOV_advanced_heavy_tank_medium"
+		}			
+	create_equipment_variant = {
+				name = "eng_spawn_medium"
+						type = medium_tank_chassis_2
+						design_team = mio:ENG_vickers_armstrong_eng_organization
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_medium_cannon
+							turret_type_slot = tank_medium_two_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_3
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 4
+						}
+					icon = "GFX_SOV_advanced_heavy_tank_medium"
+		}
+		create_equipment_variant = {
+						name = "UF-11"
+						type = medium_tank_flame_chassis_0
+						design_team = mio:ENG_vickers_armstrong_eng_organization
+						parent_version = 0
+						modules = {
+							main_armament_slot = flamethrower
+							turret_type_slot = tank_light_one_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = expanded_fuel_tank
+							special_type_slot_2 = expanded_fuel_tank
+							special_type_slot_3 = expanded_fuel_tank
+							special_type_slot_4 = empty
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 0
+						}
+						icon = "GFX_SOV_advanced_heavy_tank_medium"
+						
+					}
+
+					
+					
+			load_oob = "ENG_mainland_garrison_spawnin"
+		}
+	}
+
+	mobilize_mgibrazyana_garrison = {
+		allowed = {
+            tag = ENG
+        }
+		available = {
+			date > 1939.08.01
+        }
+		visible = {
+            tag = ENG
+        }
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+            factor = 0
+        }
+		
+		days_remove = 180
+		modifier = {
+			consumer_goods_expected_value = 0.07
+		}
+		
+		complete_effect = {
+		army_experience = 999
+		set_technology = {tech_engineers2 = 1}
+		set_technology = {mechanised_infantry = 1}
+		set_technology = {improved_heavy_tank_chassis = 1}
+
+	create_equipment_variant = {
+				name = "eng_spawn_heavy"
+						type = heavy_tank_chassis_2
+						design_team = mio:ENG_vickers_armstrong_eng_organization
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_heavy_cannon_2
+							turret_type_slot = tank_heavy_two_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = heavy_tank_radio_3
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 4
+						}
+					icon = "GFX_SOV_advanced_heavy_tank_medium"
+		}			
+
+
+					
+					
+			load_oob = "gibrazyana_spawnin"
+		}
+	}
+	
+	
+   assume_control_hungary = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ROM
+        }
+
+        available = {
+            HUN = { is_ai = yes }
+	
+			date > 1938.06.01
+        }
+
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        visible = {
+            tag = ROM
+        }
+
+        targets = {HUN}
+
+        complete_effect = { set_cosmetic_tag = greater_romania
+		154 = { 	add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}}
+				43 = { 	add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}}
+				155 = { 	add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}}
+            ROM = {
+			 annex_country = {
+                    target = HUN
+                    transfer_troops = yes
+                }
+				#every_state = { limit = { is_core_of = HUN is_controlled_by = ROM } add_compliance = 100 }         
+			}
+		}
+    }
+
+   assume_control_bulgaria = {
+        # icon = generic_operation
+
+        allowed = {
+            tag = ROM
+        }
+
+        available = {
+            BUL = { is_ai = yes }
+		
+			date > 1938.06.01
+		
+        }
+
+        fire_only_once = yes
+
+        cost = 0
+
+        ai_will_do = {
+            factor = 0
+        }
+
+        visible = {
+            tag = ROM
+        }
+
+        targets = {BUL}
+
+        complete_effect = {
+		set_cosmetic_tag = greater_romania
+		48 = { 	add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}}
+				801 = { 	add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}}
+				211 = { 	add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}}
+				212 = { 	add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}}
+            ROM = {
+         	
+				annex_country = {
+                    target = BUL
+                    transfer_troops = yes
+                }	
+					#every_state = { limit = { is_core_of = BUL is_controlled_by = ROM } add_compliance = 100 }         				
+				}
+		}
+    }
+
+
+assume_control_romania= {
+        # icon = generic_operation
+
+        allowed = {
+            tag = GER
+        }
+
+        available = {
+            ROM = { is_ai = yes }		
+			date > 1939.09.01
+		
+        }
+
+        fire_only_once = yes
+
+        cost = 0
+        ai_will_do = {
+            factor = 0
+        }
+
+        visible = {
+            tag = GER
+        }
+
+        targets = {ROM}
+
+        complete_effect = {
+			add_offsite_building = { type = arms_factory level = -30 }
+       		GER = {		
+                annex_country = {
+                    target = ROM
+                    transfer_troops = yes
+                }		
+				annex_country = {
+                    target = BUL
+                    transfer_troops = yes
+                }
+				annex_country = {
+                    target = HUN
+                    transfer_troops = yes
+                }
+				
+				#every_state = { limit = { is_core_of = ROM is_controlled_by = GER } add_compliance = 100 }    
+			}
+			
+    }
+}
+ 
+
+
+
+
+
+
+
+
+
+
+
+	SOV_assist_republican_spain = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+
+		fire_only_once = yes
+
+		days_remove = 70
+
+		cost = 0
+
+		available = {
+			date > 1938.06.01
+			}
+
+		modifier = {}
+
+		visible = {
+			AND = {  
+				tag = SOV 
+			}
+        }
+		remove_effect = {
+			SOV = {
+				army_experience = 300
+				add_timed_idea = { idea = SPR_seized_spanish_gold_reserves days = 365 }
+			}
+		}
+        complete_effect = {
+            SOV = {
+                add_political_power = -100
+            }
+        }
+	}
+	
+	Spanish_civil_war_FIN = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+
+		fire_only_once = yes
+		cost = 100
+
+		available = {
+			date > 1936.06.01
+			}
+
+		modifier = {}
+		visible = {
+			AND = {  
+				tag = FIN 
+			}
+		}
+		
+        complete_effect = {
+            FIN = {
+				add_war_support = 0.26
+            }
+        }
+
+	}
+	
+	Spanish_civil_war_GLOBAL = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+		fire_only_once = yes
+		cost = 100
+
+		available = {
+			date > 1936.06.01
+		}
+		
+		modifier = {}
+		visible = {
+			AND = {
+				is_ai = no
+				NOT = {
+					tag = SOV
+					tag = FIN
+				}
+			}
+        }
+		
+        complete_effect = {
+			add_war_support = 0.11
+        }
+	}
+	
+	JAP_island_spawnin = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+		fire_only_once = yes
+		cost = 0
+
+		available = {
+			 date > 1940.01.01
+			original_tag = JAP
+			has_full_control_of_state = 645
+			has_full_control_of_state = 648
+			has_full_control_of_state = 633
+			has_full_control_of_state = 684
+			has_full_control_of_state = 646
+			has_full_control_of_state = 647
+			has_manpower > 1039500
+		}
+		
+		
+		visible = {
+			original_tag = JAP
+        }
+		
+        complete_effect = {
+			load_oob = "JAP_islands_spawnin"
+			JAP = {
+				add_manpower = -1039500
+			}
+        }
+	}
+	
+	USA_island_spawnin = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+		fire_only_once = yes
+		cost = 0
+
+		available = {
+		
+			original_tag = USA
+		}
+		
+		
+		visible = {
+			has_full_control_of_state = 629
+			has_full_control_of_state = 630
+			has_full_control_of_state = 631
+			has_full_control_of_state = 632
+			has_full_control_of_state = 727
+			has_full_control_of_state = 642
+			has_full_control_of_state = 638
+			original_tag = USA
+			date > 1940.01.01`
+        }
+		
+        complete_effect = {
+			load_oob = "usa_islands_spawnin"
+        }
+	}
+		ENG_island_spawnin = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+		fire_only_once = yes
+		cost = 0
+
+		available = {
+			has_full_control_of_state = 447
+			has_full_control_of_state = 454
+			has_full_control_of_state = 183
+			has_full_control_of_state = 116
+			has_full_control_of_state = 118
+			has_manpower > 1000800
+			original_tag = ENG
+		}
+		
+		
+		visible = {
+			original_tag = ENG
+        }
+		
+        complete_effect = {
+			load_oob = "eng_no_asia_islands_spawnin"
+        	ENG = {
+				add_manpower = -1000800
+			}
+		}
+	}
+	#	ITA_island_spawnin = {
+	#	icon = GFX_decision_category_spr_civil_war_offensives
+	#	fire_only_once = yes
+	#	cost = 0
+
+	#	available = {
+	#		has_full_control_of_state = 448
+	#		has_full_control_of_state = 458
+	#		has_full_control_of_state = 450
+	#		has_full_control_of_state = 663
+	#		has_full_control_of_state = 451
+	#		has_full_control_of_state = 182
+	#		has_full_control_of_state = 164
+	#		has_full_control_of_state = 187
+	#		original_tag = ITA
+	#		has_manpower > 1465200
+	#	}
+		
+		
+	#	visible = {
+	#		original_tag = ITA
+      #  }
+		
+     #   complete_effect = {
+	#		load_oob = "ita_no_asia_islands_spawnin"
+	#		ITA = {
+	#			add_manpower = -1465200
+	#		}
+    #   }
+	#}
+}
+
+#changes_in_mod = { 
+#   about_mod = {
+#		icon = GFX_decision_category_spr_civil_war_offensives
+#
+#
+#		available = {
+#		
+#			}
+#
+#		modifier = {}
+#  visible = {
+#
+#            }
+#		
+#        complete_effect = {
+#           ROOT ={ country_event = boh.2 }
+#
+#            }
+#
+#	    }
+#		
+#		what_has_changed_in_fashion = {
+#		icon = GFX_decision_category_spr_civil_war_offensives
+#
+#
+#		available = {
+#		
+#			}
+#
+#		modifier = {}
+#  visible = {
+#
+#            }
+#		
+#        complete_effect = {
+#            ROOT = {country_event  = boh.3 }
+#
+#            }
+#
+#	    }
+#		
+#		changes_in_fleet = {
+#		icon = GFX_decision_category_spr_civil_war_offensives
+#
+#
+#		available = {
+#		
+#			}
+#
+#		modifier = {}
+#  visible = {
+#
+#            }
+#		
+#        complete_effect = {
+#            ROOT = {country_event  = boh.4 }
+#
+#            }
+#
+#	    }
+#		
+#		changes_in_air = {
+#		icon = GFX_decision_category_spr_civil_war_offensives
+#
+#
+#		available = {
+#		
+#			}
+#
+#		modifier = {}
+#  visible = {
+#
+#            }
+#		
+#        complete_effect = {
+#            ROOT = {country_event  = boh.11 }
+#
+#            }
+#
+#	    }
+#		
+#		changes_in_techs = {
+#		icon = GFX_decision_category_spr_civil_war_offensives
+#
+#
+#		available = {
+#		
+#			}
+#
+#		modifier = {}
+#  visible = {
+#
+#            }
+#		
+#        complete_effect = {
+#            ROOT = {country_event  = boh.7 }
+#
+#           }
+#
+#	    }
+#		
+#		
+#	 
+#	}
+	
+	

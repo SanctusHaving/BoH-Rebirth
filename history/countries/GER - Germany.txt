@@ -1,0 +1,548 @@
+﻿capital = 64
+send_embargo = SOV 
+send_embargo = USA
+send_embargo = VIC
+#add_ideas = ger_acclimatization
+add_offsite_building = { type = dockyard level = 10 }
+add_timed_idea = {idea = starting_production days = 10}
+
+
+	set_autonomy = {
+		target = ITA
+		autonomous_state = axis_member
+		freedom_level = 0.4
+	}
+	set_autonomy = {
+		target = ROM
+		autonomous_state = axis_member
+		freedom_level = 0.4
+	}
+	set_autonomy = {
+		target = BUL
+		autonomous_state = axis_member
+		freedom_level = 0.4
+	}
+	set_autonomy = {
+		target = HUN
+		autonomous_state = axis_member
+		freedom_level = 0.4
+	}
+	complete_national_focus = GER_saarland
+#INDUSTRIAL RELOCATION
+set_variable = { SOV_industrial_relocation_max_factories = 4 } #Max amount of factories that will be relocated by a decision
+set_variable = { SOV_industrial_relocation_days = 120 } #Decision duration (can be halved by focus)
+set_variable = { SOV_industrial_relocation_trains_focus = 120 } #Trains to be used by the focus (20 trains / factory)
+set_variable = { SOV_industrial_relocation_trains_focus_negative = -120 } #Trains to be used by the focus (20 trains / factory)
+set_variable = { SOV_industrial_relocation_trains_decision = 80 } #Trains to be used by the generic decision (20 trains / factory)
+set_variable = { SOV_industrial_relocation_trains_decision_negative = -80 } #Trains to be used by the generic decision (20 trains / factory)
+set_variable = { SOV_industrial_relocation_trains_decision_aluminium = 20 } #Trains to be used by the aluminium decision (20 trains / factory)
+set_variable = { SOV_industrial_relocation_trains_decision_aluminium_negative = -20 } #Trains to be used by the aluminium decision (20 trains / factory)
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+	add_tech_bonus = {
+			name = locked_till_1937
+			uses = 1
+			bonus = 1.0
+			category = light_fighter
+		}
+		add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 1
+			bonus = 3.0
+			category = category_modern_tank
+		}
+		add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 2
+			bonus = 3.0
+			category = nuclear2
+		}
+
+
+	
+	set_oob = "GER_1936_nsb"
+
+
+
+
+		set_air_oob = "GER_1936_air_bba"
+		set_technology = {	
+			early_fighter = 1
+			fighter1 = 1
+			 
+			CAS1 = 1
+			 
+			naval_bomber1 = 1
+			 
+			early_bomber = 1
+			heavy_fighter1 = 1
+			scout_plane1 = 1
+			tactical_bomber1 = 1
+			strategic_bomber1 = 1
+		}
+
+
+
+starting_train_buffer = 2
+set_fuel_ratio = 0.8
+
+# starting_truck_buffer = 0.8
+add_political_power = 100
+# Starting tech
+set_technology = {
+	air_base_construction = 1
+	bunker_construction = 1
+	coastal_bunker_construction = 1
+	anti_air_construction = 1
+	naval_base_construction = 1
+	construction1 = 1
+	dispersed_industry = 1
+	basic_machine_tools = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_desertinfantry = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	basic_train = 1
+	superior_firepower = 1
+	trade_interdiction = 1
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	  
+}
+
+
+	
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		basic_medium_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+
+
+
+	
+	set_technology = {
+
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		basic_ship_hull_heavy = 1
+		#panzerschiffe = 1
+		#pre_dreadnoughts = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		mtg_transport = 1
+		basic_torpedo = 1
+		improved_ship_torpedo_launcher = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_depth_charges = 1
+		sonar = 1
+		basic_cruiser_armor_scheme = 1
+		basic_dp_light_battery = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		armored_car1 = 1
+
+		boh_tank_radio_1 = 1
+		boh_tank_base_modules = 1
+		boh_tank_base_guns = 1
+		boh_tank_heavy_guns_1 = 1
+		boh_tank_medium_guns_1 = 1
+		boh_anti_air_gun_1 = 1
+		boh_basic_light_cannons = 1
+	}
+	set_naval_oob = "GER_1936_naval_mtg"
+
+
+
+set_variable = { var = ger_gateway_to_europe_influence value = 0 }
+
+set_variable = { var = wehrmacht_anger value = 0 }
+set_variable = { var = ss_anger value = 0 }
+set_research_slots = 5
+set_convoys = 200
+set_stability = 100
+set_war_support = 0.3
+add_command_power = 200
+
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "1933.3.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 00
+	fascism = 100
+	communism = 0
+}
+
+	create_faction = Axis
+	add_to_faction = GER
+	
+	add_offsite_building = { type = industrial_complex level = 17 }
+	add_offsite_building = { type = arm_factory level = 6} 
+
+1936.1.1.12 = {
+	add_ideas = {
+		sour_loser
+		general_staff
+		limited_exports
+		limited_conscription
+		partial_economic_mobilisation	
+	}
+	add_ideas = GER_mefo_bills_1
+	activate_mission = GER_mefo_bills_mission
+}
+1936.1.1.13 = {
+	add_ideas = {
+		sour_loser
+		general_staff
+		limited_exports
+		limited_conscription
+		partial_economic_mobilisation
+	}
+	add_ideas = GER_mefo_bills_1
+	activate_mission = GER_mefo_bills_mission
+}
+1936.1.2.13 = {
+	add_timed_idea = {idea = wartime_industry_focus_debuff days = 1900}
+	add_ideas = {
+		sour_loser
+		general_staff
+		limited_exports
+		limited_conscription
+		partial_economic_mobilisation
+	}
+	add_ideas = GER_mefo_bills_1
+	activate_mission = GER_mefo_bills_mission
+}
+
+
+recruit_character = GER_wilhelm_pieck
+recruit_character = GER_konrad_adenauer
+recruit_character = GER_adolf_hitler
+recruit_character = GER_albert_kesselring
+#recruit_character = GER_alfred_jodl
+recruit_character = GER_alfred_saalwachter
+recruit_character = GER_erhard_milch
+recruit_character = GER_erich_bey
+recruit_character = GER_erich_raeder
+recruit_character = GER_erich_von_manstein
+recruit_character = GER_ernst_udet
+recruit_character = GER_ernsteberhard_hell
+recruit_character = GER_erwin_rommel
+recruit_character = GER_erwin_von_witzleben
+recruit_character = GER_ewald_von_kleist
+recruit_character = GER_fedor_von_bock
+recruit_character = GER_felix_steiner
+recruit_character = GER_ferdinand_schorner
+recruit_character = GER_franz_halder
+recruit_character = GER_friedrich_paulus
+recruit_character = GER_friedrich_schulz
+recruit_character = GER_georg_von_kuchler
+recruit_character = GER_georghans_reinhardt
+recruit_character = GER_gerd_von_rundstedt
+recruit_character = GER_hermann_goring
+recruit_character = GER_gotthard_heinrici
+recruit_character = GER_gunther_lutjens
+recruit_character = GER_gunther_von_kluge
+recruit_character = GER_hasso_von_manteuffel
+recruit_character = GER_heinz_guderian
+recruit_character = GER_heisenberg
+recruit_character = GER_hermann_boehm
+recruit_character = GER_hermann_hoth
+recruit_character = GER_hugo_sperrle
+recruit_character = GER_johannes_blaskowitz
+recruit_character = GER_karl_donitz
+recruit_character = GER_kurt_student
+recruit_character = GER_ludwig_beck
+recruit_character = GER_maximilian_von_weichs
+recruit_character = GER_otto_ciliax
+recruit_character = GER_paul_hausser
+recruit_character = GER_ritter_von_greim
+recruit_character = GER_sepp_dietrich
+recruit_character = GER_viktor_schutze
+recruit_character = GER_von_braun
+recruit_character = GER_walter_kruger
+recruit_character = GER_walter_model
+recruit_character = GER_walther_von_brauchitsch
+recruit_character = GER_walther_wever
+recruit_character = GER_werner_von_fritsch
+recruit_character = GER_wilhelm_keitel
+recruit_character = GER_wilhelm_list
+recruit_character = GER_wilhelm_marschall
+
+recruit_character = GER_wilhelm_ritter_von_leeb
+recruit_character = GER_wolfram_von_richthofen
+
+recruit_character = GER_heinrich_himmler
+recruit_character = GER_walther_funk
+recruit_character = GER_hjalmar_schacht
+
+recruit_character = GER_albert_speer
+
+
+recruit_character = GER_fritz_todt
+#recruit_character = GER_joachim_von_ribbentrop
+#recruit_character = GER_ernst_thalmann
+recruit_character = GER_rudolf_hess
+recruit_character = GER_martin_bormann
+recruit_character = GER_wilhelm_canaris
+recruit_character = GER_joseph_goebbels
+#recruit_character = GER_konstantin_von_neurath
+
+
+recruit_character = GER_wilhelm_ii
+recruit_character = GER_wilhelm_iii
+recruit_character = GER_victoria
+recruit_character = GER_august_von_mackensen
+
+recruit_character = GER_alexander_von_falkenhausen #Not visible unless recalled from China
+
+
+
+
+	create_equipment_variant = {
+		name = "Neubaufahrzeug"
+		type = heavy_tank_chassis_1
+						design_team = mio:GER_porsche_organization
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_heavy_cannon
+							turret_type_slot = tank_heavy_two_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 4
+						}
+		icon = "GFX_GER_basic_heavy_tank_medium"
+	}
+
+
+
+
+
+	create_equipment_variant = {
+		name = "Type 24 Class"
+		type = ship_hull_light_2
+		name_group = GER_TB_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = dp_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_sonar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_2
+			mid_1_custom_slot = ship_torpedo_2
+			rear_1_custom_slot = ship_torpedo_2
+		}
+	
+	}
+
+	create_equipment_variant = {
+		name = "Type II Class"
+		type = ship_hull_submarine_2
+		name_group = GER_SS_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_2
+			fixed_ship_engine_slot = sub_ship_engine_2
+			rear_1_custom_slot = dp_ship_secondaries_1
+		}
+
+	}
+
+	
+	create_equipment_variant = {
+		name = "Leipzig Class"
+		type = ship_hull_cruiser_2
+		name_group = GER_CL_HISTORICAL
+		parent_version = 0
+		modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_2
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = cruiser_ship_engine_2
+				fixed_ship_armor_slot = ship_armor_cruiser_3
+				fixed_ship_secondaries_slot = dp_ship_secondaries_1
+				front_1_custom_slot = ship_light_medium_battery_2
+				mid_1_custom_slot = ship_secondaries_2
+				mid_2_custom_slot = ship_secondaries_2
+				rear_1_custom_slot = ship_light_medium_battery_2
+				rear_2_custom_slot = ship_airplane_launcher_2
+		}
+	}
+
+
+	create_equipment_variant = {
+		name = "Deutschland Class"
+		type = ship_hull_heavy_2
+		name_group = GER_BB_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_2
+			fixed_ship_secondaries_slot = ship_secondaries_2
+			fixed_ship_armor_slot = ship_armor_bb_2
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_heavy_battery_2
+			mid_2_custom_slot = ship_heavy_battery_2
+			rear_1_custom_slot = ship_heavy_battery_2
+			rear_2_custom_slot = ship_airplane_launcher_2
+		}
+
+	}
+	
+		create_equipment_variant = {
+			name = "Flugzeugträger"
+			type = ship_hull_carrier_1
+			name_group = GER_CV_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = ship_anti_air_2
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = carrier_ship_engine_2
+				fixed_ship_secondaries_slot = dp_ship_secondaries_1
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = ship_deck_space
+				mid_2_custom_slot = ship_deck_space
+			}
+			
+		}
+
+	create_equipment_variant = {
+		name = "Do 23"
+		type = tac_bomber_equipment_1
+		upgrades = {
+			plane_tac_bomb_upgrade = 5
+			plane_range_upgrade = 5
+			plane_engine_upgrade = 5
+			plane_reliability_upgrade = 5
+		}
+	
+	}
+
+
+	create_equipment_variant = {
+		name = "Bf 109 D"
+		type = fighter_equipment_1
+		upgrades = {
+				plane_gun_upgrade = 5
+				plane_range_upgrade = 5
+				plane_engine_upgrade = 5
+				plane_reliability_upgrade = 5
+			}
+		icon = "GFX_GER_fighter1_medium"
+	}
+	create_equipment_variant = {
+		name = "Ju 87"
+		type = CAS_equipment_1
+		upgrades = {
+				plane_cas_upgrade = 5
+				plane_range_upgrade = 5
+				plane_engine_upgrade = 5
+				plane_reliability_upgrade = 5
+			}
+		icon = "GFX_GER_CAS1_medium"
+	}
+	
+
+#	create_equipment_variant = {
+#		name = "Do 23"
+#		type = medium_plane_airframe_0
+#		modules = {
+#			fixed_main_weapon_slot = medium_bomb_bay
+#			fixed_auxiliary_weapon_slot_1 = empty
+#			fixed_auxiliary_weapon_slot_2 = empty
+#			fixed_auxiliary_weapon_slot_3 = empty
+#			engine_type_slot = engine_1_2x
+#			special_type_slot_1 = empty
+#			special_type_slot_2 = empty
+#			special_type_slot_3 = empty
+#			special_type_slot_4 = empty
+#		}
+#		obsolete = yes
+#	}
+#
+#
+#	create_equipment_variant = {
+#		name = "Bf 109 D"
+#		type = small_plane_airframe_1
+#		modules = {
+#			fixed_main_weapon_slot = light_mg_4x
+#			fixed_auxiliary_weapon_slot_1 = light_mg_4x
+#			engine_type_slot = engine_2_1x
+#			special_type_slot_1 = drop_tanks
+#			special_type_slot_2 = lmg_defense_turret_2x
+#		}
+#		icon = "GFX_GER_fighter1_medium"
+#	}
+#	create_equipment_variant = {
+#		name = "Ju 87"
+#		type = small_plane_cas_airframe_1
+#		modules = {
+#			fixed_main_weapon_slot = bomb_locks
+#			fixed_auxiliary_weapon_slot_1 = tank_buster_1
+#			engine_type_slot = engine_2_2x
+#			special_type_slot_1 = drop_tanks
+#			special_type_slot_2 = dive_brakes_small
+#		}
+#		icon = "GFX_GER_CAS1_medium"
+#	}
+
+
+
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################
+##########################################################################################################################################

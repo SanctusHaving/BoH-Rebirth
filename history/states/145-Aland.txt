@@ -1,0 +1,28 @@
+state=
+{
+	id=145
+	name="STATE_145"
+	manpower = 56988
+	
+	state_category = small_island
+	
+	history=
+	{
+		owner = WST
+		add_core_of = WST
+		buildings = {
+			infrastructure = 3 #was: 6
+			9228 = {
+				naval_base = 1
+			}
+			
+		}
+	}
+
+	
+	provinces=	{
+		9228
+	}
+
+	local_supplies=0.0 
+}

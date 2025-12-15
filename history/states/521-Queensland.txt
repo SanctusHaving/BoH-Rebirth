@@ -1,0 +1,43 @@
+
+state={
+	id=521
+	name="STATE_521"
+	resources={
+		tungsten=24.000
+	}
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = AST add_core_of = AST }
+		owner = AST
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 1
+			7564 = {
+				naval_base = 2
+				coastal_bunker = 1
+
+			}
+
+
+		}
+		victory_points = {
+			7564 20 
+		}
+		add_core_of = AST
+
+	}
+
+	provinces={
+		7450 7522 7564 10445 13581 13589 13592 13603 
+	}
+	manpower=816800
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

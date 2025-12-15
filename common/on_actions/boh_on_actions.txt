@@ -1,0 +1,728 @@
+on_actions = {
+
+	on_naval_invasion = { 
+		effect ={ 
+			if = { #invasion in britain
+				limit = { OR ={  british_coastline_not_south = yes   }  } 
+				teleport_armies = {limit = { is_in_faction_with_axis = yes  } to_state = 64 }     every_country = {  delete_unit = { state = 64 disband = yes  } } 
+
+			}
+
+			
+		}
+	}
+	
+	on_capitulation = {
+		effect = { 
+			
+			hvspmod_capitulations_on_actions = yes
+		}
+	}
+	
+	#on_declare_war = {	}
+
+
+  #   #  #  ###  #      #   #    # #  ####     ##    #   # #
+ # #  ## #   #   #     # #  ##   # #    #      # #  # #  ##
+ ###  # ##   #   #     ###  # #  # #   #       # #  # #  # #
+ # #  #  #   #   #     # #  ##    #   ####     ##    #   #  #
+
+	on_monthly = {
+		effect = {
+			every_country={
+				limit = { 
+					playable_countries=yes
+					NOT = {
+						OR = {
+							has_war = yes
+							has_idea = peace_training 
+						}
+						original_tag = GER
+						
+					} 
+				}
+				add_ideas = peace_training
+			}
+			
+		}
+	}
+
+
+	on_startup = {
+	
+	effect = {
+		
+
+		# остальной сисикал
+
+
+
+
+				#		every_state = {
+				#			limit = {	is_on_continent = europe	}
+				#				add_dynamic_modifier = {modifier = european_fight }
+				#			}
+				#			every_state = {
+				#			limit = {	is_on_continent = asia	}
+				#				add_dynamic_modifier = {modifier = european_fight }
+				#			}
+				#			every_state = {
+				#			limit = {	is_on_continent = pacific	}
+				#				add_dynamic_modifier = {modifier = european_fight }
+				#			}
+				#			every_state = {
+				#			limit = {	is_on_continent = oceania	}
+				#				add_dynamic_modifier = {modifier = european_fight }
+
+				every_state = {
+					limit = {
+						is_core_of = FRA
+					}
+					add_dynamic_modifier = { modifier = main_buildings_banned }
+				}
+				#			}
+					every_country = {	army_experience = 100	}
+					every_country = {	navy_experience = 100	}
+					IEA = { send_embargo = JAP }
+					BUL = { send_embargo = JAP }
+					FIN = { send_embargo = JAP }
+					SPR = { send_embargo = JAP }
+					GER = { send_embargo = JAP }
+					ITA = { send_embargo = JAP }
+					HUN = { send_embargo = JAP }
+					ROM = { send_embargo = JAP }
+				
+				
+						
+					
+					
+					FCE = { give_resource_rights = { receiver = FRA  state = 459}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 460}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 458}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 665}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 459}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 513}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 461}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 462}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 459}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 309}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 272}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 286}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 635}}
+					FCE = { give_resource_rights = { receiver = FRA  state = 671}}
+			FCE = {
+					add_equipment_to_stockpile = {
+					type = convoy
+					amount = 300
+					}
+					add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 12200 }
+				}
+	if = {
+				limit = {
+					491 = { is_owned_and_controlled_by = WST }
+				}
+
+       WST = { give_resource_rights = { receiver = VIC state = 181 } }
+	   IEA = { give_resource_rights = { receiver = ITA state = 837 } }
+	   IEA = { give_resource_rights = { receiver = ITA state = 838 } }
+
+
+				
+			}
+	
+	
+		
+			#When adding the extra civs that these minors would go from focus u remove the building slots so have to add them
+			812 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			808 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			11 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			107 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			47 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			605 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			7 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			6 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			8 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			4 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			9 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			37 = {
+				add_extra_state_shared_building_slots = 7
+			}
+			44 = {
+				add_extra_state_shared_building_slots = 7
+			}
+
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = japan_closed_eco
+						option = on
+					}
+				}
+				JAP = {
+					add_ideas = SOV_collectivized_society
+				}
+				
+			}
+
+
+			if = {
+				limit = {
+					361 = { is_owned_and_controlled_by = WST }
+				}
+
+				ENG = {
+					add_state_core = 118
+				}
+
+
+				WST = {
+					give_resource_rights = { receiver = FRA state = 635 }
+					give_resource_rights = { receiver = ENG state = 375 }
+					give_resource_rights = { receiver = ENG state = 376 }
+					give_resource_rights = { receiver = ENG state = 378 }
+					give_resource_rights = { receiver = ENG state = 391 }
+					give_resource_rights = { receiver = ENG state = 336 }
+					give_resource_rights = { receiver = ENG state = 672 }
+					give_resource_rights = { receiver = ENG state = 379 }
+					give_resource_rights = { receiver = ENG state = 380 }
+					give_resource_rights = { receiver = ENG state = 387 }
+					give_resource_rights = { receiver = ENG state = 382 }
+					give_resource_rights = { receiver = ENG state = 371 }
+					give_resource_rights = { receiver = ENG state = 372 }
+					give_resource_rights = { receiver = ENG state = 373 }
+					give_resource_rights = { receiver = ENG state = 383 }
+					give_resource_rights = { receiver = ENG state = 366 }
+					give_resource_rights = { receiver = ENG state = 373 }
+					give_resource_rights = { receiver = ENG state = 388 }
+					give_resource_rights = { receiver = ENG state = 389 }
+					give_resource_rights = { receiver = ENG state = 368 }
+					give_resource_rights = { receiver = ENG state = 394 }
+					give_resource_rights = { receiver = ENG state = 393 }
+					give_resource_rights = { receiver = ENG state = 261 }
+					give_resource_rights = { receiver = ENG state = 360 }
+					give_resource_rights = { receiver = ENG state = 358 }
+					give_resource_rights = { receiver = ENG state = 357 }
+					give_resource_rights = { receiver = ENG state = 374 }
+					give_resource_rights = { receiver = ENG state = 374 }
+										give_resource_rights = { receiver = ENG state = 919 }
+															give_resource_rights = { receiver = ENG state = 918 }
+																				give_resource_rights = { receiver = ENG state = 917 }
+				}
+
+				649 = {
+					add_building_construction = {
+						type = naval_base
+						level = 10
+						province = 5023
+						instant_build = yes
+					}
+				}
+
+
+			}
+
+			every_country={
+				limit={
+					playable_countries = yes
+					NOT = { original_tag = SOV }
+				}
+				add_ideas = { peace_training }
+				add_ideas = { no_tradebacks }
+			}
+			WST = {
+				add_ideas = {
+					ai_limiter
+				}
+			}
+			##### Turning King Edward's abdication into an on_startup event instead of MTTH to help performance####
+			ENG = {
+				
+				add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 12200 }
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 9600 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 259 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 }
+
+				add_equipment_to_stockpile = { type = light_tank_chassis_1 amount = 180 producer = ENG variant_name = "Light Tank Mk. VI" }
+			
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = 300
+				}
+				
+			}
+			if = {
+				limit = {
+				          ENG = {
+					controls_state = 439
+					             }	
+				        }
+				ENG = {
+				
+				add_research_slot = 2
+				country_event = { id = britain.16 days = 20 }
+				country_event = { id = mtg_britain.1 days = 190 }
+				country_event = { id = britain.22 days = 513 } 
+				add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 12200 }
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 20000 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 259 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 }
+
+				add_equipment_to_stockpile = { type = light_tank_chassis_1 amount = 180 producer = ENG variant_name = "Light Tank Mk. VI" }
+			
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = 250
+				}
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = 3000
+				}
+				
+				276 = { add_resource = {
+					type = oil
+					amount = 49
+				}
+				add_resource = {
+					type = aluminium
+					amount = 90
+				}
+				add_resource = {
+					type = steel
+					amount = 40
+				}}
+			}
+				
+			}
+			HOL = {	
+				7 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 391
+                            id = 3211
+							id = 9498
+                        }
+                    }
+				}
+				35 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 3262
+                        }
+                    }
+				}
+			}
+			GER = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 24900 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 891 }
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 607 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 349 }
+
+
+				add_equipment_to_stockpile = { type = heavy_tank_chassis_1 amount = 1000 producer = GER variant_name = "Neubaufahrzeug" }
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = 300
+				}
+				51 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 587
+                            id = 6469
+							id = 6570
+							id = 9482
+                        }
+                    }
+				}
+			
+				57 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 495
+                        }
+                    }
+				}
+				64 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 6521
+                            id = 13310
+							id = 13309
+                        }
+                    }
+				}
+			}
+			FRA = {
+				add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 14400 }
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 31300 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 766 }
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 2500 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 217 }
+				
+				add_equipment_to_stockpile = { type = heavy_tank_chassis_1 amount = 3000 producer = FRA variant_name = "Char B1" }
+
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = 100
+				}
+				
+			}
+			JAP = {
+				add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 7700 }
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 51700 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 801 }
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 880 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 25 }
+				add_equipment_to_stockpile = { type = train_equipment amount = 400 }
+
+				add_equipment_to_stockpile = { type = light_tank_chassis_1 amount = 180 producer = JAP variant_name = "Type 95 Ha-Go" }
+				
+			}
+			USA = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 11100 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 344 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 106 }
+				add_equipment_to_stockpile = {
+					type = train_equipment
+					amount = 400
+				}
+			}
+			HUN = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 4700 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 11 }
+			}
+			ROM = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 9600 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 303 }
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 70 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 87 }
+
+				add_equipment_to_stockpile = { type = light_tank_chassis_0 amount = 72 producer = ROM variant_name = "FT Char Cannon" }
+			}
+			ITA = {
+				add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 4900 }
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 819 }
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 212 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 60 }
+				add_equipment_to_stockpile = { type = train_equipment amount = 250 }
+				add_equipment_to_stockpile = { type = light_tank_chassis_1 amount = 180 producer = ITA variant_name = "L3/35" }
+				
+			}
+			SOV = {
+				219 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 6380
+                            id = 3391
+							id = 11282
+							id = 3259
+							id = 6283
+							id = 9378
+							id = 301
+							id = 9348
+							id = 6414
+							id = 13295
+							id = 13296
+							id = 13297
+							id = 13293
+							id = 13294
+                        }
+                    }
+				}
+				195 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 3151
+                            id = 149
+                        }
+                    }
+				}
+				217 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 11474
+                            id = 3529
+							id = 9504
+							id = 498
+							id = 3555
+							id = 6527
+                        }
+                    }
+				}
+				137 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 3686
+                        }
+                    }
+				}
+				227 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 6474
+                            id = 3479
+							id = 3491
+                        }
+                    }
+				}
+				228 = {
+					add_province_modifier = {
+                        static_modifiers = { protection }
+                        province = {
+                            id = 6519
+                            id = 6505
+							id = 9461
+                        }
+                    }
+				}
+				add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 50000 }
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 61700 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 2430 }
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 12000 }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 2140 }
+				add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 2140 }
+				add_equipment_to_stockpile = { type = anti_air_equipment_1 amount = 2140 }			
+				add_equipment_to_stockpile = { type = train_equipment amount = 300 }
+				
+				247 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				264 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				351 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				248 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				400 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				253 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				252 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				254 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				255 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				257 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				239 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				256 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				833 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				399 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				249 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				250 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				251 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				829 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				401 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+				252 = {	add_dynamic_modifier = { modifier = east_front_planning2 scope = SOV	}	}
+
+			}
+			BUL = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3138 }
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 42 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 90 }
+			}
+
+			SPR = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 }
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 240 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 150 }
+			}
+		
+			CAN = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2700 }
+				add_equipment_to_stockpile = { type = train_equipment amount = 50}
+			}
+
+			RAJ = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 33600 }
+				add_equipment_to_stockpile = { type = train_equipment amount = 150}
+			}
+			AST = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2300 }
+				add_equipment_to_stockpile = { type = train_equipment amount = 50}
+			}
+			NZL = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 700 }
+			}
+			
+			
+			FIN = {
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2571 }
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 156 }
+			}
+		}
+	}
+	
+	on_state_control_changed = {
+		effect = {
+
+            if = {
+                limit = {
+                    ROOT = {
+                         tag = JAP
+                    }
+                    FROM.FROM = {
+                        AND = {
+                            NOT = { has_state_flag = rubber_state_transfered }
+                            OR = {
+                                state = 623
+                                state = 327
+                                state = 625
+                                state = 627
+                                state = 333
+                                state = 334
+                                state = 672
+                                state = 733
+                                state = 422
+                                state = 335
+                                state = 667
+                                state = 721
+                                state = 673
+                                state = 668
+                                state = 669
+                                state = 523
+                                state = 737
+								state = 634
+                                state = 635
+                                state = 626
+                                state = 628
+                                state = 336
+                                state = 624
+                                state = 738
+								
+								state = 425	
+								state = 423
+								state = 424
+								state = 426
+								state = 436
+								state = 439
+								state = 438
+								state = 437
+								state = 433
+								state = 428
+								state = 429
+								state = 427
+								state = 435
+								state = 431
+								state = 430
+								state = 288
+								state = 464
+								state = 444
+								state = 445
+								state = 443
+								state = 440
+								state = 442
+								state = 787
+								state = 441
+								
+								state = 917
+								state = 918
+								state = 919
+								state = 923
+								state = 924
+								state = 921
+								state = 922
+								state = 920
+								state = 925
+								state = 953
+								state = 954
+								state = 952
+								state = 955
+								state = 956
+								
+                            }
+                            USA = {
+                                divisions_in_state = {
+                                    type = infantry
+                                    size < 1
+                                    state = FROM.FROM
+                                }
+                            }
+                            NZL = {
+                                divisions_in_state = {
+                                    type = infantry
+                                    size < 1
+                                    state = FROM.FROM
+                                }
+                            }
+                            AST = {
+                                divisions_in_state = {
+                                    type = infantry
+                                    size < 1
+                                    state = FROM.FROM
+                                }
+                            }
+                            RAJ = {
+                                divisions_in_state = {
+                                    type = infantry
+                                    size < 1
+                                    state = FROM.FROM
+                                }
+                            }
+							SAF = {
+                                divisions_in_state = {
+                                    type = infantry
+                                    size < 1
+                                    state = FROM.FROM
+                                }
+                            }
+                            CAN = {
+                                divisions_in_state = {
+                                    type = infantry
+                                    size < 1
+                                    state = FROM.FROM
+                                }
+                            }
+                            ENG = {
+                                divisions_in_state = {
+                                    type = infantry
+                                    size < 1
+                                    state = FROM.FROM
+                                }
+                            }
+                            FRA = {
+                                divisions_in_state = {
+                                    type = infantry
+                                    size < 1
+                                    state = FROM.FROM
+                                }
+                            }
+                        }
+                    }
+                }
+                FROM.FROM = {
+                    set_state_flag = rubber_state_transfered
+                }
+                JAP = { set_state_controller = FROM.FROM }
+            }
+        
+    			
+
+
+		}
+	}
+
+
+}

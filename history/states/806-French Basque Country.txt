@@ -1,0 +1,26 @@
+
+state={
+	id=806
+	name="STATE_806"
+	history={
+		owner = WST
+		add_core_of = SPR
+		victory_points = {
+			9710 3 
+		}
+		add_core_of = FRA
+		buildings = {
+			infrastructure = 3
+
+		}
+
+	}
+
+	provinces={
+		11766 
+	}
+	manpower=280723
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

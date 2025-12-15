@@ -1,0 +1,27 @@
+state={
+	id=784
+	name="STATE_784"
+	manpower = 517081
+	
+	state_category = rural
+	
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = POL
+		victory_points = {
+			3320 3
+		}
+		buildings = {
+			infrastructure = 3 #was: 5
+			industrial_complex = 1
+			air_base = 5
+		}
+		add_core_of = POL
+		add_core_of = POL
+	}
+
+	provinces={
+		3320 9274 9295 11342
+	}
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,32 @@
+
+state={
+	id=280
+	name="STATE_280"
+	
+	state_category = pastoral
+resources={
+
+	
+		tungsten=50 # was: 90
+	
+	}
+	history={
+	1936.1.1.14 = { owner = WST add_core_of = WST }
+	1936.1.1.13 = { owner = WST add_core_of = WST }
+		owner = WST add_core_of = WST
+		buildings = {
+			infrastructure = 3
+
+		}
+		
+
+	}
+
+	provinces={
+		2142 2147 2204 8175 11010 12939 
+	}
+	manpower=120000
+	buildings_max_level_factor=1.000
+
+	local_supplies=0.0 
+}

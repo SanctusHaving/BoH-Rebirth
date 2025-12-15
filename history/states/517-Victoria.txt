@@ -1,0 +1,44 @@
+
+state={
+	id=517
+	name="STATE_517"
+	resources={
+		steel=8.000
+		chromium=4.000
+	}
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = AST add_core_of = AST }
+		owner = AST
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 5
+			air_base = 3
+			7798 = {
+				naval_base = 4
+				coastal_bunker = 1
+
+			}
+
+		}
+		victory_points = {
+			7798 20 
+		}
+		add_core_of = AST
+
+	}
+
+	provinces={
+		1759 4791 7798 10637 13507 13508 13509 13510 13511 13512 13513 13514 13516 13517 
+	}
+	manpower=2219500
+	buildings_max_level_factor=1.000
+	state_category=large_city
+	local_supplies=0.000
+}

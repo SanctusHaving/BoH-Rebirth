@@ -1,0 +1,30 @@
+
+state={
+	id=135
+	name="STATE_135"
+
+	history={
+		owner = WST
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+
+		}
+		victory_points = {
+			7394 5 
+		}
+		victory_points = {
+			6313 1 
+		}
+		add_core_of = WST
+
+	}
+
+	provinces={
+		6313 7394 9284 9310 11237 11267 11334 
+	}
+	manpower=941400
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

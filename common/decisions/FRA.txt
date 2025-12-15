@@ -1,0 +1,58 @@
+FRA_industry_evacuation = {
+    FRA_evac = {
+        allowed = {
+			
+        }
+
+       visible = {
+			NOT = { has_war_with = ITA }
+        }
+		available = {
+		    NOT = { has_war_with = ITA }
+        }
+
+		days_mission_timeout = 7
+        available_if_capitulated = no
+		is_good = no
+		fire_only_once = no
+		remove_effect = {
+        }
+
+		timeout_effect = {
+             random_owned_controlled_state = {
+				limit = {
+                    arms_factory > 1
+                    industrial_complex > 1
+                    is_core_of = FRA
+					is_on_continent = europa
+				}
+				
+				remove_building = {
+					type = arms_factory
+					level = 1
+				}
+                remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+            random_owned_controlled_state = {
+                limit = {
+                    is_french_africa = yes
+                }
+				add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+                add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+            }
+        }
+    }
+}
+

@@ -1,0 +1,161 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+ #################### 
+
+RAJ_marmon_herrington_organization = {
+	include = generic_infantry_tank_organization
+	icon = GFX_idea_marmon_herrington
+	allowed = {	
+		tag = RAJ 
+
+	}
+	
+}
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+RAJ_mazagon_dock_limited_organization = {
+	name = RAJ_mazagon_dock_limited_organization
+	include = generic_escort_ship_organization
+	icon = GFX_idea_mazagon_dock_limited
+	allowed = {
+		original_TAG = RAJ
+	
+	}
+}
+RAJ_garden_reach_shipbuilders_organization = {
+	name = RAJ_garden_reach_shipbuilders_organization
+	include = generic_task_force_ship_organization
+	icon = GFX_idea_garden_reach_shipbuilders
+	allowed = {
+		original_TAG = RAJ
+
+	}
+}
+RAJ_scindia_shipyard_organization = {
+	name = RAJ_scindia_shipyard_organization
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_scindia_shipyard
+	allowed = {
+		original_TAG = RAJ
+
+	}
+}
+RAJ_bombey_shipyard_organization = {
+	name = RAJ_bombey_shipyard_organization
+	include = generic_raider_ship_organization
+	icon = GFX_idea_scindia_shipyard
+	allowed = {
+		original_TAG = RAJ
+
+	}
+}
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+RAJ_hindustan_aircraft_organization = {
+	name = RAJ_hindustan_aircraft_organization
+	include = generic_light_aircraft_organization
+	icon = GFX_idea_hindustan_aircraft
+	allowed = {
+		original_TAG = RAJ
+		has_dlc = "Together for Victory"
+	}
+}
+RAJ_lockheed_organization = {
+	include = generic_medium_aircraft_organization
+	icon = GFX_idea_lockheed
+	
+	allowed = {	
+		tag = RAJ 
+	}
+}
+
+RAJ_douglas_aircraft_company_organization = {
+	include = generic_cas_aircraft_organization
+	icon = GFX_idea_douglas_aircraft_company
+	
+	allowed = {	
+		tag = RAJ 
+	}
+}
+
+RAJ_boeing_organization = {
+	include = generic_heavy_aircraft_organization
+	icon = GFX_idea_boeing
+	
+	allowed = {	
+		tag = RAJ 
+	}
+	
+	
+}
+
+RAJ_grumman_organization = {
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_grumman
+	
+	allowed = {	 
+		tag = RAJ 
+	}
+}
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################
+
+RAJ_ishapore_rifle_factory_organization = {
+	name = RAJ_ishapore_rifle_factory_organization
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_ishapore_rifle_factory
+	allowed = {
+		original_TAG = RAJ
+
+	}
+}
+RAJ_ordnance_factories_board_organization = {
+	name = RAJ_ordnance_factories_board_organization
+	include = generic_artillery_organization
+	icon = GFX_idea_ordnance_factories_board
+	allowed = {
+		original_TAG = RAJ
+
+	}
+}
+RAJ_bombey_arsenal_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_rock_island_arsenal
+	
+	allowed = {	 
+		tag = RAJJ 
+
+	}
+}

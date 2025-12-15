@@ -1,0 +1,63 @@
+JAP_dock_buffs = {
+		allowed = {
+            original_tag = JAP
+          }
+		visible = {
+			original_tag = JAP      
+         }
+}
+
+JAP_Economic_degradation = {
+	
+	priority = 10010
+	  allowed = {
+			has_completed_focus = JAP_strike_on_the_southern_resource_area
+            original_tag = JAP
+                 }
+
+        visible = {
+
+	original_tag = JAP
+      
+                  }
+}
+
+division_limits_taiwan = {
+	  allowed = {
+	  date > 1941.06.01
+            original_tag = WST
+                 }
+
+        visible = {
+		date > 1941.06.01
+	original_tag = WST
+      
+                  }
+}
+autostart_the_war_in_asia_decision_categories = {
+		  allowed = {
+	 
+	  original_tag = JAP
+        }
+
+        visible = {
+original_tag = JAP
+        }
+		
+		}
+
+JAP_intervene_in_china = {
+	allowed = {
+		original_tag = JAP
+	}
+}
+
+JAP_southern_expansion = {
+	allowed = {
+		original_tag = JAP
+	}
+
+	visible = {
+		is_puppet = no
+	}
+}

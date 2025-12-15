@@ -1,0 +1,26 @@
+
+state={
+	id=848
+	name="STATE_848"
+	manpower = 154354
+	state_category = pastoral
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = AUS
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = AUS
+		add_claim_by = SWI
+		1938.3.12 = {
+			owner = GER
+			controller = GER
+			add_core_of = AUS
+		}
+	}
+	provinces={
+		6678 6680 
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

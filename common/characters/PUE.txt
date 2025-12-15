@@ -1,0 +1,61 @@
+characters={
+	PUE_willy={
+		name="WillyDePu"
+		# portraits={
+		# 	civilian={
+		# 		large="gfx/leaders/VEN/Portrait_Venezuela_Elezar_Lopez_Contreras.dds"
+		# 	}
+		# 	army={
+		# 		large="gfx/leaders/GER/Portrait_Germany_Josef_Dietrich.dds"
+		# 		small="gfx/interface/ideas/idea_GER_josef_dietrich.dds"
+		# 	}
+		# }
+		country_leader={
+			ideology=liberalism
+			expire="1965.1.1.1"
+			id=-1
+		}
+		field_marshal={
+			traits = { armor_officer panzer_leader urban_assault_specialist ranger trickster trait_engineer }
+			skill=6
+			attack_skill=5
+			defense_skill=3
+			planning_skill=4
+			logistics_skill=6
+			legacy_id=24
+		}
+		advisor={
+			slot = high_command
+			idea_token = alfredo_guzzoni
+			ledger = army
+			allowed = {
+				original_tag = PUE
+			}
+			traits = {
+				army_infantry_1
+			}
+			cost =  50
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		
+	}
+	PUE_monkey={
+		name="Monkeyman"
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = harold_alexander
+			ledger = army
+			allowed = {
+				original_tag = PUE
+			}
+
+			traits = {
+				military_theorist
+			}
+			
+		}
+	}
+}

@@ -1,0 +1,43 @@
+
+state={
+	id=64
+	name="STATE_64"
+	manpower = 7265029
+	buildings_max_level_factor = 1
+
+	state_category = megalopolis
+
+
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = GER
+		victory_points = {
+			6521 50 
+		}
+		victory_points = {
+			3522 5 
+		}
+		victory_points = {
+			13309 5 
+		}
+		victory_points = {
+			13310 5 
+		}
+		buildings = {
+			infrastructure = 4
+			arms_factory = 5
+			industrial_complex = 4
+			anti_air_building = 2
+			air_base = 40
+
+		}
+		add_core_of = GER
+
+		
+	}
+
+	provinces={ 13309 13310
+		375 478 3367 3499 3522 6487 6521 9428 9456 9496 9560 11219 11359 11415 11444 11505 
+	}
+
+	local_supplies=0.0 
+}

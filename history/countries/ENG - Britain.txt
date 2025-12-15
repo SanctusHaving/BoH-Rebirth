@@ -1,0 +1,713 @@
+﻿	capital = 126
+	add_offsite_building = { type = industrial_complex level = 18 }
+	1936.1.1.13 = {
+		#add_ideas = {sea_majors_no_asia}
+	}
+
+	add_offsite_building = { type = dockyard level = 20 }
+	
+	add_command_power = 200
+		add_tech_bonus = {
+			name = locked_till_1937
+			uses = 1
+			bonus = 1.0
+			category = light_fighter
+		}
+		
+	  add_ideas = free_trade
+	  add_ideas = no_refineries  
+	  #add_ideas = eng_dockyard_debuff
+	  add_ideas = no_converse
+	add_ideas = fleet_dispersion
+
+	set_oob = "ENG_1936_nsb" 
+	
+	set_naval_oob = "ENG_1936_Naval"
+
+	set_air_oob = "ENG_1936_air_bba" 
+	
+	starting_train_buffer = 4
+	
+
+	set_technology = {
+			air_base_construction = 1
+			bunker_construction = 1
+			anti_air_construction = 1
+			naval_base_construction = 1
+			
+			early_fighter = 1
+			fighter1 = 1
+			 
+			CAS1 = 1
+			 
+			naval_bomber1 = 1
+			 
+			early_bomber = 1
+			heavy_fighter1 = 1
+			scout_plane1 = 1
+			tactical_bomber1 = 1
+			strategic_bomber1 = 1
+			
+		}
+			
+			
+		
+
+
+
+load_oob = "ENG_Motorized"
+send_embargo = SOV
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+set_research_slots = 5
+
+set_stability = 0.6
+set_war_support = 0.3
+add_command_power = 20
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	basic_train = 1
+	trench_warfare = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	interwar_antitank = 1
+	 
+	shocktroops = 1
+	shocktroops2 = 1
+	shocktroops3 = 1
+}
+
+
+
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		basic_medium_tank_chassis = 1
+	}
+	
+	set_technology = {
+
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		basic_dp_light_battery = 1
+		basic_ship_hull_heavy = 1
+		basic_ship_hull_submarine = 1
+
+		boh_tank_radio_1 = 1
+		boh_tank_base_modules = 1
+		boh_tank_base_guns = 1
+		boh_tank_heavy_guns_1 = 1
+		boh_tank_medium_guns_1 = 1
+		boh_anti_air_gun_1 = 1
+		boh_basic_light_cannons = 1
+	}
+
+	set_technology = {
+		armored_car1 = 1
+	}
+
+add_timed_idea = {idea = starting_production days = 10}
+set_variable = { var = eng_gateway_to_europe_influence value = 0 }
+   1936.1.2.13 = {
+   add_offsite_building = { type = industrial_complex level = 14 }
+   add_timed_idea = {idea = wartime_industry_focus_debuff days = 1900}
+		 add_ideas = { 
+		 RAJ_agrarian_society_2 
+		 stiff_upper_lip
+	     ENG_the_war_to_end_all_wars
+	     george_v
+		 
+	}
+}
+add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 1
+			bonus = 3.0
+			category = category_modern_tank
+		}
+		add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 2
+			bonus = 3.0
+			category = nuclear2
+		}
+1936.1.1.12 = {
+add_offsite_building = { type = industrial_complex level = 23 }
+add_offsite_building = { type = dockyard level = 3 }
+   add_ideas = {
+   
+	stiff_upper_lip
+	ENG_the_war_to_end_all_wars
+	george_v
+	
+        }
+	}
+
+1936.1.1.13 = {
+	 set_oob = "ENG_1936_NO_ASIA_nsb" 
+	
+	set_air_oob = "ENG_1936_NO_ASIA_air_bba" 
+  add_ideas = {
+
+	stiff_upper_lip
+	ENG_the_war_to_end_all_wars
+	george_v
+	
+             }
+	}
+set_convoys = 1300
+
+# DIPLOMACY
+if = {
+	limit = {
+		OR = {
+			has_dlc = "Together for Victory"
+			has_dlc = "Man the Guns"
+		}
+	}
+	set_autonomy = {
+		target = MAL
+		autonomous_state = autonomy_integrated_puppet
+	}
+	set_autonomy = {
+		target = RAJ
+		autonomous_state = autonomy_colony
+		freedom_level = 0.35
+	}
+	set_autonomy = {
+		target = CAN
+		autonomous_state = autonomy_dominion
+		freedom_level = 0.4
+	}
+	set_autonomy = {
+		target = SAF
+		autonomous_state = autonomy_dominion
+		freedom_level = 0.4
+	}
+	set_autonomy = {
+		target = AST
+		autonomous_state = autonomy_dominion
+		freedom_level = 0.2
+	}
+	set_autonomy = {
+		target = NZL
+		autonomous_state = autonomy_dominion
+		freedom_level = 0.2
+	}
+
+
+	else = {
+		puppet = MAL
+		puppet = RAJ
+	}
+}
+
+
+if = {
+	limit = { has_dlc = "Together for Victory" }
+
+	add_to_tech_sharing_group = commonwealth_research
+}
+
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.11.14"
+	election_frequency = 48
+	elections_allowed = yes ##suspended through duration of war, which is handled via event
+}
+set_popularities = {
+	democratic = 97
+	fascism = 2
+	communism = 1
+}
+
+
+create_faction = Allies
+add_to_faction = ENG
+add_to_faction = FRA
+add_to_faction = CAN
+add_to_faction = AST
+add_to_faction = NZL
+add_to_faction = SAF
+
+give_military_access = RAJ
+add_to_faction = RAJ		# Must be after puppet
+add_to_faction = MAL
+
+#give_guarantee = CZE
+
+# Order matters - here Chamberlain becomes starting leader
+
+recruit_character = ENG_stanley_baldwin
+recruit_character = ENG_winston_churchill
+
+recruit_character = ENG_alan_brooke
+recruit_character = ENG_bernard_montgomery
+recruit_character = ENG_claude_auchinleck
+recruit_character = ENG_neil_ritchie
+recruit_character = ENG_alan_cunningham
+recruit_character = ENG_william_slim
+recruit_character = ENG_richard_oconnor
+recruit_character = ENG_william_platt
+recruit_character = ENG_george_giffard
+recruit_character = ENG_harold_alexander
+recruit_character = ENG_jackie_smyth
+recruit_character = ENG_thomas_jacomb_hutton
+recruit_character = ENG_arthur_percival
+recruit_character = ENG_merton_beckwithsmith
+recruit_character = ENG_henry_pownall
+recruit_character = ENG_john_vereker
+recruit_character = ENG_henry_wilson
+recruit_character = ENG_william_gott
+recruit_character = ENG_jock_campbell
+recruit_character = ENG_oliver_leese
+recruit_character = ENG_miles_dempsey
+recruit_character = ENG_brian_horrocks
+recruit_character = ENG_archibald_wavell
+recruit_character = ENG_james_fownes_somerville
+recruit_character = ENG_henry_harwood
+recruit_character = ENG_andrew_cunningham
+recruit_character = ENG_bruce_fraser
+recruit_character = ENG_john_tovey
+recruit_character = ENG_bernard_rawlings
+recruit_character = ENG_john_cunningham
+recruit_character = ENG_charles_forbes
+recruit_character = ENG_algernon_willis
+recruit_character = ENG_arthur_power
+recruit_character = ENG_horatio_dundas
+recruit_character = ENG_edmund_ironside
+recruit_character = ENG_david_stirling
+recruit_character = ENG_james_somerville
+recruit_character = ENG_kenneth_anderson
+recruit_character = ENG_louis_mountbatten
+recruit_character = ENG_arthur_harris
+recruit_character = ENG_james_chadwick
+recruit_character = ENG_jfc_fuller
+recruit_character = ENG_frank_whittle
+recruit_character = ENG_random_communist_minister_15
+recruit_character = ENG_random_communist_minister_14
+recruit_character = ENG_ernle_chatfield
+recruit_character = ENG_trafford_leigh_mallory
+recruit_character = ENG_max_horton
+recruit_character = ENG_tom_phillips
+recruit_character = ENG_hugh_dowding
+recruit_character = ENG_charles_portal
+recruit_character = ENG_dudley_pound
+recruit_character = ENG_raymond_briggs
+recruit_character = ENG_frederick_bowhill
+recruit_character = ENG_cyril_newall
+recruit_character = ENG_sholto_douglas
+recruit_character = ENG_edward_ellington
+
+
+
+#recruit_character = ENG_john_beckett
+
+
+
+recruit_character = ENG_alan_turing
+recruit_character = ENG_clement_attlee
+recruit_character = ENG_ernest_bevin
+recruit_character = ENG_leslie_hore_belisha
+
+#recruit_character = ENG_nevile_henderson
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+recruit_character = ENG_philip_kerr
+
+recruit_character = ENG_stewart_menzies
+recruit_character = ENG_maxwell_aitken
+recruit_character = ENG_thomas_moore
+
+
+
+
+### Ship Variants ###
+
+	
+		create_equipment_variant = {
+		name = "Ch"
+		type = heavy_tank_chassis_1
+		parent_version = 0
+						modules = {
+							main_armament_slot = tank_heavy_cannon
+							turret_type_slot = tank_heavy_two_man_tank_turret
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_diesel_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = secondary_turret_small_cannon
+							special_type_slot_3 = additional_machine_guns
+							special_type_slot_4 = squeezebore_adaptor
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 14
+							tank_nsb_armor_upgrade = 4
+						}
+		icon = "GFX_ENG_basic_heavy_tank_medium"
+	}
+	
+
+	#create_equipment_variant = {
+	#	name = "Light Tank Mk. VI"
+	#	type = light_tank_chassis_1
+	#	parent_version = 1
+	#	modules = {
+	#		main_armament_slot = tank_high_velocity_cannon
+	#		turret_type_slot = tank_light_three_man_tank_turret
+	#		suspension_type_slot = tank_christie_suspension
+	#		armor_type_slot = tank_cast_armor
+	#		engine_type_slot = tank_gasoline_engine
+	#		special_type_slot_1 = tank_radio_1
+	#		special_type_slot_2 = secondary_turret_small_cannon
+	#		special_type_slot_3 = additional_machine_guns
+	#		special_type_slot_4 = squeezebore_adaptor
+	#		special_type_slot_5 = smoke_launchers
+	#		special_type_slot_6 = smoke_launchers
+	#	}
+	#	upgrades = {
+	#		tank_nsb_engine_upgrade = 9
+	#		tank_nsb_armor_upgrade = 4
+	#	}
+	#	icon = "GFX_ENG_light_BAB_camo"
+
+#	}
+
+	#create_equipment_variant = {
+	#	name = "Medium Mk. II"
+	#	type = medium_tank_chassis_1
+	#	parent_version = 0
+	#					modules = {
+	#						main_armament_slot = tank_medium_cannon
+	#						turret_type_slot = tank_medium_two_man_tank_turret
+	#						suspension_type_slot = tank_christie_suspension
+	#						armor_type_slot = tank_riveted_armor
+	#						engine_type_slot = tank_diesel_engine
+	#						special_type_slot_1 = tank_radio_1
+	#						special_type_slot_2 = secondary_turret_small_cannon
+	#						special_type_slot_3 = additional_machine_guns
+	#						special_type_slot_4 = squeezebore_adaptor
+	#					}
+	#					upgrades = {
+	#						tank_nsb_engine_upgrade = 14
+	#						tank_nsb_armor_upgrade = 5
+	#					}
+	#	icon = "GFX_ENG_basic_medium_tank_medium"
+	#}
+
+
+
+
+	### Variants ###
+	# Submarines #
+
+	create_equipment_variant = {
+		name = "S Class"
+		type = ship_hull_submarine_2
+		name_group = ENG_SS_HISTORICAL
+		parent_version = 0
+		design_team = mio:ENG_john_brown_organization
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_2
+			fixed_ship_engine_slot = sub_ship_engine_2
+			rear_1_custom_slot = dp_ship_secondaries_1
+		}
+	}
+	# Destroyers #
+
+	create_equipment_variant = {
+		name = "E/F/G/H Class"
+		type = ship_hull_light_2
+		name_group = ENG_DD_HISTORICAL
+		parent_version = 0
+		design_team = mio:ENG_harland_wolff_organization
+		modules = {
+			fixed_ship_battery_slot = dp_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_radar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_2
+			mid_1_custom_slot = ship_torpedo_2
+			rear_1_custom_slot = ship_torpedo_2
+		}
+}
+
+	create_equipment_variant = {
+		name = "anti-sub"
+		type = ship_hull_light_2
+		name_group = ENG_DD_HISTORICAL
+		parent_version = 0
+		design_team = mio:ENG_yarrow_shipbuilders_organization
+		modules = {
+			fixed_ship_battery_slot = dp_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_sonar_1
+			fixed_ship_radar_slot = ship_radar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = empty
+			mid_1_custom_slot = ship_depth_charge_1
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+}
+	# Light Cruisers #
+	
+	create_equipment_variant = {
+			name = "Town Class"
+			type = ship_hull_cruiser_2
+			name_group = ENG_CL_HISTORICAL
+			parent_version = 0
+			design_team = mio:ENG_cammell_laird_organization
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_2
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+				fixed_ship_radar_slot = ship_radar_1
+				fixed_ship_engine_slot = cruiser_ship_engine_2
+				fixed_ship_armor_slot = ship_armor_cruiser_3
+				fixed_ship_secondaries_slot = dp_ship_secondaries_1
+				front_1_custom_slot = ship_light_medium_battery_2
+				mid_1_custom_slot = ship_secondaries_2
+				mid_2_custom_slot = ship_secondaries_2
+				rear_1_custom_slot = ship_light_medium_battery_2
+				rear_2_custom_slot = ship_airplane_launcher_2
+			}
+		}
+
+	# Battlecruisers 
+	create_equipment_variant = {
+		name = "Revenge Class"
+		type = ship_hull_heavy_2
+		name_group = ENG_BB_HISTORICAL
+		parent_version = 0
+		design_team = mio:ENG_cammell_laird_organization
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = ship_radar_1
+			fixed_ship_engine_slot = heavy_ship_engine_2
+			fixed_ship_secondaries_slot = ship_secondaries_2
+			fixed_ship_armor_slot = ship_armor_bb_2
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_heavy_battery_2
+			mid_2_custom_slot = ship_heavy_battery_2
+			rear_1_custom_slot = ship_heavy_battery_2
+			rear_2_custom_slot = ship_airplane_launcher_2
+		}
+		
+	}
+
+	create_equipment_variant = {
+			name = "Ark Royal Class"
+			type = ship_hull_carrier_1
+			name_group = ENG_CV_HISTORICAL
+			parent_version = 0
+			design_team = mio:ENG_harland_wolff_organization
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = ship_anti_air_2
+				fixed_ship_radar_slot = ship_radar_1
+				fixed_ship_engine_slot = carrier_ship_engine_2
+				fixed_ship_secondaries_slot = dp_ship_secondaries_1
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = ship_deck_space
+				mid_2_custom_slot = ship_deck_space
+			}
+			
+		}
+	
+
+		
+	create_equipment_variant = {
+		name = "Anti-Sub"
+		type = nav_bomber_equipment_1
+		design_team = mio:ENG_avro_organization
+		upgrades = {
+			plane_range_upgrade = 5
+			plane_range_upgrade = 5
+			plane_engine_upgrade = 5
+			plane_reliability_upgrade = 5
+			}
+		
+	}
+
+		
+
+		create_equipment_variant = {
+			name = "Gloster Gladiator" 
+			type = fighter_equipment_1
+			upgrades = {
+					plane_gun_upgrade = 5
+					plane_range_upgrade = 5
+					plane_engine_upgrade = 5
+					plane_reliability_upgrade = 5
+			}
+			icon = "GFX_ENG_fighter1_medium"
+		}
+
+		create_equipment_variant = {
+			name = "Fairey Gordon" 
+			type = CAS_equipment_1
+			upgrades = {
+				plane_cas_upgrade = 5
+				plane_range_upgrade = 5
+				plane_engine_upgrade = 5
+				plane_reliability_upgrade = 5
+			}
+			icon = "GFX_ENG_CAS1_medium"
+		}
+
+		create_equipment_variant = {
+			name = "Blackburn Shark" 
+			type = cv_nav_bomber_equipment_1
+			design_team = mio:ENG_fairey_aviation_organization
+			upgrades = {
+				cv_plane_naval_upgrade = 5
+				cv_plane_range_upgrade = 5
+				plane_engine_upgrade = 5
+				plane_reliability_upgrade = 5
+			}
+			icon = "GFX_ENG_naval_bomber1_medium"
+		}
+		
+		create_equipment_variant = {
+			name = "Handley Page Heyford" 
+			type = tac_bomber_equipment_1
+			upgrades = {
+				plane_tac_bomb_upgrade = 5
+				plane_range_upgrade = 5
+				plane_engine_upgrade = 5
+				plane_reliability_upgrade = 5
+		}
+			icon = "GFX_ENG_heavy_fighter1_medium"
+		}
+		
+#	create_equipment_variant = {
+#		name = "Anti-Sub"
+#		type = large_plane_maritime_patrol_plane_airframe_0
+#		design_team = mio:ENG_avro_organization
+#		modules = {
+#			fixed_main_weapon_slot = torpedo_mounting
+#			fixed_auxiliary_weapon_slot_1 = torpedo_mounting
+#			fixed_auxiliary_weapon_slot_2 = torpedo_mounting
+#			fixed_auxiliary_weapon_slot_3 = large_bomb_bay
+#			engine_type_slot = engine_1_6x
+#			special_type_slot_1 = flying_boat_large
+#			
+#		}
+#		
+#	}
+#
+#		
+#
+#		create_equipment_variant = {
+#			name = "Gloster Gladiator" 
+#			type = small_plane_airframe_1
+#			modules = {
+#				fixed_main_weapon_slot = light_mg_4x
+#				fixed_auxiliary_weapon_slot_1 = light_mg_4x
+#				engine_type_slot = engine_2_2x
+#				special_type_slot_1 = drop_tanks
+#				special_type_slot_2 = lmg_defense_turret_2x
+#			}
+#			icon = "GFX_ENG_fighter1_medium"
+#		}
+#
+#		create_equipment_variant = {
+#			name = "Fairey Gordon" 
+#			type = small_plane_cas_airframe_0
+#			modules = {
+#				fixed_main_weapon_slot = bomb_locks
+#				fixed_auxiliary_weapon_slot_1 = bomb_locks
+#				engine_type_slot = engine_2_2x
+#				special_type_slot_1 = drop_tanks
+#				special_type_slot_2 = lmg_defense_turret_2x
+#			}
+#			obsolete = yes
+#			icon = "GFX_ENG_CAS1_medium"
+#		}
+#
+#		create_equipment_variant = {
+#			name = "Blackburn Shark" 
+#			type = cv_small_plane_naval_bomber_airframe_1
+#			design_team = mio:ENG_fairey_aviation_organization
+#			modules = {
+#				fixed_main_weapon_slot = torpedo_mounting
+#				engine_type_slot = engine_1_1x
+#				special_type_slot_1 = dive_brakes_small
+#			}
+#			icon = "GFX_ENG_naval_bomber1_medium"
+#		}
+#		create_equipment_variant = {
+#			name = "Handley Page Heyford" 
+#			type = medium_plane_airframe_0
+#			modules = {
+#				fixed_main_weapon_slot = medium_bomb_bay
+#				engine_type_slot = engine_1_2x
+#				special_type_slot_1 = empty
+#			}
+#			obsolete = yes
+#		}
+#		create_equipment_variant = {
+#			name = "Bristol Blenheim" 
+#			type = medium_plane_airframe_1
+#			modules = {
+#				fixed_main_weapon_slot = medium_bomb_bay
+#				engine_type_slot = engine_2_2x
+#				special_type_slot_1 = lmg_defense_turret
+#			}
+#			icon = "GFX_ENG_heavy_fighter1_medium"
+#		}
+#	
+#

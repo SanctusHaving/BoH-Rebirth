@@ -1,0 +1,37 @@
+
+state={
+	id=938
+	name="STATE_938"
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {
+			owner = USA
+			add_core_of = USA
+
+		}
+		buildings = {
+			infrastructure = 3
+
+		}
+		owner = USA
+		victory_points = {
+			560 1 
+		}
+		add_core_of = USA
+		add_core_of = USA
+
+	}
+
+	provinces={
+		805 1500 2082 3960 4577 5001 6968 7628 9829 9920 10504 10778 10861 12486 
+	}
+	manpower=1
+	buildings_max_level_factor=1.000
+	state_category=amegapolis
+	local_supplies=0.000
+}

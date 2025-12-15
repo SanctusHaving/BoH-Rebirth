@@ -1,0 +1,37 @@
+
+state={
+	id=385
+	name="STATE_385"
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {
+			owner = USA
+			add_core_of = USA
+
+		}
+		owner = USA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+
+
+		}
+		add_core_of = USA
+	
+
+	}
+
+	provinces={
+		1414 4347 4826 7721 7865 10305 10625 12183 12553 
+	}
+	manpower=953785
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

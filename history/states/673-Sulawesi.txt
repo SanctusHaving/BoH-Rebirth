@@ -1,0 +1,45 @@
+
+state={
+	id=673
+	name="STATE_673"
+	resources={
+		rubber=15.000
+	}
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {
+			owner = HOL
+			add_core_of = HOL
+
+		}
+		add_dynamic_modifier = { modifier = south_east_asian_jungles }
+		owner = HOL
+		add_core_of = HOL
+		victory_points = {
+			10263 20
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 4
+			10263 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		1589 4308 4349 4537 4564 7336 7598 10222 10263 10450 10464 12330 12444 
+	}
+	manpower=1
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

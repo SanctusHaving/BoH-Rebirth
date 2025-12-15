@@ -1,0 +1,269 @@
+﻿
+units= {
+
+	##### NAVAL UNITS #####
+	### METRPOLITAN FRANCE ###
+	fleet = {
+		name = "Amiral Nord"
+		naval_base = 4948 # Dunkerque
+		task_force = {				
+			name = "1ère Région Navale"			
+            location = 4948
+			# 8e Division des Contre-Torpilleurs
+			ship = { name = "Le Terrible" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "L'Audacieux" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+		}
+		task_force = {				
+			name = "Sous-Marins Force du Nord"			
+            location = 4948
+			# 16e Division des Sous-Marins
+			ship = { name = "Orphée" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Amazone" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "La Sybille" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Antiope" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+		}				
+	}
+		
+	fleet = {
+		name = "Amiral Ouest"
+		naval_base = 4948 # Brest
+		task_force = {
+			name = "2ème Région Navale"
+            location = 4948
+			ship = { name = "Béarn" definition = carrier start_experience_factor = 0.5 equipment = { ship_hull_carrier_2 = { amount = 1 owner = FRA version_name = "Béarn Class" } } 
+			}
+			# 2e Division des Contre-Torpilleurs
+			ship = { name = "Jaguar" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Chacal" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Léopard" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Panthère" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			# 2e Légère Division des Contre-Torpilleurs
+			ship = { name = "Fougueux" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Frondeur" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "L'Adroit" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			# 4e Légère Division des Contre-Torpilleurs
+			ship = { name = "Bourrasque" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Ouragan" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Orage" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			# 5e Légère Division des Contre-Torpilleurs
+			ship = { name = "Brestois" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Le Foudroyant" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Boulonnais" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			# 6e Légère Division des Contre-Torpilleurs
+			ship = { name = "Cyclone" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Siroco" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Mistral" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+		}				
+		task_force = {				
+			name = "4ème Escadron Sous-Marins"			
+            location = 4948
+			# 2e Division des Sous-Marins
+			ship = { name = "Pasteur" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Achille" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			# 6e Division des Sous-Marins
+			ship = { name = "Persée" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Poncelet" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Ajax" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Archimède" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			# 8e Division des Sous-Marins
+			ship = { name = "Surcouf" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Phénix" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+		}				
+	}
+
+	fleet = {
+		name = "Amiral Sud"			
+		naval_base = 4948 # Toulon
+		task_force = {				
+			name = "3ème Région Navale"			
+            location = 4948
+			ship = { name = "Courbet" definition = battleship start_experience_factor = 0.5 equipment = { ship_hull_heavy_2 = { amount = 1 owner = FRA version_name = "Bretagne Class" } } }     
+			ship = { name = "Paris" definition = battleship start_experience_factor = 0.5 equipment = { ship_hull_heavy_2 = { amount = 1 owner = FRA version_name = "Bretagne Class" } } }
+			ship = { name = "Algérie" definition = light_cruiser start_experience_factor = 0.5 equipment = {ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Duguay-Trouin Class" } } }			
+			ship = { name = "Foch" definition = light_cruiser start_experience_factor = 0.5 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Duguay-Trouin Class" } } }
+			ship = { name = "Dupleix" definition = light_cruiser start_experience_factor = 0.5 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Duguay-Trouin Class" } } }
+			ship = { name = "Colbert" definition = light_cruiser start_experience_factor = 0.5 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Duguay-Trouin Class" } } }
+			ship = { name = "Duquesne" definition = light_cruiser start_experience_factor = 0.5 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Duguay-Trouin Class" } } }
+			ship = { name = "Tourville" definition = light_cruiser start_experience_factor = 0.5 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Duguay-Trouin Class" } } }
+			# 4e Division des Contre-Torpilleurs
+			ship = { name = "Lynx" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Tigre" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			# 5e Division des Contre-Torpilleurs
+			ship = { name = "Tartu" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Chevalier Paul" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Vauquelin" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			# 7e Division des Contre-Torpilleurs
+			ship = { name = "Gerfaut" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Albatros" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Vautour" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			# 9e Division des Contre-Torpilleurs
+			ship = { name = "Cassard" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Maillé Brézé" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Kersaint" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+		}				
+		task_force = {				
+			name = "3ème Escadron Sous-Marins"			
+            location = 4948
+			# 1e Division des Sous-Marins
+			ship = { name = "Le Glorieux" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			# 3 Division des Sous-Marins
+			ship = { name = "Protée" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Actéon" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Fresnel" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Achéron" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			# 5e Division des Sous-Marins
+			ship = { name = "L`Espoire" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Pégase" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Monge" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+		}				
+		task_force = {				
+			name = "5ème Escadron Sous-Marins"			
+            location = 4948
+			# 7e Division des Sous-Marins
+			ship = { name = "Redoutable" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Vengeur" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			# 13e Division des Sous-Marins
+			ship = { name = "Circé" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Calypso" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Thétis" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Doris" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			# 15e Division des Sous-Marins
+			ship = { name = "Argonaute" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Sirène" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Naïade" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Galathée" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			# 21e Division des Sous-Marins
+			ship = { name = "Diamant" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Perle" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+		}				
+	}
+
+	### NORTH AFRICA ###				
+	fleet = {
+		name = "Amiral Afrique"			
+		naval_base = 4948 # Oran
+		task_force = {				
+			name = "Flottille de Haute Mers"			
+            location = 4948
+			ship = { name = "Provence" pride_of_the_fleet = yes definition = battleship start_experience_factor = 0.5 equipment = { ship_hull_heavy_2 = { amount = 1 owner = FRA version_name = "Bretagne Class" } } }			
+			ship = { name = "Lorraine" definition = battleship start_experience_factor = 0.5 equipment = { ship_hull_heavy_2 = { amount = 1 owner = FRA version_name = "Bretagne Class" } } }			
+			ship = { name = "Bretagne" definition = battleship start_experience_factor = 0.5 equipment = { ship_hull_heavy_2 = { amount = 1 owner = FRA version_name = "Bretagne Class" } } }			
+			ship = { name = "Pluton" definition = light_cruiser start_experience_factor = 0.5 equipment ={ ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "La Galissonnière Class" } } }
+			# 1e Légère Division des Contre-Torpilleurs
+			ship = { name = "La Palme" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Le Mars" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Tempête" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			# 3e Légère Division des Contre-Torpilleurs
+			ship = { name = "La Railleuse" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Le Fortune" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Simoun" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			# 7e Légère Division des Contre-Torpilleurs
+			ship = { name = "Tramontane" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Typhon" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Tornade" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			# 8e Légère Division des Contre-Torpilleurs
+			ship = { name = "Le Bordelais" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "L'Alcyon" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Trombe" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			# 9e Légère Division des Contre-Torpilleurs
+			ship = { name = "Forbin" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+			ship = { name = "Basque" definition = destroyer start_experience_factor = 0.5 equipment ={ ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }	
+		}				
+		task_force = {				
+			name = "Force d'Attaque Légère"			
+            location = 4948
+			ship = { name = "La Galissonnière" definition = light_cruiser start_experience_factor = 0.5 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "La Galissonnière Class" } } }
+			ship = { name = "Émile Bertin" definition = light_cruiser start_experience_factor = 0.5 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "La Galissonnière Class" } } }
+			# 1e Division des Contre-Torpilleurs
+			ship = { name = "Lion" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Vauban" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Bison" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			# 3e Division des Contre-Torpilleurs
+			ship = { name = "Guépard" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Valmy" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Verdun" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			# 6e Division des Contre-Torpilleurs
+			ship = { name = "Aigle" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Milan" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+			ship = { name = "Épervier" definition = destroyer start_experience_factor = 0.5 equipment = { ship_hull_light_2 = { amount = 1 owner = FRA version_name = "Le Fantasque Class" } } }
+		}				
+		task_force = {				
+			name = "Flotte d'Afrique de l'Ouest"			
+            location = 4948
+			ship = { name = "Jeanne d'Arc" definition = light_cruiser start_experience_factor = 0.5 equipment ={ ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "La Galissonnière Class" } } }
+			ship = { name = "Duguay-Trouin" definition = light_cruiser start_experience_factor = 0.5 equipment ={ ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "La Galissonnière Class" } } }
+			ship = { name = "Primauguet" definition = light_cruiser start_experience_factor = 0.5 equipment ={ ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "La Galissonnière Class" } } }
+		}
+		task_force = {				
+			name = "2ème Escadron Sous-Marins" 			
+            location = 4948
+			# 4e Division des Sous-Marins
+			ship = { name = "Le Centaure" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Argo" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Pascal" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Henri Poincaré" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			# 12e Division des Sous-Marins
+			ship = { name = "Orion" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Ondine" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Méduse" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Amphitrite" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Oréade" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "La Psyché" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			# 14e Division des Sous-Marins
+			ship = { name = "Diane" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Ariane" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Eurydice" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Danaé" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+		}				
+		task_force = {				
+			name = "6ème Escadron Sous-Marins"			
+            location = 4948
+			# 9e Division des Sous-Marins
+			ship = { name = "Caïman" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Morse" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Souffleur" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			# 10e Division des Sous-Marins
+			ship = { name = "Phoque" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Espadon" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Dauphin" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			# 17e Division des Sous-Marins
+			ship = { name = "Aréthuse" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Atalante" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "La Vestale" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "La Sultane" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			# 20e Division des Sous-Marins
+			ship = { name = "Saphir" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Turquoise" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Nautilus" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+			ship = { name = "Rubis" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }
+		}				
+		task_force = {				
+			name = "Sous-Marins Force de Levant"			
+            location = 4948
+			# 11e Division des Sous-Marins
+			ship = { name = "Requin" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Marsouin" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+			ship = { name = "Narval" definition = submarine start_experience_factor = 0.5 equipment = { ship_hull_submarine_2 = { amount = 1 owner = FRA version_name = "Redoutable Class" } } }				
+		}				
+	}
+
+	### FAR EAST ###				
+	fleet = {
+		name = "Flotte d'Extrême Orient"
+		naval_base = 4948 # Saigon
+		task_force = {
+			name = "Flotte d'Extrême Orient"
+            location = 4948
+			ship = { name = "Suffren" definition = light_cruiser start_experience_factor = 0.5 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "Duguay-Trouin Class" } } }
+			ship = { name = "Lamotte-Picquet" definition = light_cruiser start_experience_factor = 0.5 equipment ={ ship_hull_cruiser_2 = { amount = 1 owner = FRA version_name = "La Galissonnière Class" } } }
+		}
+	}
+} 
+
+
+
+#########################
+## STARTING PRODUCTION ##
+#########################
+
+#####################

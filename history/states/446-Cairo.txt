@@ -1,0 +1,56 @@
+
+state={
+	id=446
+	name="STATE_446" # Suez
+	manpower = 131732
+	state_category = wasteland
+resources={
+		oil=10
+	}
+	history={
+		owner = ENG
+		buildings = {
+			infrastructure = 3
+			
+			
+			4073 = {
+				naval_base = 2
+
+			}
+			12049 = {
+				coastal_bunker = 7
+
+			}
+			1155 = {
+				coastal_bunker = 7
+
+			}	
+			12049 = {
+				naval_base = 10
+
+			}
+
+		}
+		
+		victory_points = {
+			12049 5 
+		}
+		
+		victory_points = {
+			4073 3 
+		}
+		add_dynamic_modifier = {
+			modifier = african_fight days = 2920 
+		}
+		 
+
+	}
+
+	provinces={
+		1155 4073 9947 12049 13336 13335
+	}
+
+	buildings_max_level_factor=1.000
+	
+	local_supplies=0.000
+}

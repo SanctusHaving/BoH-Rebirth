@@ -1,0 +1,13 @@
+﻿units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "F. Der Grosse"			
+		naval_base = 6389 # Clydebank
+		task_force = {
+			name = "HMS Vanguard"
+			location = 6389 # Clydebank
+			ship = { name = "F. Der Grosse" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = GER version_name = "Der Grosse Class" } } }
+			ship = { name = "F. Der Grosse 1" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = GER version_name = "Der Grosse Class" } } }
+		}
+	}
+}

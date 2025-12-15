@@ -1,0 +1,36 @@
+
+state={
+	id=520
+	name="STATE_520"
+	resources={
+		steel=22.000
+	}
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = AST add_core_of = AST }
+		owner = AST
+		buildings = {
+			infrastructure = 3
+			air_base = 40
+			7669 = { naval_base = 10 }
+			12499 = { naval_base = 10 }
+		}
+		victory_points = { 7669 20 }
+		victory_points = { 12499 5 }
+		add_core_of = AST
+
+	}
+
+	provinces={
+		1410 1422 1431 7457 7669 10276 10288 12290 12326 12499 13704 13708 13710 13720 13723 13728 13734 13735 13736 13742 13746 13749 13751 13752 13756 13758 13759 13761 13762 13763 13766 13767 13769 13770 13771 13772 
+	}
+	manpower=13000
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=0.000
+}

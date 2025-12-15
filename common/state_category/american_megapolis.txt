@@ -1,0 +1,8 @@
+state_categories={
+	amegapolis = {
+		local_building_slots = 46
+	
+			color = { 0 8 240 }
+
+	}
+}

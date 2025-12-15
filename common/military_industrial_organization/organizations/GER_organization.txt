@@ -1,0 +1,187 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+ #################### 
+
+
+GER_porsche_organization = {
+	include = generic_infantry_tank_organization
+	icon = GFX_idea_porsche
+	
+	allowed = {	
+		
+			tag = GER 
+		}
+}
+
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+GER_germaniawerft_organization = {
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_germaniawerft
+	
+	allowed = {	
+		tag = GER 
+	}
+}
+
+GER_blohm_und_voss_organization = {
+	include = generic_raider_ship_organization
+	icon = GFX_idea_blohm_und_voss
+	
+	allowed = {	
+		tag = GER 
+	}
+	add_trait = { 
+		token = ITA_mio_trait_new_industrialization_program
+		name = ITA_new_industrialization_program
+		icon = GFX_generic_mio_department_icon_ship_submarine_survivability
+		special_trait_background = yes
+
+		position = { x=4 y=4 }  
+	
+		limit_to_equipment_type = { submarine }
+
+		equipment_bonus = {
+			naval_range = 1
+		}
+
+	}
+}
+GER_weserburg_organization = {
+	include = generic_escort_ship_organization
+	icon = GFX_idea_germaniawerft
+	
+	allowed = {	
+		tag = GER 
+	}
+}
+
+GER_hamburg_organization = {
+	include = generic_task_force_ship_organization
+	icon = GFX_idea_blohm_und_voss
+	
+	allowed = {	
+		tag = GER 
+	}
+}
+
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+GER_messerschmitt_organization = {
+	include = generic_light_aircraft_organization
+	icon = GFX_idea_messerschmitt
+	
+	allowed = {	
+	
+			tag = GER
+	}
+}
+
+GER_junkers_organization = {
+	include = generic_cas_aircraft_organization
+	icon = GFX_idea_junkers
+	
+	allowed = {	 
+		
+			tag = GER 
+	}
+}
+
+GER_focke_wulf_organization = {
+	include = generic_heavy_aircraft_organization
+	icon = GFX_idea_focke_wulf
+	
+	allowed = {	
+		tag = GER 
+	}
+}
+
+GER_heinkel_organization = {
+	include = generic_medium_aircraft_organization
+	icon = GFX_idea_heinkel
+	
+	allowed = {	
+	
+			tag = GER 
+	}
+}
+
+GER_dornier_organization = {
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_dornier
+	
+	allowed = {	
+		tag = GER 
+	}
+}
+
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################
+
+GER_rheinmetall_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_rheinmetall
+	
+	allowed = {	
+	
+			tag = GER 
+			
+	}
+	
+}
+
+GER_mauser_organization = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_mauser
+	
+	allowed = {	 
+	
+			tag = GER 
+		
+	}
+	
+	
+}
+
+GER_opel_organization = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_opel
+	
+	allowed = {	
+		
+			tag = GER
+	}
+	
+}

@@ -1,0 +1,47 @@
+
+state={
+	id=334
+	name="STATE_334"
+	resources={
+		rubber=25.000
+		oil=2.000
+		aluminium=7 # was: 10
+	}
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {
+			owner = HOL
+			add_core_of = HOL
+
+		}
+		add_dynamic_modifier = { modifier = south_east_asian_jungles }
+		owner = HOL
+		add_core_of = HOL
+		victory_points = {
+			10237 20
+		}
+		buildings = {
+			infrastructure = 3
+			10237 = {
+				naval_base = 3
+
+			}
+		
+
+		}
+
+	}
+
+	provinces={
+		1225 1416 2184 7296 7355 10138 10178 10237 10266 12110 12225 12252 12280 13368 13369 13370 
+	}
+	manpower=1
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

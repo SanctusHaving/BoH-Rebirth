@@ -1,0 +1,36 @@
+
+state={
+	id=48
+	name="STATE_48"
+	manpower = 16685989
+	resources={
+		aluminium = 2
+		steel = 50
+	}
+	
+	
+	state_category = city
+
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	
+		owner = BUL
+		victory_points = { #Sofia
+			949 15 
+		}
+		victory_points = { #Vidin
+			9771 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 5
+			air_base = 3
+		}
+		add_core_of = BUL
+		1936.1.1.14 = { owner = WST add_core_of = WST }
+	}
+
+	provinces={
+		793 935 949 965 3908 3971 9771 11754 
+	}
+
+	local_supplies=0.0 
+}

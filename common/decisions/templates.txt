@@ -1,0 +1,168 @@
+BoH_templates = {
+	
+	decision_allow_templates = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {	is_ai = no
+		}
+
+		visible = {
+			NOT = { has_country_flag = templates_decisions_allowed_flag }
+		}
+
+		complete_effect = {
+			set_country_flag = templates_decisions_allowed_flag
+		}
+	}
+
+	decision_close_templates = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			
+		}
+
+		available = {is_ai = no
+		}
+
+		visible = {
+			has_country_flag = templates_decisions_allowed_flag
+		}
+
+		complete_effect = {
+			clr_country_flag = templates_decisions_allowed_flag
+		}
+	}
+
+	
+	decision_20w_template = {
+		fire_only_once = no
+		visible = {	has_country_flag = templates_decisions_allowed_flag }
+		complete_effect = {
+	
+						division_template = {
+					name = "Generalist"
+					regiments = {
+						infantry = { x = 0 y = 0 } infantry = { x = 1 y = 0 } infantry = { x = 2 y = 0 }  infantry = { x = 3 y = 0 } infantry = { x = 4 y = 0 } 
+						infantry = { x = 0 y = 1 } infantry = { x = 1 y = 1 } infantry = { x = 2 y = 1 }  infantry = { x = 3 y = 1 } infantry = { x = 4 y = 1 } 						 
+						infantry = { x = 0 y = 2 } 	infantry = { x = 1 y = 2 } infantry = { x = 2 y = 2 } 
+						
+					
+					}
+					support = { engineer = { x = 0 y = 0 } anti_air = { x = 0 y = 1 } anti_tank = { x = 0 y = 2 } military_police = { x = 0 y = 3 }     }
+				}				
+			}
+	}
+
+	decision_40w_template_tanks_2_lvl_mp = {
+		fire_only_once = no
+		visible = {	has_country_flag = templates_decisions_allowed_flag }
+		complete_effect = {
+			division_template = {
+			name = "tanks!2 lvl of police"
+
+				regiments = {
+					heavy_armor = { x = 0 y = 0 }  heavy_armor = { x = 1 y = 0 }	heavy_armor = { x = 2 y = 0 }	mechanized = { x = 3 y = 0 }	mechanized = { x = 4 y = 0 }
+					heavy_armor = { x = 0 y = 1 }  heavy_armor = { x = 1 y = 1 }	heavy_armor = { x = 2 y = 1 }	mechanized = { x = 3 y = 1 }	mechanized = { x = 4 y = 1 }
+					heavy_armor = { x = 0 y = 2 }  heavy_armor = { x = 1 y = 2 }	heavy_armor = { x = 2 y = 2 }	mechanized = { x = 3 y = 2 }	mechanized = { x = 4 y = 2 }
+					heavy_armor = { x = 0 y = 3 }  heavy_armor = { x = 1 y = 3 }	heavy_armor = { x = 2 y = 3 }	mechanized = { x = 3 y = 3 }	mechanized = { x = 4 y = 3 }
+					heavy_armor = { x = 0 y = 4 }   																mot_anti_air_brigade = { x = 3 y = 4 }		mechanized = { x = 4 y = 4 }
+																													mot_anti_air_brigade = { x = 3 y = 5 }	
+				}			
+				support = {
+				engineer = { x = 0 y = 0 }				mot_recon = {x = 1 y = 0 }
+				signal_company = { x = 0 y = 1 }		military_police = {x = 1 y = 1 }
+				medium_flame_tank = { x = 0 y = 2 }		logistics_company = {x = 1 y = 2 }
+				field_hospital = { x = 0 y = 3 }		maintenance_company = {x = 1 y = 3 }
+				}
+			}				
+		}
+	  }  	
+
+	decision_40w_template__modern_tanks_3_lvl_mp = {
+		fire_only_once = no
+		visible = {	has_country_flag = templates_decisions_allowed_flag }
+		complete_effect = {
+			division_template = {
+			name = "modern_tanks"
+
+	regiments = {
+		modern_armor = { x = 0 y = 0 }	modern_armor = { x = 1 y = 0 }	modern_armor = { x = 2 y = 0 }	mechanized = { x = 3 y = 0 }	mechanized = { x = 4 y = 0 }
+		modern_armor = { x = 0 y = 1 }	modern_armor = { x = 1 y = 1 }	modern_armor = { x = 2 y = 1 }	mechanized = { x = 3 y = 1 }	mechanized = { x = 4 y = 1 }
+		modern_armor = { x = 0 y = 2 }	modern_armor = { x = 1 y = 2 }	modern_armor = { x = 2 y = 2 }	mechanized = { x = 3 y = 2 }	mechanized = { x = 4 y = 2 }
+		modern_armor = { x = 0 y = 3 }	modern_armor = { x = 1 y = 3 }									mechanized = { x = 3 y = 3 }	mot_anti_air_brigade = { x = 4 y = 3 }	
+		modern_armor = { x = 0 y = 4 }	modern_armor = { x = 1 y = 4 }									mechanized = { x = 3 y = 4 }	mot_anti_air_brigade = { x = 4 y = 4 }	
+	}
+				support = {
+				engineer = { x = 0 y = 0 }				mot_recon = {x = 1 y = 0 }
+				signal_company = { x = 0 y = 1 }		military_police = {x = 1 y = 1 }
+				medium_flame_tank = { x = 0 y = 2 }		logistics_company = {x = 1 y = 2 }
+				field_hospital = { x = 0 y = 3 }		maintenance_company = {x = 1 y = 3 }
+				}
+			}				
+		}
+	  } 	  
+
+	decision_40w_template_light_tanks = {
+		fire_only_once = no
+		visible = {	has_country_flag = templates_decisions_allowed_flag }
+		complete_effect = {
+			division_template = {
+			name = "light_tanks"
+
+	regiments = {
+		light_armor = { x = 0 y = 0 }	light_armor = { x = 1 y = 0 }	light_armor = { x = 2 y = 0 }	motorized = { x = 3 y = 0 }	motorized = { x = 4 y = 0 }
+		light_armor = { x = 0 y = 1 }	light_armor = { x = 1 y = 1 }	light_armor = { x = 2 y = 1 }	motorized = { x = 3 y = 1 }	motorized = { x = 4 y = 1 }
+		light_armor = { x = 0 y = 2 }	light_armor = { x = 1 y = 2 }	light_armor = { x = 2 y = 2 }	motorized = { x = 3 y = 2 }	motorized = { x = 4 y = 2 }
+		light_armor = { x = 0 y = 3 }	light_armor = { x = 1 y = 3 }	light_armor = { x = 2 y = 3 }	motorized = { x = 3 y = 3 }	mot_anti_air_brigade = { x = 4 y = 3 }	
+		light_armor = { x = 0 y = 4 }	light_armor = { x = 1 y = 4 }	light_armor = { x = 2 y = 4 }	motorized = { x = 3 y = 4 } mot_anti_air_brigade = { x = 4 y = 4 }	
+		light_armor = { x = 0 y = 5 }																	motorized = { x = 3 y = 5 }
+	}
+				support = {
+				engineer = { x = 0 y = 0 }				armored_car_recon = {x = 1 y = 0 }
+				signal_company = { x = 0 y = 1 }		military_police = {x = 1 y = 1 }
+				medium_flame_tank = { x = 0 y = 2 }		logistics_company = {x = 1 y = 2 }
+				field_hospital = { x = 0 y = 3 }		maintenance_company = {x = 1 y = 3 }
+				anti_air = { x = 0 y = 4 }				anti_tank = {x = 1 y = 4 }
+				}
+			}				
+		}
+	} 	
+  
+#	BoH_fighter_template = {
+#		
+#		fire_only_once = no
+#		visible = {	has_country_flag = templates_decisions_allowed_flag }
+#		available = { 
+#		has_tech = improved_small_airframe
+#		has_tech = aa_cannon_1
+#		has_tech = aa_lmg
+#		has_tech = range_improvements
+#		has_tech = survivability_studies
+#		}
+#		complete_effect = {
+#			recommended_fighter = yes
+#		}
+#	}
+#	BoH_cas_template = {
+#		
+#		fire_only_once = no
+#		visible = {	has_country_flag = templates_decisions_allowed_flag }
+#		available = { 
+#		has_tech = improved_small_airframe
+#		has_tech = range_improvements
+#		has_tech = survivability_studies
+#		has_tech = early_bombs
+#		has_tech = antitank2
+#		}
+#		complete_effect = {
+#			recommended_CAS = yes
+#		}
+#	}
+}

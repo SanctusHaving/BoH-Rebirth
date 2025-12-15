@@ -1,0 +1,23 @@
+﻿
+
+### Starting Production ###
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "DEN"
+		}
+		requested_factories = 1
+		progress = 0.85
+		efficiency = 100
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "DEN"
+		}
+		requested_factories = 1
+		progress = 0.88
+		efficiency = 100
+	}
+}

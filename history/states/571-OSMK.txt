@@ -1,0 +1,30 @@
+
+state={
+	id=571
+	name="STATE_571" # Omsk
+	manpower = 1317157
+	
+	state_category = siberia
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = SOV}	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV
+		buildings = {
+			infrastructure = 3
+			
+		}
+		victory_points = {
+			10696 5 
+		}
+		add_core_of = SOV add_core_of = WST
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 2
+			}
+		}
+	}
+
+	provinces={
+		1709 1800 1835 4700 7800 10568 10626 10696 12546 12580 12652 
+	}
+
+	local_supplies=8.0 
+}

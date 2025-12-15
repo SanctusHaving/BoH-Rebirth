@@ -1,0 +1,187 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+ #################### 
+
+
+FRA_renault_organization = {
+	include = generic_infantry_tank_organization
+	icon = GFX_idea_renault
+	allowed = {	
+	
+			tag = FRA 
+			
+	}
+	add_trait = { 
+		token = FRA_mio_trait_automitrailleuses
+		name = FRA_mio_trait_automitrailleuses
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		special_trait_background = yes
+		
+		position = { x=5 y=4 }  
+	
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank }
+		
+		production_bonus = {
+			production_efficiency_gain_factor = 5
+		}
+
+	}
+	
+}
+
+
+#FRA_amx_organization = { # TODO set up correct from focus if needed
+#	include = generic_mobile_tank_organization
+#	icon = GFX_idea_generic_tank_manufacturer_2
+#	allowed = {	
+#		tag = FRA 
+#	}
+#}
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+FRA_fcm_organization = {
+	include = generic_escort_ship_organization
+	icon = GFX_idea_fcm
+	allowed = {	
+		tag = FRA 
+
+	}
+}
+
+FRA_aeb_organization = {
+	include = generic_task_force_ship_organization
+	icon = GFX_idea_FRA_aeb
+	allowed = {	
+		tag = FRA 
+
+	}
+}
+
+FRA_acl_organization = {
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_FRA_acl
+	allowed = {	
+		tag = FRA 
+	
+	}
+}
+
+FRA_acf_organization = {
+	include = generic_raider_ship_organization
+	icon = GFX_idea_FRA_acf
+	allowed = {	
+		tag = FRA 
+	
+	}
+}
+
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+FRA_morane_saulnier_organization = {
+	include = generic_light_aircraft_organization
+	icon = GFX_idea_morane_saulnier
+	allowed = {	
+		tag = FRA 
+
+	}
+}
+
+FRA_bloch_organization = {
+	include = generic_medium_aircraft_organization
+	icon = GFX_idea_bloch
+	allowed = {	
+
+			tag = FRA 
+			
+	}
+}
+
+FRA_amiot_organization = {
+	include = generic_heavy_aircraft_organization
+	icon = GFX_idea_amiot
+	allowed = {	
+		tag = FRA 
+
+	}
+}
+
+FRA_levasseur_organization = {
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_levasseur
+	allowed = {	
+		tag = FRA 
+		
+	}
+}
+
+FRA_SNCAC_organization = {
+	name = SNCAC
+	include = generic_cas_aircraft_organization
+	icon = GFX_idea_FRA_sncac
+	allowed = {	
+		tag = FRA 
+
+	}
+}
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################
+
+FRA_somua_organization = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_somua
+	
+	allowed = {	
+
+			tag = FRA 
+	}
+}
+
+FRA_mas_organization = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_mas
+	
+	allowed = {	 
+	
+			tag = FRA 
+	}
+}
+
+FRA_schneider_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_schneider
+	allowed = {	
+		tag = FRA 
+	}
+}

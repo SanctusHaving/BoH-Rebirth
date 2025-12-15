@@ -1,0 +1,38 @@
+
+state={
+	id=455
+	name="STATE_455"
+	manpower = 932000
+	
+	state_category = rural
+resources={
+		oil=10
+		tungsten=20.000
+	}
+	history={
+		owner = ENG
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			4115 = {
+				naval_base = 4
+			}
+		}
+		victory_points = {
+			7151 1 
+		}
+		victory_points = {
+			11976 1 
+		}
+	add_dynamic_modifier = {
+			modifier = african_fight days = 2920 
+		}
+		 
+	}
+
+	provinces={
+		1544 4017 4115 4440 4562 4574 4591 4603 7001 7151 7170 10089 11976 
+	}
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,662 @@
+technologies = {
+
+    boh_tank_base_guns = {
+
+		enable_equipment_modules = {
+			tank_heavy_cannon
+			tank_heavy_velocity_cannon_1
+			tank_medium_cannon
+			tank_high_velocity_cannon
+			
+			tank_anti_air_cannon
+		}
+
+		research_cost = 0.5
+		start_year = 1936
+
+        path = {
+			leads_to_tech = boh_tank_heavy_guns_1
+			research_cost_coeff = 1
+        }
+
+		path = {
+			leads_to_tech = boh_tank_medium_guns_1
+			research_cost_coeff = 1
+        }
+		path = {
+			leads_to_tech = boh_anti_air_gun_1
+			research_cost_coeff = 1
+        }
+		path = {
+			leads_to_tech = boh_basic_light_cannons
+			research_cost_coeff = 1
+        }
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = 1 y = 0 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_heavy_guns_1 = {
+
+		enable_equipment_modules = {
+			tank_heavy_cannon
+			tank_heavy_velocity_cannon_1
+		}
+		research_cost = 1
+		start_year = 1936
+
+        path = {
+			leads_to_tech = boh_tank_heavy_shells_1
+			research_cost_coeff = 1
+        }
+		folder = {
+			name = boh_guns_folder
+			position = { x = -2 y = 3 }
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_heavy_shells_1 = {
+
+		heavy_armor = {
+			hard_attack = 0.05
+		}
+
+		research_cost = 0.75
+		start_year = 1939
+
+        path = {
+			leads_to_tech = boh_tank_heavy_guns_2
+			research_cost_coeff = 1
+        }
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = -2 y = 7 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+	boh_tank_medium_guns_1 = {
+
+		enable_equipment_modules = {
+			tank_medium_cannon
+			tank_high_velocity_cannon
+		}
+		research_cost = 1
+		start_year = 1936
+
+        path = {
+			leads_to_tech = boh_tank_medium_shells_1
+			research_cost_coeff = 1
+        }
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = 4 y = 3 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+	boh_tank_medium_shells_1 = {
+
+		research_cost = 0.75
+		start_year = 1939
+
+		medium_armor = {
+			hard_attack = 0.05
+		}
+        path = {
+			leads_to_tech = boh_tank_medium_guns_2
+			research_cost_coeff = 1
+        }
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = 4 y = 7 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_medium_guns_2 = {
+
+		enable_equipment_modules = {
+			tank_medium_cannon_2
+			tank_high_velocity_cannon_2
+		}
+
+		research_cost = 1
+		start_year = 1941
+
+        path = {
+			leads_to_tech = boh_tank_medium_shells_2
+			research_cost_coeff = 1
+        }
+
+		path = {
+			leads_to_tech = boh_tank_medium_howizer_1
+			research_cost_coeff = 1
+        }
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = 4 y = 9 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_medium_howizer_1 = {
+
+		enable_equipment_modules = {
+			tank_medium_howitzer
+		}
+		
+		research_cost = 1
+		start_year = 1941
+
+		path = {
+			leads_to_tech = boh_tank_medium_howizer_2
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = 5 y = 11 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_medium_howizer_2 = {
+
+		enable_equipment_modules = {
+			tank_medium_howitzer_2
+		}
+		
+		research_cost = 1
+		start_year = 1941
+
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = 5 y = 15 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_heavy_howizer = {
+
+		enable_equipment_modules = {
+			tank_heavy_howitzer
+		}
+		
+		research_cost = 1
+		start_year = 1941
+
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = -1 y = 11 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_medium_shells_2 = {
+
+		research_cost = 0.75
+		start_year = 1942
+		medium_armor = {
+			soft_attack = 0.05
+		}
+		path = {
+			leads_to_tech = boh_tank_medium_guns_3
+			research_cost_coeff = 1
+        }
+		folder = {
+			name = boh_guns_folder
+			position = { x = 4 y = 13 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_medium_guns_3 = {
+
+		enable_equipment_modules = {
+			tank_medium_cannon_3
+			tank_high_velocity_cannon_3
+		}
+
+		research_cost = 1
+		start_year = 1943
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = 4 y = 17 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_heavy_guns_2 = {
+
+		enable_equipment_modules = {
+			tank_heavy_cannon_2
+			tank_heavy_velocity_cannon_2
+		}
+		
+		research_cost = 1
+		start_year = 1941
+
+        path = {
+			leads_to_tech = boh_tank_heavy_shells_2
+			research_cost_coeff = 1
+        }
+		path = {
+			leads_to_tech = boh_tank_heavy_howizer
+			research_cost_coeff = 1
+        }
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = -2 y = 9 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+	boh_tank_heavy_shells_2 = {
+
+		research_cost = 0.75
+		start_year = 1942
+		heavy_armor = {
+			soft_attack = 0.05
+		}
+		path = {
+			leads_to_tech = boh_tank_heavy_guns_3
+			research_cost_coeff = 1
+        }
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = -2 y = 13 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+
+
+	boh_tank_heavy_guns_3 = {
+
+		enable_equipment_modules = {
+			tank_heavy_cannon_3
+			tank_heavy_velocity_cannon_3
+		}
+		
+		research_cost = 1
+		start_year = 1943
+
+		folder = {
+			name = boh_guns_folder
+			position = { x = -2 y = 17 }
+		}
+
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+    }
+	
+	boh_basic_light_cannons = {
+		enable_equipment_modules = {
+			tank_small_cannon
+			tank_auto_cannon
+		}
+		research_cost = 0.5
+		start_year = 1936
+
+		path = {
+			leads_to_tech = boh_improved_light_cannons
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=0 y=2}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+	}
+	boh_improved_light_cannons = {
+		enable_equipment_modules = {
+			tank_small_cannon_2
+			tank_auto_cannon_2
+		}
+		research_cost = 1
+		start_year = 1939
+
+		path = {
+			leads_to_tech = boh_improved_light_shells
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=0 y=5}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+	}
+	boh_improved_light_shells = {
+		research_cost = 0.75
+		start_year = 1940
+		light_armor = {
+			hard_attack = 0.025
+		}
+		folder = {
+			name = boh_guns_folder
+			position = {x=0 y=8}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+		}
+	}
+
+	boh_anti_air_gun_1 = {
+		enable_equipment_modules = {
+			tank_anti_air_cannon
+		}
+		research_cost = 1
+		start_year = 1936
+
+		path = {
+			leads_to_tech = boh_anti_air_gun_2
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=2 y=3}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			cat_anti_air
+		}
+	}
+	boh_anti_air_gun_2 = {
+		enable_equipment_modules = {
+			tank_anti_air_cannon_2
+		}
+		research_cost = 1
+		start_year = 1939
+
+		path = {
+			leads_to_tech = boh_anti_air_gun_3
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=2 y=6}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			cat_anti_air
+		}
+	}
+	boh_anti_air_gun_3 = {
+		enable_equipment_modules = {
+			tank_anti_air_cannon_3
+		}
+		research_cost = 1
+		start_year = 1941
+		folder = {
+			name = boh_guns_folder
+			position = {x=2 y=9}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_cannons
+			cat_anti_air
+		}
+	}
+	
+
+
+
+	### spizeno s sisikala ###
+	boh_tank_base_modules = {
+		enable_equipment_modules = {
+			tank_torsion_bar_suspension
+			tank_riveted_armor
+			tank_gasoline_engine
+			tank_diesel_engine
+			tank_petrol_electric_engine
+			tank_cast_armor
+			tank_welded_armor
+			tank_christie_suspension
+			tank_bogie_suspension
+			tank_interleaved_suspension
+			
+			tank_light_fixed_superstructure_turret
+			tank_medium_fixed_superstructure_turret
+			tank_heavy_fixed_superstructure_turret
+			sloped_armor
+			extra_ammo_storage
+			wet_ammo_storage
+			smoke_launchers
+			expanded_fuel_tank
+		}
+		
+		research_cost = 0.5
+		start_year = 1936
+
+		path = {
+			leads_to_tech = boh_tank_construction_simplification
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = boh_tank_radio_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = boh_amp_drive1
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=-6 y=0}
+		}
+		categories = {
+			boh_guns_modules
+		}
+	}
+
+	boh_tank_construction_simplification = {
+		enable_equipment_modules = {
+			easy_maintenance
+		}
+		
+		research_cost = 1
+		start_year = 1939
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=-7 y=4}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_modules
+		}
+	}
+	boh_tank_radio_1 = {
+		enable_equipment_modules = {
+			tank_radio_1
+		}
+		path = {
+			leads_to_tech = boh_tank_radio_2
+			research_cost_coeff = 1
+		}
+		research_cost = 0.5
+		start_year = 1934
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=-5 y=4}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_modules
+		}
+	}
+	boh_tank_radio_2 = {
+		enable_equipment_modules = {
+			tank_radio_2
+		}
+		path = {
+			leads_to_tech = boh_tank_radio_3
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 1938
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=-5 y=8}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_modules
+		}
+	}
+	boh_tank_radio_3 = {
+		enable_equipment_modules = {
+			tank_radio_3
+		}
+		
+		research_cost = 1
+		start_year = 1941
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=-5 y=12}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_modules
+		}
+	}
+	boh_amp_drive1 = {
+		
+		enable_equipment_modules = {
+			amphibious_drive
+		}
+		enable_equipments = {
+			light_tank_amphibious_chassis_0
+			medium_tank_amphibious_chassis_0
+			heavy_tank_amphibious_chassis_0
+			light_tank_amphibious_chassis_1
+			medium_tank_amphibious_chassis_1
+			heavy_tank_amphibious_chassis_1
+			light_tank_amphibious_chassis_2
+			medium_tank_amphibious_chassis_2
+			heavy_tank_amphibious_chassis_2
+			light_tank_amphibious_chassis_3
+			medium_tank_amphibious_chassis_3
+			heavy_tank_amphibious_chassis_3
+			amphibious_modern_armor_chassis_0
+		
+		}
+		
+		
+		research_cost = 1
+		start_year = 1941
+
+		folder = {
+			name = boh_guns_folder
+			position = {x=-6 y=14}
+		}
+		categories = {
+			tp_tech
+			boh_guns
+			boh_guns_modules
+		}
+	}
+}

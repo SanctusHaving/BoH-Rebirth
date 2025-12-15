@@ -1,0 +1,245 @@
+﻿
+
+### Air Wings
+air_wings = {
+	# LVO Aviatsya Komandovaniya -- Leningrad
+	219 = { 
+		# 15ya Istrebitel'nye Aviabrigada
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		# 18ya Bombardirovochnye Aviabrigada
+		tac_bomber_equipment_1 =  {
+			owner = "SOV" 
+			amount = 100
+			version_name = "DB-3"
+		}
+	}
+
+	# MVO Aviatsya Komandovaniya
+	219 = {
+		# 2ya Istrebitel'nye Aviabrigada
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		# 3ya Dal'nyaya Bombardirovochnye Aviabrigada
+		# 13ya Dal'nyaya Bombardirovochnye Aviabrigada
+		strat_bomber_equipment_1 =  {
+			owner = "SOV" 
+			amount = 100
+			version_name = "TB-3"
+		}
+		# TODO -- 46ya Transporta Aviabrigada -- transport planes
+	}
+
+	# BOVO Aviatsya Komandovaniya -- Minsk
+	219 = {
+		# 8ya Istrebitel'nye Aviabrigada
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		# 14ya Istrebitel'nye Aviabrigada
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		# 16ya Bombardirovochnye Aviabrigada
+		tac_bomber_equipment_1 =  {
+			owner = "SOV" 
+			amount = 100
+			version_name = "DB-3"
+		}
+	}
+
+	# KOVO Aviatsya Komandovaniya -- Kiev
+	219 = {
+		# 17ya Istrebitel'nye Aviabrigada
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		# 1ya Bombardirovochnye Aviabrigada
+		# 10ya Bombardirovochnye Aviabrigada
+		tac_bomber_equipment_1 =  {
+			owner = "SOV" 
+			amount = 100
+			version_name = "DB-3"
+		}
+		tac_bomber_equipment_1 =  {
+			owner = "SOV" 
+			amount = 100
+			version_name = "DB-3"
+		}
+	}
+
+	# Dal'nevostochniy Aviatsya Komandovaniya -- Vladivostock	
+	219 = {
+		# 12ya Istrebitel'nye Aviabrigada
+		# 20ya Istrebitel'nye Aviabrigada
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		fighter_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "I-16"
+		}
+		# 5ya Dal'nyaya Bombardirovochnye Aviabrigada
+		strat_bomber_equipment_1 =  {
+			owner = "SOV" 
+			amount = 100
+			version_name = "TB-3"
+		}
+	}
+
+	# VVS - KBF Aviatsya Komandovaniya -- Leningrad
+	219 = {
+		# 8ya VMF Aviabrigada
+		tac_bomber_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "DB-3"
+		}
+	}
+	# VVS - BSF Aviatsya Komandovaniya -- Sevastopol
+	219 = {
+		# 4ya VMF Aviabrigada
+		tac_bomber_equipment_1 = {
+			owner = "SOV" 
+			amount = 100
+			version_name = "DB-3"
+		}
+	}
+}
+
+

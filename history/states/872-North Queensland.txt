@@ -1,0 +1,33 @@
+
+state={
+	id=872
+	name="STATE_872"
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {	owner = AST add_core_of = AST }
+		buildings = {
+			infrastructure = 3
+			13773 = { naval_base = 2 }
+			13700 = { naval_base = 2 }
+			10365 = { naval_base = 2 }
+		}
+		owner = AST
+		add_core_of = AST
+		victory_points = { 13405 5 }
+		victory_points = { 13700 5 }
+		victory_points = { 10365 5 }
+	}
+
+	provinces={
+		1644 4520 4648 10365 13688 13689 13693 13696 13700 13709 13715 13717 13718 13719 13729 13732 13733 13738 13745 13747 13750 13753 13757 13764 13765 13768 13773 
+	}
+	manpower=100000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

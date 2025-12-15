@@ -1,0 +1,31 @@
+state = {
+	id = 840 # Gojjam (including Gammu Gofa)
+	name = "STATE_840"
+	manpower = 500000
+	resources = {
+	}
+	
+	state_category = pastoral
+
+	history = {	1936.1.1.14 = { owner = WST add_core_of = WST }
+	
+		
+		
+		buildings = {
+			infrastructure = 3
+		}
+		
+		victory_points = { 
+			13242 2 
+		}
+		
+		owner = WST
+			add_core_of = WST
+	}
+
+	provinces = {
+ 		4954 13242
+ 	}
+
+	local_supplies = 0.0 
+}

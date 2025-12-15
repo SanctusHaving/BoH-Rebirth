@@ -1,0 +1,57 @@
+guiTypes = {  
+
+    containerWindowType = {
+        name = "war_dates"
+        position = {x = 0 y = 0}
+        size = { width = 100% height = 92 }
+
+        instantTextBoxType = {
+            name ="main_info"
+            position = { x = 0 y = 0 }
+            font = "hoi_24header"
+            text = "LABEL_INFO"
+            format = center
+            maxWidth = 280
+        }
+
+        instantTextBoxType = {
+            name ="afcrican_war_info"
+            position = { x = 0 y = 60 }
+            font = "hoi_18mbs"
+            text = "AFRICAN_WAR"
+            format = center
+            maxWidth = 280
+        }
+
+        instantTextBoxType = {
+            name ="ost_front_info"
+            position = { x = 0 y = 30 }
+            font = "hoi_18mbs"
+            text = "OST_WAR"
+            format = center
+			maxWidth = 280
+        }
+        buttonType = {
+            name = "days_remain"
+            position = { x = 400 y = 0 }
+            spriteType = "GFX_idea_chi_incompetent_officers"
+            pdx_tooltip = "REMAIN_TIME_TO_WAR_DESC"
+            #format = center
+            Orientation = UPPER_LEFT 
+        }
+    }
+    #containerWindowType = {
+    #    name = "war_dates"
+    #    position = {x = 0 y = 0}
+    #    size = { width = 100% height = 92 }
+
+    #   buttonType = {
+    #        name = "days_remain"
+    #        position = { x = 350 y = 0 }
+    #        spriteType = "GFX_idea_chi_incompetent_officers"
+    #        pdx_tooltip = "REMAIN_TIME_TO_WAR_DESC"
+    #        #format = center
+    #        Orientation = UPPER_LEFT  
+    #    }
+    #0}
+}

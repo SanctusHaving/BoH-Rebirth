@@ -1,0 +1,24 @@
+focus_tree = {
+	id = brazil_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = IEA
+		}
+	}
+	
+	default = no
+
+	###################
+	##Industrial tree##
+	###################
+
+	
+
+
+
+
+}

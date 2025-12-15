@@ -1,0 +1,16 @@
+################
+##### ENG ######
+################
+
+British_leaders = {
+		  allowed = {
+	 
+	  original_tag = ENG
+        }
+
+        visible = {
+original_tag = ENG
+        }
+		
+		}
+

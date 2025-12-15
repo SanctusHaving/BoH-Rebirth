@@ -1,0 +1,45 @@
+ideas = {
+
+	hidden_ideas = { # Used to prevent AI to hold outside of the Iberian Peninsula during the SCW
+		SPA_death_before_surrender_capitulation = {
+
+			name = SPR_death_before_surrender
+
+			allowed = {
+				original_tag = SPR
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			modifier = {
+				surrender_limit = 1
+				max_surrender_limit_offset = 1
+			}
+		}
+	}
+
+economy_laws = {
+	SPR_military_recovery = {
+		name = SPR_military_recovery
+		icon = SPA_duty_to_work
+
+		removal_cost = -1
+
+		allowed_to_remove = {
+				always = no
+		}
+		modifier = {
+			production_speed_buildings_factor = 0.15
+			research_speed_factor = 0.10
+
+		}
+	}
+
+}
+
+	country = {
+		
+	}
+}

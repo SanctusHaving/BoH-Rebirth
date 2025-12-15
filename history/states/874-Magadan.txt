@@ -1,0 +1,26 @@
+
+state = {
+	id = 874
+	name = "STATE_874" # Magadan
+	manpower = 63481
+	state_category = pastoral
+	impassable = yes	
+	history = {	1936.1.1.14 = { owner = WST add_core_of = WST }
+		victory_points = { 
+			12683 1 
+		}
+
+		owner = SOV
+		buildings = {
+			infrastructure = 3
+		}
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+	}
+
+	provinces = {
+		1865 10540 12683
+	}
+
+	local_supplies = 0.0 
+}

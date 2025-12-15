@@ -1,0 +1,158 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+ #################### 
+
+### POL_pzinz_organization -> see POL_organizations.txt
+
+BUL_obudai_hajogyar_organization = {
+	include = generic_infantry_tank_organization
+	icon = GFX_idea_ROM_leonidas_works
+	allowed = { 
+		tag = BUL
+		
+	}
+	
+}
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+BUL_constanta_shipyard_organization = {
+	include = generic_task_force_ship_organization
+	icon = GFX_idea_generic_naval_manufacturer_2
+	allowed = { 
+		tag = BUL
+	}
+}
+
+BUL_galati_shipyard_organization = {
+	include = generic_raider_ship_organization
+	icon = GFX_idea_generic_coastal_navy
+	allowed = { 
+		tag = BUL
+	
+	}
+	
+}
+
+BUL_Braila_organization = {
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_generic_sea_focused_navy
+	allowed = { 
+		tag = BUL
+	
+	}
+	
+}
+
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+BUL_iar_organization = {
+	include = generic_light_aircraft_organization
+	icon = GFX_idea_ROM_iar
+	allowed = { 
+		tag = BUL
+	}
+	
+
+}
+
+BUL_icar_organization = {
+	include = generic_medium_aircraft_organization
+	icon = GFX_idea_ROM_ICAR
+	allowed = { 
+		tag = BUL
+		has_dlc = "Death or Dishonor"
+	}
+}
+
+BUL_set_organization = {
+	include = generic_cas_aircraft_organization
+	icon = GFX_idea_ROM_SET
+	allowed = { 
+		tag = BUL
+		has_dlc = "Death or Dishonor"
+	}
+}
+BUL_boeing_organization = {
+	include = generic_heavy_aircraft_organization
+	icon = GFX_idea_boeing
+	
+	allowed = {	
+		tag = BUL 
+	}
+	
+	
+}
+
+BUL_grumman_organization = {
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_grumman
+	
+	allowed = {	 
+		tag = BUL 
+	}
+}
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################
+
+BUL_cugir_organization = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_ROM_cugir  #used with permission fBUL Turning Point mod
+	allowed = { 
+		tag = BUL
+	}
+}
+
+BUL_resita_works_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_generic_artillery_manufacturer_1
+	allowed = { 
+		tag = BUL
+	}
+}
+
+BUL_malaxa_organization = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_ROM_malaxa
+	allowed = { 
+		tag = BUL
+	}
+	
+}
+
+### ENG_vauxhall_organization -> see ENG_organizations.txt
+
+### USA_ford_organization -> see USA_organizations.txt
+
+### GER_opel_organization -> see GER_organizations.txt

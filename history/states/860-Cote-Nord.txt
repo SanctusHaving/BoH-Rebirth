@@ -1,0 +1,23 @@
+
+state={
+	id=860
+	name="STATE_860"
+
+	history={
+		buildings = {
+			infrastructure = 3
+
+		}
+		owner = CAN
+		add_core_of = CAN
+
+	}
+
+	provinces={
+		7683 7807 7810 10534 10715 
+	}
+	manpower=110000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

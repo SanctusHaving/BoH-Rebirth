@@ -1,0 +1,49 @@
+
+state={
+	id=672
+	name="STATE_672"
+	resources={
+		rubber=50.000
+		oil=4.000
+		aluminium=9.000
+		steel=27.000
+	}
+
+	history={
+		1936.1.1.13 = {
+			owner = WST
+			add_core_of = WST
+
+		}
+		1936.1.1.14 = {
+			owner = HOL
+			add_core_of = HOL
+
+		}
+		owner = HOL
+		add_core_of = HOL
+		
+		add_dynamic_modifier = { modifier = south_east_asian_jungles }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			
+			
+			10225 = {
+				naval_base = 1
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		1277 1332 1345 1373 1533 7327 7368 7463 10194 10209 10225 10354 10382 12168 12181 12184 12212 12343 12415 
+	}
+	manpower=1
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

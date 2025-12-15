@@ -1,0 +1,245 @@
+﻿division_template = {
+	name = "18w"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 0 y = 5 }
+
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		infantry = { x = 1 y = 4 }
+		
+
+		
+
+	}
+	support = {
+
+	}
+}
+division_template = {
+	name = "HT ITA"
+
+	regiments = {
+		heavy_armor = { x = 0 y = 0 }  heavy_armor = { x = 1 y = 0 }	heavy_armor = { x = 2 y = 0 }	motorised_infantry = { x = 3 y = 0 }	motorised_infantry = { x = 4 y = 0 }
+		heavy_armor = { x = 0 y = 1 }  heavy_armor = { x = 1 y = 1 }	heavy_armor = { x = 2 y = 1 }	motorised_infantry = { x = 3 y = 1 }	motorised_infantry = { x = 4 y = 1 }
+		heavy_armor = { x = 0 y = 2 }  heavy_armor = { x = 1 y = 2 }	heavy_armor = { x = 2 y = 2 }	motorised_infantry = { x = 3 y = 2 }	motorised_infantry = { x = 4 y = 2 }
+		heavy_armor = { x = 0 y = 3 }  heavy_armor = { x = 1 y = 3 }	heavy_armor = { x = 2 y = 3 }	motorised_infantry = { x = 3 y = 3 }	motorised_infantry = { x = 4 y = 3 }
+		heavy_armor = { x = 0 y = 4 }   																mot_anti_air_brigade = { x = 3 y = 4 }
+																										mot_anti_air_brigade = { x = 3 y = 5 }	
+	}			
+	support = {
+	engineer = { x = 0 y = 0 }				mot_recon = {x = 1 y = 0 }
+	signal_company = { x = 0 y = 1 }		military_police = {x = 1 y = 1 }
+	medium_flame_tank = { x = 0 y = 2 }		logistics_company = {x = 1 y = 2 }
+	field_hospital = { x = 0 y = 3 }		maintenance_company = {x = 1 y = 3 }
+	}
+}	
+division_template = {
+	name = "MP"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		infantry = { x = 1 y = 4 }
+
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		infantry = { x = 2 y = 3 }
+		infantry = { x = 2 y = 4 }
+
+		infantry = { x = 3 y = 0 }
+		infantry = { x = 3 y = 1 }
+		infantry = { x = 3 y = 2 }
+		infantry = { x = 3 y = 3 }
+		infantry = { x = 3 y = 4 }
+
+		infantry = { x = 4 y = 0 }
+		infantry = { x = 4 y = 1 }
+		infantry = { x = 4 y = 2 }
+		infantry = { x = 4 y = 3 }
+		infantry = { x = 4 y = 4 }
+
+	}
+	support = {
+
+	}
+}
+
+division_template = {
+	name = "50W"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 0 y = 5 }
+
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		infantry = { x = 1 y = 4 }
+		infantry = { x = 1 y = 5 }
+
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		infantry = { x = 2 y = 3 }
+		infantry = { x = 2 y = 4 }
+		infantry = { x = 2 y = 5 }
+
+		infantry = { x = 3 y = 0 }
+		infantry = { x = 3 y = 1 }
+		infantry = { x = 3 y = 2 }
+		infantry = { x = 3 y = 3 }
+		infantry = { x = 3 y = 4 }
+		infantry = { x = 3 y = 5 }
+
+		infantry = { x = 4 y = 0 }
+		infantry = { x = 4 y = 1 }
+		infantry = { x = 4 y = 2 }
+		infantry = { x = 4 y = 3 }
+		infantry = { x = 4 y = 4 }
+		infantry = { x = 4 y = 5 }
+
+	}
+	support = {
+
+	}
+}
+
+####### OOB #######
+units = {
+	division= {
+		location = 9904
+		division_template = "50W"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.01
+	}
+
+	division= {
+		location = 6780
+		division_template = "HT ITA"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division= {
+		location = 6780
+		division_template = "HT ITA"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+}
+
+
+
+
+####### Starting Production Queue #######
+instant_effect = { 
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "ITA"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+		industrial_manufacturer = mio:ITA_beretta_organization
+	}
+
+		##### Equipments #####
+		add_equipment_production = { 
+			equipment = { 
+				type = infantry_equipment_1 
+				creator = "ITA" 
+			}
+
+			requested_factories = 6
+			progress = 0.1 
+			efficiency = 50 
+			industrial_manufacturer = mio:ITA_beretta_organization
+		}
+
+	add_equipment_production = { 
+			equipment = { 
+				type = support_equipment_1 
+				creator = "ITA" 
+			}
+
+			requested_factories = 4
+			progress = 0.3 
+			efficiency = 50 
+		}
+	add_equipment_production = {
+		equipment = {
+			type = anti_tank_equipment_1
+			creator = "ITA" 
+		}
+		requested_factories = 1
+		progress = 0.3
+		efficiency = 50
+		industrial_manufacturer = mio:ITA_breda_organization
+	}	
+	add_equipment_production = {
+		equipment = {
+			type = anti_air_equipment_1
+			creator = "ITA" 
+		}
+		requested_factories = 1
+		progress = 0.3
+		efficiency = 50
+		industrial_manufacturer = mio:ITA_breda_organization
+	}	
+	
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_1
+			creator = "ITA" 
+		}
+		requested_factories = 1
+		progress = 0.3
+		efficiency = 50
+		industrial_manufacturer = mio:ITA_breda_organization
+	}	
+		add_equipment_production = { 
+			equipment = { 
+				type = gw_armored_car_equipment 
+				creator = "ITA" 
+			
+			}
+
+			requested_factories = 3
+			progress = 0.4 
+			efficiency = 50 
+		}
+
+		add_equipment_production = { 
+			equipment = { 
+				type = motorized_equipment_1 
+				creator = "ITA" 
+			}
+
+			requested_factories = 2 
+			progress = 0.4 
+			efficiency = 50 
+			industrial_manufacturer = mio:ITA_lancia_organization
+		}
+	}

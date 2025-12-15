@@ -1,0 +1,208 @@
+technologies = {
+
+	jug = {
+		research_cost = 0
+		folder = {
+			name = industry_folder
+			position = { x = -5 y = 0 }
+		}
+		
+		on_research_complete = {
+			set_technology = { jug=0 }
+		}		
+	}
+	jug2 = {
+        research_cost = 0
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 0 }
+		}
+		on_research_complete = {
+			set_technology = { jug2=0 }
+		}
+	}
+	jug3 = {
+        research_cost = 0
+		folder = {
+			name = support_folder
+			position = { x = 13 y = 0 }
+		}
+		on_research_complete = {
+			set_technology = { jug3=0 }
+		}
+	}
+	
+	jug4 = {
+        research_cost = 0
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = -8 }
+		}
+		on_research_complete = {
+			set_technology = { jug4=0 }
+		}	
+	}
+	jug5 = {
+        research_cost = 0
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 6 y = @1936 }
+		}
+		on_research_complete = {
+			set_technology = { jug5=0 }
+		}	
+	}
+	jug6 = {
+        research_cost = 0
+		folder = {
+			name = artillery_folder
+			position = { x = -5 y = 0 }
+		}
+		on_research_complete = {
+			set_technology = { jug6=0 }
+		}	
+	}
+    jug7 = {
+        research_cost = 0
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 12 y = 0 }
+		}
+		on_research_complete = {
+			set_technology = { jug7=0 }
+		}	
+	}
+    jug8 = {
+        research_cost = 0
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = -5 y = 0 }
+		}
+		on_research_complete = {
+			set_technology = { jug8=0 }
+		}	
+	}
+
+	air_base_construction = {
+		allow = {
+			always = no
+		}
+		enable_subunits = {
+			infantry
+			cavalry
+		}
+		research_cost = 1
+		start_year = 1936
+		enable_building = {
+			building = air_base
+			level = 10
+		}
+	}
+	air_base_construction_banned = {
+		allow = {
+			always = no
+		}
+		enable_subunits = {
+			infantry
+			cavalry
+		}
+		research_cost = 1
+		start_year = 1936
+		enable_building = {
+			building = air_base
+			level = 0
+		}
+	}
+	
+	bunker_construction = {
+		allow = {
+			always = no
+		}
+		enable_subunits = {
+			infantry
+			cavalry
+		}
+		research_cost = 1
+		start_year = 1936
+		enable_building = {
+			building = bunker
+			level = 5
+		}
+	}
+
+	coastal_bunker_construction = {
+		allow = {
+			always = no
+		}
+		enable_subunits = {
+			infantry
+			cavalry
+		}
+		research_cost = 1
+		start_year = 1936
+		enable_building = {
+			building = bunker
+			level = 5
+		}
+	}
+	naval_base_construction = {
+		allow = {
+			always = no
+		}
+		enable_subunits = {
+			infantry
+			cavalry
+		}
+		research_cost = 1
+		start_year = 1936
+		enable_building = {
+			building = naval_base
+			level = 10
+		}
+	}
+	anti_air_construction = {
+		allow = {
+			always = no
+		}
+		enable_subunits = {
+			infantry
+			cavalry
+		}
+		research_cost = 1
+		start_year = 1936
+		enable_building = {
+			building = anti_air_building
+			level = 5
+		}
+	}
+	
+	nukieeees = {
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+		enable_building = {
+            building = nuclear_reactor
+            level = 1
+        }
+		enable_building = {
+			building = nuclear_reactor_heavy_water
+			level = 1
+		}
+		enable_building = {
+			building = mega_gun_emplacement
+			level = 1
+		}
+		enable_building = {
+			building = commercial_nuclear_reactor
+			level = 1
+		}
+		enable_building = {
+			building = stronghold_network
+			level = 1
+		}
+	}
+}
+

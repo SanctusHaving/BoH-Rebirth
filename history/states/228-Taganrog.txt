@@ -1,0 +1,37 @@
+
+state={
+	id=228
+	name="STATE_228" # Voroshilovgrad
+	manpower = 2167411
+	
+	state_category = town
+
+	history={	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV
+		victory_points = {
+			9461 1
+		}
+		victory_points = {
+			6505 1
+		}
+		victory_points = {
+			6519 1
+		}
+		buildings = {
+			air_base = 4
+			infrastructure = 3 #was: 5
+			industrial_complex = 1
+			6505 = { bunker = 10 }
+			9461 = { bunker = 10 }
+			6519 = { bunker = 10 }
+		}
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+	}
+
+	provinces={
+		523 547 570 6505 6519 9446 9461 9476 11487 11513 
+	}
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,1084 @@
+### search_filters = { FOCUS_FILTER_POLITICAL }
+### search_filters = { FOCUS_FILTER_RESEARCH }
+### search_filters = { FOCUS_FILTER_INDUSTRY }
+### search_filters = { FOCUS_FILTER_STABILITY }
+### search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+### search_filters = { FOCUS_FILTER_MANPOWER }
+### search_filters = { FOCUS_FILTER_ANNEXATION }
+
+focus_tree = {
+	id = VIC_vichy_france
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = VIC
+		}
+	}
+	default = no
+	focus = {
+		id = vichy_with_asia
+
+		available = {
+		VIC = {controls_state = 20}
+		 NOT = {USA = {controls_state = 395}}
+		}
+		cancel_if_invalid = yes
+		
+		bypass = {
+		
+		}
+		
+
+		
+		
+		icon = GFX_goal_generic_demand_territory
+		x = 14
+		y = -2
+		offset = {
+			x = -14
+			y = 0
+			
+		}
+		cost = 0
+
+		available_if_capitulated = yes
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		completion_reward = {
+			add_offsite_building = { type = industrial_complex level = 10 }
+			add_offsite_building = { type = arms_factory level = 10 }
+		}
+	}	
+	focus = {
+		id = VIC_vichy_france
+
+		available = {
+		 VIC = { is_ai = no }
+		 VIC = {controls_state = 20}
+		}
+		cancel_if_invalid = yes
+		
+		bypass = {
+		
+		}
+		
+
+		
+		
+		icon = GFX_goal_generic_demand_territory
+		x = 12
+		y = -2
+		offset = {
+			x = -14
+			y = 0
+			
+		}
+		cost = 2
+
+		available_if_capitulated = yes
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		completion_reward = {
+				remove_ideas = vichy_limiter
+				add_ideas = SOV_collectivized_society
+			add_political_power = 15
+				32 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+				32 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 6
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = VIC_diverse_econ
+		icon = GFX_goal_generic_consumer_goods
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		available_if_capitulated = yes
+		prerequisite = {
+			focus = VIC_vichy_france
+		}
+		x = 10
+		y = -1
+		
+		completion_reward = {
+			add_political_power = 120
+				32 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = VIC_government
+		icon = GFX_goal_generic_intelligence_exchange
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = {
+			focus = VIC_vichy_france
+		}
+		available_if_capitulated = yes
+		
+		x = 12
+		y = -1
+		
+		completion_reward = {
+			add_political_power = 120
+				32 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = VIC_mil
+		icon = GFX_goal_generic_axis_build_infantry
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		available_if_capitulated = yes
+		prerequisite = {
+			focus = VIC_vichy_france
+		}
+		x = 14
+		y = -1
+		
+		completion_reward = {
+			army_experience = 200
+		}
+	}
+	
+	
+	focus = {
+		id = VIC_infr
+		icon = GFX_goal_generic_construct_infrastructure
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_diverse_econ
+		}
+	
+		x = 2
+		y = 0
+		
+		completion_reward = {
+			every_owned_state = {
+				if = {
+					limit = { CONTROLLER = { tag = VIC } }
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			custom_effect_tooltip = VIC_infr_tt
+			
+			
+		}
+	}
+	focus = {
+		id = VIC_secure_swe_trade
+		icon = GFX_goal_generic_positive_trade_relations
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		prerequisite = {
+			focus = VIC_infr
+		}
+		
+		available_if_capitulated = yes
+		
+		bypass = {
+			
+		}
+		
+		x = 2
+		y = 1
+		
+		completion_reward = {
+			
+			random_owned_state = {
+			
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = VIC_nor_lines
+		icon = GFX_goal_generic_positive_trade_relations
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		prerequisite = {
+			focus = VIC_secure_swe_trade
+		}
+		
+		available_if_capitulated = yes
+		
+		bypass = {
+			OR = {
+				has_capitulated = yes
+				NOT = { country_exists = NOR }
+				NOR = { has_capitulated = yes }
+				has_war_with = NOR
+			}
+		}
+		
+		x = 2
+		y = 3
+		
+		completion_reward = {
+			
+			random_owned_state = {
+				add_building_construction = {
+					level = 1
+					type = naval_base
+					province = 9140
+					instant_build = yes
+				}
+			}
+			141 = {
+				add_extra_state_shared_building_slots = 3
+			}
+		}
+	}
+	focus = {
+		id = VIC_mills
+		icon = GFX_focus_generic_industry_1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_diverse_econ
+		}
+		
+		available = {
+			
+		}
+		
+		cancel_if_invalid = yes
+		
+		x = 4
+		y = 0
+		
+		completion_reward = {
+			26 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			26 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = VIC_war_econ_prep
+		icon = GFX_goal_generic_construct_mil_factory
+		cost = 5
+		prerequisite = {
+			focus = VIC_diverse_econ
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			
+		}
+		
+		cancel_if_invalid = yes
+		
+		x = 10
+		y = 0
+		
+		completion_reward = {
+			33 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	
+	
+	
+	focus = {
+		id = VIC_modern_facs
+		icon = GFX_focus_generic_the_giant_wakes
+		cost = 5
+		ai_will_do = {
+			factor = 7
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_mills
+		}
+		prerequisite = {
+			focus = VIC_war_econ_prep
+		}
+		
+		available = {
+
+		}
+		
+		cancel_if_invalid = yes
+		
+		x = 5
+		y = 1
+
+		completion_reward = {
+		
+			25 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = VIC_large_facs
+		icon = GFX_focus_NORDIC_dem_capstone_civilian
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_mills
+		}
+		prerequisite = {
+			focus = VIC_modern_facs
+		}
+		
+		available = {
+		
+		}
+		
+		cancel_if_invalid = yes
+		
+		x = 4
+		y = 2
+
+		completion_reward = {
+			31 = {
+				add_extra_state_shared_building_slots = 8
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+
+			}
+		}
+	}
+	focus = {
+		id = VIC_large_facs_2
+		icon = GFX_focus_NORDIC_dem_capstone_civilian
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_large_facs
+		}
+		available = {
+		
+		}
+		
+		cancel_if_invalid = yes
+		
+		x = 4
+		y = 3
+
+		completion_reward = {
+			22 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+
+			}
+		}
+	}
+
+	focus = {
+		id = VIC_fuel_alt
+		icon = GFX_focus_generic_reorient_production
+		cost = 5
+		ai_will_do = {
+			factor = 3
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		prerequisite = {
+			focus = VIC_mills
+		}
+		prerequisite = {
+			focus = VIC_war_econ_prep
+		}
+		
+		available_if_capitulated = yes
+		
+		x = 7
+		y = 1
+
+		completion_reward = {
+		
+		add_timed_idea = {idea = groth2			days = 2 }
+		}
+	}
+	
+	focus = {
+		id = VIC_fuel
+		icon = GFX_goal_generic_oil_refinery
+		cost = 5
+		ai_will_do = {
+			factor = 3
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		prerequisite = {
+			focus = VIC_war_econ_prep
+		}
+		
+		available_if_capitulated = yes
+		
+		x = 10
+		y = 1
+
+		completion_reward = {
+		
+			20 = {
+			add_resource = {
+					type = oil
+					amount = 20
+					
+				}
+				
+
+					
+				}
+		}
+	}
+	
+	focus = {
+		id = VIC_alt_facs
+		icon = GFX_focus_generic_stockpile_fuel
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_fuel_alt
+		}
+		prerequisite = {
+			focus = VIC_modern_facs
+		}
+	
+		x = 6
+		y = 2
+
+		completion_reward = {
+			20 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = synthetic_reVICery
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = VIC_expand_mil_facs
+		icon = GFX_goal_generic_construct_mil_factory
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_war_econ_prep
+		}
+		prerequisite = {
+			focus = VIC_modern_facs
+		}
+		
+		available = {
+	
+		}
+		
+		cancel_if_invalid = yes
+		
+		x = 9
+		y = 2
+
+		completion_reward = {
+			20 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			20 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = VIC_VICal_mil_facs
+		icon = GFX_goal_generic_construct_mil_factory
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_expand_mil_facs
+		}
+		
+		
+		available = {
+			
+		}
+		
+		cancel_if_invalid = yes
+		
+		x = 9
+		y = 3
+
+		completion_reward = {
+			20 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = VIC_war_econ
+		icon = GFX_goal_generic_trade
+		cost = 5
+		ai_will_do = {
+			factor = 20
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_alt_facs
+			focus = VIC_VICal_mil_facs
+		}
+		prerequisite = {
+			focus = VIC_large_facs_2
+		}
+		prerequisite = {
+			focus = VIC_nor_lines
+		}		
+		available = {
+		
+		}
+		available_if_capitulated = yes
+		
+		x = 6
+		y = 4
+
+		completion_reward = {
+		
+	
+				add_ideas = tot_economic_mobilisation
+			
+		}
+	}
+
+	focus = {
+		id = VIC_lean_axis
+		icon = GFX_goal_molotov_ribbentrop_pact
+		cost = 5
+		ai_will_do = {
+			factor = 25
+			modifier = {
+				factor = 0
+				has_government = communism
+			}
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+				
+		prerequisite = {
+			focus = VIC_government
+		}
+		
+		available = {
+	
+		}
+		available_if_capitulated = yes
+		cancel_if_invalid = yes
+		
+		x = 12
+		y = 0
+		
+		completion_reward = {
+		add_ideas = vichy_general_staff
+			add_political_power = 100
+			add_popularity = { ideology = fascism popularity = 0.025 }
+			
+		}
+	}
+
+	focus = {
+		id = VIC_ger_rocketry
+		icon = GFX_focus_SWE_let_fly_all_guns
+		cost = 5
+		ai_will_do = {
+			factor = 3
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		prerequisite = {
+			focus = VIC_lean_axis
+		}
+		
+		available = {
+			
+		}
+		available_if_capitulated = yes
+		cancel_if_invalid = yes
+		
+		x = 12
+		y = 1
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = VIC_ger_rocket_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 2
+				category = artillery
+			}
+		}
+	}
+
+
+	focus = {
+		id = VIC_begin_rona
+		icon = GFX_goal_generic_construct_military
+		cost = 5
+		ai_will_do = {
+			factor = 100
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		prerequisite = {
+			focus = VIC_mil
+		}
+		
+		available = {
+			
+		}
+		cancel_if_invalid = yes		
+		
+		x = 14
+		y = 0
+		
+		completion_reward = {
+army_experience = 100
+		
+		}
+	}
+	
+	focus = {
+		id = VIC_motor
+		icon = GFX_focus_NORDIC_dem_materiel
+		cost = 5
+		ai_will_do = {
+			factor = 2
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		prerequisite = {
+			focus = VIC_mil
+		}
+		
+		available_if_capitulated = yes
+		
+		x = 16
+		y = 0
+		
+		completion_reward = {
+	
+			add_tech_bonus = {
+				name = VIC_an_armored_corps
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 2
+				category = armor
+			}
+		
+			add_tech_bonus = {
+				name = VIC_motorized_bonus
+				bonus = 1.5
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+	}
+	focus = {
+		id = VIC_ski
+		icon = GFX_goal_generic_cavalry
+		cost = 5
+		ai_will_do = {
+			factor = 2
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		prerequisite = {
+			focus = VIC_mil
+		}
+		
+		available_if_capitulated = yes
+		
+		x = 18
+		y = 0
+		
+		completion_reward = {
+		
+			add_doctrine_cost_reduction = {
+				name = VIC_ski_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = VIC_new_army_techs
+		icon = GFX_goal_generic_army_doctrines
+		cost = 5
+		ai_will_do = {
+			factor = 3
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		prerequisite = {
+			focus = VIC_motor
+		}		
+		prerequisite = {
+			focus = VIC_ski
+		}
+		
+		available_if_capitulated = yes
+		
+		x = 17
+		y = 1
+		
+		completion_reward = {
+
+			army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = VIC_army_inno_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = VIC_aa
+		icon = GFX_goal_generic_small_arms
+		cost = 5
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 6
+				date > 1939.1.1
+			}
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		prerequisite = {
+			focus = VIC_ski
+		}
+	
+		
+		available_if_capitulated = yes
+		
+		x = 19
+		y = 1
+		
+		completion_reward = {
+		
+			#custom_effect_tooltip = VIC_aa_focus_tt
+			#hidden_effect = {
+			#	set_technology = { VIC_resourceful_tech = 1 }
+			#}
+			add_tech_bonus = {
+				name = VIC_aa_bonus
+				bonus = 1.0
+				ahead_reduction = 3
+				uses = 1
+				technology = infantry_at
+				technology = infantry_at2
+			}
+		}
+	}
+	
+
+
+
+	focus = {
+		id = VIC_ger_tech
+		icon = GFX_focus_NORDIC_dem_research
+		cost = 5
+		ai_will_do = {
+			factor = 75
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		prerequisite = {
+			focus = VIC_ger_rocketry
+		}
+		
+		available = {
+
+		}
+		available_if_capitulated = yes
+		
+		x = 12
+		y = 2
+		
+		completion_reward = {
+	
+		
+			
+			
+			
+				add_research_slot = 1
+				
+					
+		}
+	}
+	
+	focus = {
+		id = VIC_focus_naVICsa
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = VIC_VICal_mil_facs }
+		x = 9
+		y = 4
+		
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		completion_reward = {
+				26 = {
+				
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}}
+				26 = {
+				
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			26 = {
+				
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			26 = {
+				
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			26 = {
+				
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+		focus = {
+		id = vic_generals
+		icon = GFX_focus_usa_honor_the_confederacy
+		prerequisite = { focus = VIC_begin_rona }
+		available = {
+		}
+
+		x = 0
+		y = 1
+		relative_position_id = VIC_begin_rona
+		available = {
+		
+
+        }
+		
+		
+		completion_reward = {
+	create_corps_commander = {
+    name = "Phillipe Petain"
+    portrait_path = "gfx/leaders/VIC/Portrait_France_Philippe_Petain.dds"
+    traits = { armor_officer panzer_leader trickster trait_engineer urban_assault_specialist ranger organizer  }
+    skill = 8
+    attack_skill = 8
+    defense_skill = 3
+    planning_skill = 4
+    logistics_skill = 6
+    }
+        
+
+create_field_marshal = {
+    name = "Walther Wenck"
+    portrait_path = "gfx/leaders/GER/portrait_walther_wenck.dds"
+   traits = { armor_officer panzer_leader trickster trait_engineer urban_assault_specialist ranger organizer  }
+    skill = 8
+    attack_skill = 8
+    defense_skill = 3
+    planning_skill = 4
+    logistics_skill = 6
+    }
+        }
+
+}
+
+	focus = {
+		id = VIC_armir
+		icon = GFX_focus_generic_little_entente
+		cost = 10
+		prerequisite = {
+	
+		}
+		x = 14
+		y = 2
+			available = {
+			NOT = {VIC = { is_ai = yes }}
+		GER = { surrender_progress > 0.4}
+				}
+			completion_reward = {
+	
+				VIC = { declare_war_on = { target = SOV    type = take_state_focus }  }
+				}
+
+	}
+    }

@@ -1,0 +1,31 @@
+state = {
+	id = 882
+	name = "STATE_882" # Pavlodar
+	
+	state_category = siberia
+	
+	resources = {
+		chromium = 6 
+	}
+
+	history = {	add_dynamic_modifier = { modifier = east_front_planning scope = SOV}	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = SOV
+		add_core_of = SOV add_core_of = WST
+		buildings = {
+			infrastructure = 3
+
+		}
+		add_core_of = SOV add_core_of = WST
+		victory_points = {
+			7708 1
+		}
+	}
+
+	provinces = {
+		1879 4670 4685 7317 7708 10202 10235 10630 12616
+	}
+	manpower = 230210
+	buildings_max_level_factor = 1.000
+
+	local_supplies = 0.0 
+}

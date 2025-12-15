@@ -1,0 +1,27 @@
+
+state={
+	id=259
+	name="STATE_259" # Poltava
+	manpower = 1442584
+	
+	state_category = rural
+
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		victory_points = {
+			11504 3
+		}
+		owner = SOV
+		buildings = {
+			air_base = 4
+			infrastructure = 3 #was: 5
+		}
+		add_core_of = SOV add_core_of = WST
+		add_core_of = SOV add_core_of = WST
+	}
+
+	provinces={
+		511 559 3557 6495 6507 6578 6605 9413 9519 11504 
+	}
+
+	local_supplies=10.0 
+}

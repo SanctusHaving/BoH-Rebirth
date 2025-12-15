@@ -1,0 +1,479 @@
+###########################
+# BoH News Events
+###########################
+
+add_namespace = boh_news
+
+# The Fall of SICILY
+news_event = {
+    id = boh_news.1
+    title = boh_news.1.t
+    desc = boh_news.europe_drop.allies.d
+
+    picture = GFX_news_event_churchill_ruins
+	
+	# Показывается всем странам
+    major = yes
+
+    trigger = {
+        ITA = { 
+            NOT = {
+                controls_state = 115
+                 }
+            }
+        115 = { is_owned_by = ITA }
+        ENG = { has_war_with = ITA }
+        NOT = { has_global_flag = fall_of_sicily }
+    }
+
+    immediate = {
+        set_global_flag = fall_of_sicily
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+	
+	# Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = ITA
+				TAG = ENG
+			}
+		}
+	}
+	# Проигрышный ответ италии
+	option = {
+		name = boh_news.axis.europe.bad_answer
+		trigger = { TAG = ITA }
+	}
+	# Победный ответ вб
+	option = {
+		name = boh_news.allied.europe.good_answer
+		trigger = { TAG = ENG }
+	}
+}
+
+# The Fall of GREECE
+news_event = {
+    id = boh_news.2
+    title = boh_news.2.t
+    desc = boh_news.europe_drop.allies.d
+
+    picture = GFX_news_event_churchill_ruins
+
+    major = yes
+
+    trigger = {
+        ITA = { 
+            NOT = {
+                controls_state = 47
+				controls_state = 186
+				controls_state = 185
+				controls_state = 731
+				controls_state = 184
+            }
+        }
+        47 = { is_owned_by = ITA }
+        ENG = { has_war_with = ITA }
+        NOT = { has_global_flag = fall_of_greece }
+    }
+
+    immediate = {
+        set_global_flag = fall_of_greece
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+
+    # Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = ITA
+				TAG = ENG
+			}
+		}
+	}
+	# Проигрышный ответ италии
+	option = {
+		name = boh_news.axis.europe.bad_answer
+		trigger = { TAG = ITA }
+	}
+	# Победный ответ вб
+	option = {
+		name = boh_news.allied.europe.good_answer
+		trigger = { TAG = ENG }
+	}
+}
+
+# The Fall of Philippines
+news_event = {
+    id = boh_news.3
+    title = boh_news.3.t
+    desc = {
+        text = boh_news.asia_drop.axis
+    }
+
+    picture = GFX_news_event_japanese_parade
+
+    major = yes
+
+    trigger = {
+        USA = { 
+            NOT = {
+                controls_state = 327
+				 controls_state = 626
+				  controls_state = 623
+				   controls_state = 624
+				    controls_state = 625
+					controls_state = 628
+					controls_state = 627
+                 }
+            }
+        327 = { is_owned_by = USA }
+        JAP = { has_war_with = USA }
+        NOT = { has_global_flag = fall_of_philippines }
+    }
+
+    immediate = {
+        set_global_flag = fall_of_philippines
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+
+    # Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = USA
+				TAG = JAP
+			}
+		}
+	}
+	# Проигрышный ответ юсы
+	option = {
+		name = boh_news.allied.europe.bad_answer
+		trigger = { TAG = USA }
+	}
+	# Победный ответ япы
+	option = {
+		name = boh_news.axis.asia.good_answer
+		trigger = { TAG = JAP }
+	}
+}
+
+# The Fall of Taiwan
+news_event = {
+    id = boh_news.4
+    title = boh_news.4.t
+    desc = {
+        text = boh_news.asia_drop.allies
+
+    }
+
+    picture = GFX_news_event_usa_japan_at_war
+
+    major = yes
+
+    trigger = {
+        JAP = { 
+            NOT = {
+                controls_state = 524
+				 
+                 }
+            }
+        524 = { is_owned_by = JAP }
+        USA = { has_war_with = JAP }
+        NOT = { has_global_flag = fall_of_formosa }
+    }
+
+    immediate = {
+        set_global_flag = fall_of_formosa
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+    # Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = USA
+				TAG = JAP
+			}
+		}
+	}
+	# Проигрышный ответ японии
+	option = {
+		name = boh_news.axis.europe.bad_answer
+		trigger = { TAG = JAP }
+	}
+	# Победный ответ юсы
+	option = {
+		name = boh_news.allied.europe.good_answer
+		trigger = { TAG = USA }
+	}
+}
+
+# The Fall of Okinawa
+news_event = {
+    id = boh_news.5
+    title = boh_news.5.t
+    desc = boh_news.asia_drop.allies
+
+    picture = GFX_news_event_usa_japan_at_war
+
+    major = yes
+
+    trigger = {
+        JAP = { 
+            NOT = {
+                controls_state = 526
+				 
+                 }
+            }
+        526 = { is_owned_by = JAP }
+        USA = { has_war_with = JAP }
+        NOT = { has_global_flag = fall_of_okinawa }
+    }
+
+    immediate = {
+        set_global_flag = fall_of_okinawa
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+
+    # Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = USA
+				TAG = JAP
+			}
+		}
+	}
+	# Проигрышный ответ японии
+	option = {
+		name = boh_news.axis.europe.bad_answer
+		trigger = { TAG = JAP }
+	}
+	# Победный ответ юсы
+	option = {
+		name = boh_news.allied.europe.good_answer
+		trigger = { TAG = USA }
+	}
+}
+
+# The Fall of Ivodzima
+news_event = {
+    id = boh_news.6
+    title = boh_news.6.t
+    desc = boh_news.asia_drop.allies
+
+    picture = GFX_news_event_usa_japan_at_war
+
+    major = yes
+
+    trigger = {
+        JAP = { 
+            NOT = {
+                controls_state = 645
+				 
+                 }
+            }
+        645 = { is_owned_by = JAP }
+        USA = { has_war_with = JAP }
+        NOT = { has_global_flag = fall_of_ivodzima }
+    }
+
+    immediate = {
+        set_global_flag = fall_of_ivodzima
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+
+    # Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = USA
+				TAG = JAP
+			}
+		}
+	}
+	# Проигрышный ответ японии
+	option = {
+		name = boh_news.axis.europe.bad_answer
+		trigger = { TAG = JAP }
+	}
+	# Победный ответ юсы
+	option = {
+		name = boh_news.allied.europe.good_answer
+		trigger = { TAG = USA }
+	}
+}
+
+# The Fall of Libya
+news_event = {
+    id = boh_news.7
+    title = boh_news.7.t
+    desc = boh_news.europe_drop.allies.d
+
+    picture = GFX_news_event_churchill_ruins
+
+    major = yes
+
+    trigger = {
+        ITA = { 
+            NOT = {
+                controls_state = 449
+				controls_state = 448
+				controls_state = 661
+				controls_state = 662
+				controls_state = 663
+				controls_state = 450
+				controls_state = 451
+            }
+        }
+        449 = { is_owned_by = ITA }
+        ENG = { has_war_with = ITA }
+        NOT = { has_global_flag = fall_of_libya }
+    }
+
+    immediate = {
+        set_global_flag = fall_of_libya
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+
+    # Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = ITA
+				TAG = ENG
+			}
+		}
+	}
+	# Проигрышный ответ италии
+	option = {
+		name = boh_news.axis.europe.bad_answer
+		trigger = { TAG = ITA }
+	}
+	# Победный ответ вб
+	option = {
+		name = boh_news.allied.europe.good_answer
+		trigger = { TAG = ENG }
+	}
+}
+# The Operation Of Torch
+news_event = {
+    id = boh_news.8
+    title = boh_news.8.t
+    desc = boh_news.europe_drop.allies.d
+
+    picture = GFX_news_event_churchill_ruins
+
+    major = yes
+
+    trigger = {
+        
+        169 = { is_owned_by = ENG }
+        ENG = { has_war_with = ITA }
+        NOT = { has_global_flag = optorch }
+    }
+
+    immediate = {
+        set_global_flag = optorch
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+
+    # Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = ITA
+				TAG = ENG
+			}
+		}
+	}
+	# Проигрышный ответ италии
+	option = {
+		name = boh_news.axis.europe.bad_answer
+		trigger = { TAG = ITA }
+	}
+	# Победный ответ вб
+	option = {
+		name = boh_news.allied.europe.good_answer
+		trigger = { TAG = ENG }
+	}
+}
+
+# The Operation Of SOGLASIE
+news_event = {
+    id = boh_news.9
+    title = boh_news.9.t
+    desc = boh_news.europe_drop.allies.d
+
+    picture = GFX_news_event_churchill_ruins
+
+    major = yes
+
+    trigger = {
+        
+        413 = { is_owned_by = ENG }
+        ENG = { has_war_with = ITA }
+        NOT = { has_global_flag = opsog }
+    }
+
+    immediate = {
+        set_global_flag = opsog
+    }
+
+    mean_time_to_happen = {
+        days = 4
+    }
+
+    # Нейтральный ответ
+	option = {
+		name = boh_news.neutral_answer
+		trigger = {
+			NOT = {
+				TAG = ITA
+				TAG = ENG
+			}
+		}
+	}
+	# Проигрышный ответ италии
+	option = {
+		name = boh_news.axis.europe.bad_answer
+		trigger = { TAG = ITA }
+	}
+	# Победный ответ вб
+	option = {
+		name = boh_news.allied.europe.good_answer
+		trigger = { TAG = ENG }
+	}
+}

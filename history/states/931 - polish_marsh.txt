@@ -1,0 +1,28 @@
+
+state={
+	id=931
+	name="STATE_931"
+
+	history={	add_dynamic_modifier = { modifier = east_front_planning scope = GER}  add_dynamic_modifier = { modifier = east_front_planning scope = ROM }	add_dynamic_modifier = { modifier = barbarossa_speed  }	1936.1.1.14 = { owner = WST add_core_of = WST }
+		buildings = {
+			infrastructure = 3
+
+		}
+		owner = POL
+		victory_points = {
+			560 1 
+		}
+
+		add_core_of = POL
+		add_core_of = POL
+		             
+	}
+
+	provinces={
+		535 560 3366 3393 3556 6280 6415 6435 6520 6579 11285 11503 11543 
+	}
+	manpower=1391000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

@@ -1,0 +1,390 @@
+﻿	capital = 361
+	
+	set_convoys = 500
+
+	add_command_power = 200
+	
+	oob = "USA_1936"
+	
+	send_embargo = SOV
+	
+	add_timed_idea = {idea = starting_production days = 10}
+	add_ideas = USA_black_chamber_debuff
+	add_offsite_building = { type = industrial_complex level = 100 }
+ 
+	set_politics = {
+		ruling_party = democratic
+		last_election = "1932.11.8"
+		election_frequency = 48
+		elections_allowed = yes
+	}
+	set_popularities = {
+		democratic = 99
+		communism = 1
+	}
+	
+	add_ideas = {
+		
+		USA_homeland_defense
+		undisturbed_isolation
+		great_depression
+		disarmed_nation
+		free_trade
+		home_of_the_free
+		no_refineries
+		
+	}
+
+add_opinion_modifier = {
+    target = SOV
+    modifier = faction_traitor
+}
+
+add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 1
+			bonus = 3.0
+			category = category_modern_tank
+		}
+		add_tech_bonus = {
+			name = locked_till_1943
+			ahead_reduction = 2
+			uses = 2
+			bonus = 3.0
+			category = nuclear2
+		}
+starting_train_buffer = 5
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+		set_naval_oob = "USA_1936_naval_mtg"
+	else = {
+		set_naval_oob = "USA_1936_naval_legacy"
+	}
+}
+
+		set_air_oob = "USA_1936_air_bba"
+set_technology = {	
+			early_fighter = 1
+			fighter1 = 1
+			 
+			CAS1 = 1
+			 
+			naval_bomber1 = 1
+			 
+			early_bomber = 1
+			heavy_fighter1 = 1
+			scout_plane1 = 1
+			tactical_bomber1 = 1
+			strategic_bomber1 = 1
+		}
+	
+
+set_research_slots = 4
+set_stability = 0.75
+set_war_support = 0
+add_command_power = 20
+set_variable = { var = senators_support value = 48 }
+set_variable = { var = senators_total value = 96 }
+set_variable = { var = representatives_support value = 218 }
+set_variable = { var = representatives_total value = 435 }
+set_variable = { var = quorum_low value = 39 }
+set_variable = { var = quorum_medium value = 49 }
+set_variable = { var = quorum_high value = 58 }
+USA_recalc_congress_icon_frames = yes
+
+# Starting tech
+set_technology = {
+	air_base_construction = 1
+	bunker_construction = 1
+	coastal_bunker_construction = 1
+	anti_air_construction = 1
+	naval_base_construction = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	superior_firepower = 1
+	base_strike = 1
+	motorised_infantry = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	marines = 1
+	basic_train = 1
+	shocktroops = 1
+	 
+	armored_car1 = 1
+
+	boh_tank_radio_1 = 1
+	boh_tank_base_modules = 1
+	boh_tank_base_guns = 1
+	boh_tank_heavy_guns_1 = 1
+	boh_tank_medium_guns_1 = 1
+	boh_anti_air_gun_1 = 1
+	boh_basic_light_cannons = 1
+}
+
+
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+	add_ideas = bureau_of_ordnance_spirit
+	set_technology = {
+	
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		basic_depth_charges = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		improved_airplane_launcher = 1
+		basic_dp_light_battery = 1
+		basic_ship_hull_heavy = 1
+	
+	}
+
+#recruit_character = USA_earl_browder
+recruit_character = USA_william_dudley_pelley
+recruit_character = USA_franklin_delano_roosevelt
+recruit_character = USA_george_s_patton
+recruit_character = USA_omar_bradley
+recruit_character = USA_dwight_d_eisenhower
+recruit_character = USA_geoffrey_keyes
+recruit_character = USA_lucian_truscott
+recruit_character = USA_mark_clark
+recruit_character = USA_douglas_macarthur
+recruit_character = USA_walter_krueger
+recruit_character = USA_lloyd_fredendall
+recruit_character = USA_leslie_mcnair
+recruit_character = USA_jonathan_wainwright
+recruit_character = USA_russell_hartle
+recruit_character = USA_leonard_gerow
+recruit_character = USA_edward_brooks
+recruit_character = USA_clarence_huebner
+recruit_character = USA_alexander_patch
+recruit_character = USA_william_simpson
+recruit_character = USA_j_lawton_collins
+recruit_character = USA_courtney_hodges
+recruit_character = USA_joseph_stilwell
+recruit_character = USA_oscar_griswold
+recruit_character = USA_maurice_rose
+recruit_character = USA_alexander_vandegrift
+recruit_character = USA_ernest_king
+recruit_character = USA_chester_w_nimitz
+recruit_character = USA_william_halsey_jr
+recruit_character = USA_frank_jack_fletcher
+recruit_character = USA_raymond_a_spruance
+recruit_character = USA_harold_rainsford_stark
+recruit_character = USA_arleigh_burke
+recruit_character = USA_charles_m_cooke_jr
+recruit_character = USA_carnot_wheeler
+recruit_character = USA_robert_goddard
+recruit_character = USA_robert_oppenheimer
+recruit_character = USA_curtis_lemay
+recruit_character = USA_thomas_kinkaid
+recruit_character = USA_henry_arnold
+recruit_character = USA_dewitt_clinton_ramsey
+recruit_character = USA_harold_mcclelland
+recruit_character = USA_charles_lindbergh
+recruit_character = USA_george_kenney
+recruit_character = USA_john_cannon
+recruit_character = USA_george_marshall
+recruit_character = USA_carl_spaatz
+recruit_character = USA_marc_mitscher
+recruit_character = USA_jimmy_doolittle
+recruit_character = USA_claire_lee_chennault
+#recruit_character = USA_john_winant
+recruit_character = USA_henry_morgenthau
+recruit_character = USA_william_donovan
+#recruit_character = USA_whittaker_chambers
+recruit_character = USA_robert_taft
+recruit_character = USA_donald_nelson
+#recruit_character = USA_joseph_mccarthy
+#recruit_character = USA_cordell_hull
+recruit_character = USA_harold_ickes
+#recruit_character = USA_william_regnery
+#recruit_character = USA_joseph_patterson
+recruit_character = USA_henry_stimson
+#recruit_character = USA_victor_perlo
+#recruit_character = USA_charles_coughlin
+recruit_character = USA_harry_white
+
+
+
+
+
+	create_equipment_variant = {
+		name = "A-12" #
+		type = CAS_equipment_1
+		upgrades = {
+				plane_cas_upgrade = 5
+				plane_range_upgrade = 5
+				plane_engine_upgrade = 5
+				plane_reliability_upgrade = 5
+			}
+	
+		icon = "GFX_USA_CAS1_medium"
+	}
+	
+	create_equipment_variant = {
+		name = "P-35A" #
+		type = fighter_equipment_1
+		upgrades = {
+					plane_gun_upgrade = 5
+					plane_range_upgrade = 5
+					plane_engine_upgrade = 5
+					plane_reliability_upgrade = 5
+			}
+		icon = "GFX_USA_fighter1_medium"
+	}
+
+
+	create_equipment_variant = {
+		name = "B-10" #
+		type = tac_bomber_equipment_1
+		upgrades = {
+				plane_tac_bomb_upgrade = 5
+			plane_range_upgrade = 5
+			plane_engine_upgrade = 5
+			plane_reliability_upgrade = 5
+			}
+		icon = "GFX_medium_plane_1_medium"
+	}
+	
+	
+	create_equipment_variant = {
+		name = "F4B" #also covers F2F
+		type = cv_nav_bomber_equipment_1
+		design_team = mio:USA_grumman_organization
+		upgrades = {
+				cv_plane_naval_upgrade = 5
+				cv_plane_range_upgrade = 5
+				plane_engine_upgrade = 5
+				plane_reliability_upgrade = 5
+			}
+	
+		icon = "GFX_USA_cv_fighter1_medium"
+	}
+
+
+	# Submarines #
+	create_equipment_variant = {			# represents O/R class, S class
+		name = "S Class"
+		type = ship_hull_submarine_2
+		name_group = USA_SS_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_2
+			fixed_ship_engine_slot = sub_ship_engine_2
+			rear_1_custom_slot = dp_ship_secondaries_1
+		}
+
+	}
+
+	# Destroyers #
+	create_equipment_variant = {
+		name = "Clemson Class"				# represents Sampson, Caldwell, Clemson, and Wickes classes
+		type = ship_hull_light_2
+		name_group = USA_DD_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = dp_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_sonar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_2
+			mid_1_custom_slot = ship_torpedo_2
+			rear_1_custom_slot = ship_torpedo_2
+		}
+		
+	}
+
+	# Light Cruisers #
+	create_equipment_variant = {
+		name = "Omaha Class"
+		type = ship_hull_cruiser_2
+		name_group = USA_CL_HISTORICAL
+		parent_version = 0
+		modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_2
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = cruiser_ship_engine_2
+				fixed_ship_armor_slot = ship_armor_cruiser_3
+				fixed_ship_secondaries_slot = dp_ship_secondaries_1
+				front_1_custom_slot = ship_light_medium_battery_2
+				mid_1_custom_slot = ship_secondaries_2
+				mid_2_custom_slot = ship_secondaries_2
+				rear_1_custom_slot = ship_light_medium_battery_2
+				rear_2_custom_slot = ship_airplane_launcher_2
+		}
+
+	}
+
+
+	# Battleships #
+	create_equipment_variant = {
+		name = "Pennsylvania Class"				# represents Pennsylvania, Nevada, Tennessee, and New Mexico classes
+		type = ship_hull_heavy_2
+		name_group = USA_BB_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_2
+			fixed_ship_secondaries_slot = ship_secondaries_2
+			fixed_ship_armor_slot = ship_armor_bb_2
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_heavy_battery_2
+			mid_2_custom_slot = ship_heavy_battery_2
+			rear_1_custom_slot = ship_heavy_battery_2
+			rear_2_custom_slot = ship_airplane_launcher_2
+		}
+	
+	}
+	# Carriers #
+
+	create_equipment_variant = {
+		name = "Ranger Class"
+		type = ship_hull_carrier_1
+		name_group = USA_CV_HISTORICAL
+		parent_version = 0
+		modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = ship_anti_air_2
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = carrier_ship_engine_2
+				fixed_ship_secondaries_slot = dp_ship_secondaries_1
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = ship_deck_space
+				mid_2_custom_slot = ship_deck_space
+			
+		}
+	
+	}
+
+

@@ -1,0 +1,31 @@
+state = {
+	id = 841 # Begemder
+	name = "STATE_841"
+	manpower = 500000
+	resources = {
+	}
+	
+	state_category = pastoral
+
+	history = {	1936.1.1.14 = { owner = WST add_core_of = WST }
+	
+		
+		
+		buildings = {
+			infrastructure = 3
+		}
+		
+		victory_points = { 
+			1984 2
+		}
+		
+		owner = WST
+			add_core_of = WST
+	}
+
+	provinces = {
+ 		1984 2040  13241
+ 	}
+
+	local_supplies = 0.0 
+}

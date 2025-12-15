@@ -1,0 +1,1374 @@
+
+guide_ITA = { 
+   ITA_por_focus = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+
+
+		available = {
+		
+			}
+
+		modifier = {}
+		visible = {
+
+            }
+		
+        complete_effect = {
+           ROOT ={ country_event = guideboh.1 }
+
+            }
+
+	    }
+	ITA_por_stroit = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+
+
+		available = {
+		
+			}
+
+		modifier = {}
+		visible = {
+
+            }
+		
+        complete_effect = {
+           ROOT ={ country_event = guideboh.2 }
+
+            }
+
+	    }
+	ITA_por_deci = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+
+
+		available = {
+		
+			}
+
+		modifier = {}
+		visible = {
+
+            }
+		
+        complete_effect = {
+           ROOT ={ country_event = guideboh.3 }
+
+            }
+
+	    }
+	ITA_por_research = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+
+
+		available = {
+		
+			}
+
+		modifier = {}
+		visible = {
+
+            }
+		
+        complete_effect = {
+           ROOT ={ country_event = guideboh.3 }
+
+            }
+
+	    }
+	ITA_navy_templates = {
+		icon = GFX_decision_category_spr_civil_war_offensives
+
+
+		available = {
+		
+			}
+
+		modifier = {}
+		visible = {
+
+            }
+		
+        complete_effect = {
+           ROOT ={ country_event =  guideboh.4}
+
+            }
+
+	    }
+		
+	ITA_army_templates_and_constructor= {
+		icon = GFX_decision_category_spr_civil_war_offensives
+
+
+		available = {
+		
+			}
+
+		modifier = {}
+		visible = {
+
+            }
+		
+        complete_effect = {
+           ROOT ={ country_event = guideboh.5}
+
+            }
+
+	    }
+		
+		
+		
+		}
+
+
+	division_limits = {
+	
+		greece_limit = {
+
+	  allowed = {
+			#date > 1940.06.01
+			
+			
+        }
+
+        visible = {
+		186 = {
+            is_controlled_by = ITA
+		    }
+			47 = {
+            is_controlled_by = ITA
+		    }
+			185 = {
+            is_controlled_by = ITA
+		    }
+		date > 1940.06.01
+	tag = ITA
+        }
+		available = {
+		
+		division_limit_greece_active = yes
+	NOT = { has_country_flag = ITA_active_limit_greece }
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+	
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		set_country_flag = ITA_active_limit_greece
+		clr_country_flag = ITA_deactive_limit_greece
+	ITA = {
+			186 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					47 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					185 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					731 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					184 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+				}
+				ROM = {
+			186 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					47 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					185 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					731 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					184 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+				}
+				GER = {
+			186 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					47 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					185 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					731 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					184 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+				}
+				HUN = {
+			186 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					47 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					185 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					731 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					184 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+				}
+				BUL = {
+				186 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+			47 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					185 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					731 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					184 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+				}
+				VIC = {
+				186 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+			47 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					185 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					731 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					184 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+				}
+		}
+
+	}
+	
+	greece_limit_deactive = {
+
+	  allowed = {
+	  #date > 1940.06.01
+			
+			
+        }
+
+        visible = {
+		186 = {
+            is_controlled_by = ITA
+		    }
+			47 = {
+            is_controlled_by = ITA
+		    }
+			185 = {
+            is_controlled_by = ITA
+		    }
+		date > 1940.06.01
+		tag = ITA
+        }
+		available = {
+	
+		division_limit_greece_deactive = yes
+	NOT = { has_country_flag = ITA_deactive_limit_greece}
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+		 
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		set_country_flag = ITA_deactive_limit_greece
+		clr_country_flag = ITA_active_limit_greece
+	ITA = {
+			186 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					47 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					185 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					731 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+					184 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+				}
+				ROM = {
+			186 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					47 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					185 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					731 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+					184 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+				}
+				GER = {
+			186 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					47 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					185 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					731 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+					184 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+				}
+				HUN = {
+			186 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					47 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					185 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					731 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+					184 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+				}
+				BUL = {
+				186 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+			47 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					185 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					731 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+					184 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+				}
+				VIC = {
+				186 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+			47 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					185 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					731 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+					184 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+				}
+		}
+
+	}
+	
+	sicily_limit = {
+	
+	fire_only_once = no
+
+	  allowed = {
+	
+	#date > 1940.06.01
+			
+			
+        }
+
+        visible = {
+			115 = {
+            is_controlled_by = ITA
+		    }
+		date > 1940.06.01
+		tag = ITA
+        }
+		available = {
+		
+		division_limit_sicily_active = yes
+	NOT = { has_country_flag = ITA_active_limit_sicily}
+	 
+        }
+
+     
+
+		days_mission_timeout = 2
+	
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+			set_country_flag = ITA_active_limit_sicily
+		clr_country_flag = ITA_deactive_limit_sicily
+	ITA = {
+			115 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+				}
+				ROM = {
+			115 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+				}
+				GER = {
+			115 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+				}
+				HUN = {
+			115 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+				}
+				BUL = {
+			115 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+				}
+				VIC = {
+			115 = {
+				add_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+				}
+		}
+
+	}
+	
+	sicily_limit_deactive = {
+	
+	fire_only_once = no
+	
+	  allowed = {
+	#date > 1940.06.01
+			
+        }
+
+        visible = {
+			115 = {
+            is_controlled_by = ITA
+		    }
+			date > 1940.06.01
+			tag = ITA
+        }
+		available = {
+	
+		division_limit_sicily_deactive = yes
+	NOT = { has_country_flag = ITA_deactive_limit_sicily}
+	
+        }
+		
+     
+
+		days_mission_timeout = 2
+		 
+	
+		remove_effect = {
+		}
+
+		complete_effect = {
+		set_country_flag = ITA_deactive_limit_sicily
+		clr_country_flag = ITA_active_limit_sicily
+	ITA = {
+			115 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ITA}
+					}
+				}
+				ROM = {
+			115 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = ROM}
+					}
+				}
+				GER = {
+			115 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = GER}
+					}
+				}
+				HUN = {
+			115 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = HUN}
+					}
+				}
+				BUL = {
+			115 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = BUL}
+					}
+				}
+				VIC = {
+			115 = {
+				remove_dynamic_modifier = { modifier = division_limit_read_rules scope = VIC}
+					}
+				}
+		}
+
+	}
+	
+		}
+
+
+
+
+
+ITA_first_marshall_categories = {
+
+	ITA_first_marshall_decision = {
+
+		icon = generic_army_support
+	
+		cost = 50
+
+		fire_only_once = yes
+
+		visible = {
+			original_tag = ITA
+			NOT = {
+				has_country_flag = ITA_first_marshal_flag
+			}
+		}
+
+		available = {
+			has_completed_focus = ITA_ethiopian_victory
+		}
+
+		complete_effect   = {
+			add_stability = 0.05
+			
+			
+			
+		}
+		
+		ai_will_do = {
+			factor = 80
+		}
+	}
+}
+
+ITA_reform_army_decision_categories = {
+	
+	ITA_reform_army_decision_1 = {
+
+		icon = generic_army_support
+	
+		cost = 50
+
+		fire_only_once = yes
+
+		visible = {
+			original_tag = ITA
+		}
+
+		available = {
+			has_completed_focus = ITA_army_reform
+			has_army_experience > 50
+			has_idea = ITA_incompetent_military
+		}
+		
+		complete_effect   = {
+			army_experience = -50
+			
+				remove_ideas = ITA_incompetent_military
+				add_ideas = ITA_incompetent_military_1
+			
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_reform_army_decision_2 = {
+
+		icon = generic_army_support
+	
+		cost = 100
+
+		fire_only_once = yes
+
+		visible = {
+			original_tag = ITA
+		}
+
+		available = {
+			has_completed_focus = ITA_army_reform
+			has_army_experience > 50
+			has_idea = ITA_incompetent_military_1
+		}
+		
+		complete_effect   = {
+			army_experience = -50
+			
+				remove_ideas = ITA_incompetent_military_1
+				add_ideas = ITA_incompetent_military_2
+			
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_reform_army_decision_3 = {
+
+		icon = generic_army_support
+	
+		cost = 150
+
+		fire_only_once = yes
+
+		visible = {
+			original_tag = ITA
+		}
+
+		available = {
+			has_completed_focus = ITA_army_reform
+			has_army_experience > 50
+			has_idea = ITA_incompetent_military_2
+		}
+		
+		complete_effect   = {
+			army_experience = -50
+			
+				remove_ideas = ITA_incompetent_military_2
+				add_ideas = ITA_incompetent_military_3
+			
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_military_aid_decision = {
+
+		icon = generic_army_support
+	
+		cost = 100
+
+		fire_only_once = yes
+
+		visible = {
+			original_tag = ITA
+		}
+
+		available = {
+			has_completed_focus = ITA_army_reform
+			OR = {
+				is_in_faction_with = GER
+				
+			}
+		}
+		
+		complete_effect   = {
+			IF = {
+				limit = {
+					is_in_faction_with = GER
+					GER = { is_faction_leader = yes }
+				}
+				add_timed_idea = { idea = ITA_axis_help days = 30 }
+			}
+			
+			
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+}
+
+
+ITA_empire_decision_categories = {
+
+	ITA_empire_reborn = {
+	
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			controls_state = 116
+			controls_state = 183
+			controls_state = 446
+		}
+		
+			
+				complete_effect = {
+			set_cosmetic_tag = greater_italy
+			add_research_slot = 1
+			hidden_effect = {
+				news_event = { id = wtt_news.64 hours = 6 }
+				set_global_flag = form_roman_empire_flag
+				if = {
+					limit = {
+						has_country_leader = { ruling_only = yes character = ITA_benito_mussolini }
+					}
+					kill_country_leader = yes
+					create_country_leader = {
+						name = "Augustus Mussolini"
+						desc = "POLITICS_BENITO_MUSSOLINI_DESC"
+						picture = "GFX_portrait_italy_emperor_mussolini"
+						expire = "1965.1.1"
+						ideology = fascism_ideology
+						traits = { ITA_duce ITA_yspeh }
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+
+	ITA_solomonid_defeated = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				owns_state = 271
+				any_other_country = {
+					is_puppet_of = ITA
+					owns_state = 271
+				}
+			}
+		}
+		
+		complete_effect   = {
+			army_experience = 10
+			
+			set_country_flag = ITA_solomonid_defeated_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_albania_conquest = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				owns_state = 44
+				any_other_country = {
+					is_puppet_of = ITA
+					owns_state = 44
+				}
+			}
+			OR = {
+				owns_state = 805
+				any_other_country = {
+					is_puppet_of = ITA
+					owns_state = 805
+				}
+			}
+		}
+		
+		complete_effect   = {
+			army_experience = 10
+			navy_experience = 10
+			
+			
+			set_country_flag = ITA_albania_conquest_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	
+	
+	ITA_dalmatia_conquest = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				controls_state = 103
+				any_other_country = {
+					is_puppet_of = ITA
+					controls_state = 103
+				}
+			}
+		}
+		
+		complete_effect   = {
+			add_war_support = 0.025
+			army_experience = 10
+			navy_experience = 5
+			air_experience = 5
+			
+			set_country_flag = ITA_dalmatia_conquest_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_greece_defeated = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				controls_state = 47
+controls_state = 185
+controls_state = 186
+				any_other_country = {
+					controls_state = 185
+controls_state = 186
+					controls_state = 47
+				}
+			}
+			
+		}
+		
+		complete_effect   = {
+			
+			army_experience = 50
+			navy_experience = 50
+			air_experience = 50
+			
+			set_country_flag = ITA_greece_defeated_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_france_falls = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			controls_state = 1
+		}
+		
+		complete_effect   = {
+			
+			army_experience = 25
+			navy_experience = 25
+			air_experience = 25
+	
+		
+			set_country_flag = ITA_france_falls_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_malta_falls = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				controls_state = 116
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 116
+				}
+			}
+		}
+		
+		complete_effect   = {
+			
+			army_experience = 10
+			navy_experience = 15
+			air_experience = 15
+
+			set_country_flag = ITA_malta_falls_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_tunisia_conquest = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				controls_state = 458
+				any_other_country = {
+					is_puppet_of = ITA
+					controls_state = 458
+				}
+			}
+			OR = {
+				controls_state = 665
+				any_other_country = {
+					is_puppet_of = ITA
+					controls_state = 665
+				}
+			}
+		}
+		
+		complete_effect   = {
+			army_experience = 15
+			navy_experience = 15
+			air_experience = 10
+	
+			set_country_flag = ITA_tunisia_conquest_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_africa_victory = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ITA_hold_lby
+				OR = {
+					controls_state = 448
+					any_other_country = {
+						is_puppet_of = ITA
+						controls_state = 448
+					}
+				}
+				OR = {
+					controls_state = 661
+					any_other_country = {
+						is_puppet_of = ITA
+						controls_state = 661
+					}
+				}
+				OR = {
+					controls_state = 449
+					any_other_country = {
+						is_puppet_of = ITA
+						controls_state = 449
+					}
+				}
+				OR = {
+					controls_state = 662
+					any_other_country = {
+						is_puppet_of = ITA
+						controls_state = 662
+					}
+				}
+				OR = {
+					controls_state = 450
+					any_other_country = {
+						is_puppet_of = ITA
+						controls_state = 450
+					}
+				}
+				OR = {
+					controls_state = 451
+					any_other_country = {
+						is_puppet_of = ITA
+						controls_state = 451
+					}
+				}
+				OR = {
+					controls_state = 663
+					any_other_country = {
+						is_puppet_of = ITA
+						controls_state = 663
+					}
+				}
+			}
+			OR = {
+				controls_state = 452
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 452
+				}
+			}
+			OR = {
+				controls_state = 447
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 447
+				}
+			}
+			OR = {
+				controls_state = 446
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 446
+				}
+			}
+		}
+		
+		complete_effect   = {
+			add_war_support = 0.05
+			army_experience = 20
+			navy_experience = 15
+			air_experience = 15
+			
+			set_country_flag = ITA_africa_victory_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_suez = {
+	
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ITA_hold_suez
+				OR = {
+					AND = {
+						controls_state = 446
+						controls_state = 453
+					}
+					AND = {
+						controls_province = 12049
+						controls_province = 4073
+						controls_province = 1155
+						controls_province = 9947
+					}
+				}
+			}
+		}
+		
+		complete_effect   = {
+			
+			army_experience = 20
+			navy_experience = 20
+			air_experience = 15
+			set_country_flag = ITA_suez_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_east_med = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				controls_state = 182
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 182
+				}
+			}
+			OR = {
+				controls_state = 183
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 183
+				}
+			}
+		}
+		
+		complete_effect   = {
+			army_experience = 5
+			navy_experience = 25
+			air_experience = 5
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	ITA_gibraltar = {
+		
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				controls_state = 118
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 118
+				}
+			}
+		}
+		
+		complete_effect   = {
+			army_experience = 5
+			navy_experience = 25
+			air_experience = 5
+		}
+	}
+	
+	ITA_mare_nostrum_decision = {
+	
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+		}
+		
+		available = {
+			OR = {
+				controls_state = 118
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 118
+				}
+			}
+			OR = {
+				controls_state = 182
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 182
+				}
+			}
+			OR = {
+				controls_state = 183
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 183
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = ITA_hold_suez
+				OR = {
+					AND = {
+						controls_state = 446
+						controls_state = 453
+					}
+					AND = {
+						controls_province = 12049
+						controls_province = 4073
+						controls_province = 1155
+						controls_province = 9947
+					}
+				}
+			}
+			OR = {
+				controls_state = 116
+				any_other_country = {
+					is_in_faction_with = ITA
+					controls_state = 116
+				}
+			}
+		}
+		
+		complete_effect   = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			army_experience = 25
+			navy_experience = 25
+			air_experience = 25
+			set_country_flag = ITA_mare_nostrum_decision_flag
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	#core state
+	
+	ITA_core_corsica = {
+	
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		cost = 50
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+			has_country_flag = ITA_france_falls_flag
+		}
+		
+		available = {
+			controls_state = 1
+		}
+		
+		days_remove = 90
+		
+		remove_effect = {
+			add_state_core = 1
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	
+	ITA_core_malta = {
+	
+		icon = border_war
+		
+		fire_only_once = yes
+	
+		cost = 50
+	
+		visible = {
+			original_tag = ITA
+			has_government = fascism
+			has_country_flag = ITA_malta_falls_flag
+		}
+		
+		available = {
+			controls_state = 116
+		}
+		
+		days_remove = 90
+		
+		remove_effect = {
+			add_state_core = 116
+		}
+		
+		ai_will_do = {
+			factor = 40
+		}
+	}
+	
+	
+}

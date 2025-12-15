@@ -1,0 +1,32 @@
+
+state={
+	id=662
+	name="STATE_662"
+	resources={
+		oil=15.000
+		rubber=5.000
+	}
+
+	history={	1936.1.1.14 = { owner = WST add_core_of = WST }
+		owner = ITA
+		buildings = {
+			infrastructure = 3
+
+		}
+		 
+		add_dynamic_modifier = {
+			modifier = african_fight
+			days = 2920
+
+		}
+
+	}
+
+	provinces={
+		1043 1057 1958 4191 5004 5136 7041 7076 7136 7985 8069 8088 8103 10104 10754 10884 10907 12022 12082 12866 13073 
+	}
+	manpower=13213
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=0.000
+}

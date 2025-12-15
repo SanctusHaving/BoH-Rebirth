@@ -1,0 +1,130 @@
+upgrades = {	
+	inf_gun_upgrade = {
+		max_level = 5
+
+		cost = land				#was 0 This determies how much XP it will cost, controlled by defines, there are 3 cost types: air, 0 and naval
+
+		reliability = -0.001
+	}
+	inf_at_upgrade = {
+		max_level = 5
+
+		cost = land				# This determies how much XP it will cost, controlled by defines, there are 3 cost types: air, 0 and naval
+
+	reliability = -0.001
+	}
+	inf_reliability_upgrade = {
+		max_level = 5
+		cost = land
+	reliability = -0.05
+	soft_attack = 0.05
+	hard_attack = 0.05
+	build_cost_ic = 0.05
+	}
+	inf_defense_upgrade = {
+		max_level = 5
+		cost = land
+reliability = -0.001
+	}
+	inf_iccost_upgrade = {
+		max_level = 5
+		cost = land
+reliability = -0.001
+	}
+	inf_gun_iccost_upgrade = {
+		max_level = 5
+		cost = land
+reliability = -0.001
+	}
+
+	mot_armor_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	mot_defense_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	mot_iccost_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	mec_armor_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	mot_fuel_upgrade = {
+		max_level = 5
+		cost = land
+reliability = -0.001
+	}
+	mot_engine_upgrade = {
+		max_level = 5
+		cost = land
+reliability = -0.001
+	}	
+	mot_reliability_upgrade = {
+		max_level = 5
+		cost = land
+reliability = -0.001
+	}
+	mot_art_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	art_aa_upgrade = {
+		max_level = 5
+
+		cost = land
+	reliability = -0.05
+	soft_attack = 0.05
+	build_cost_ic = 0.05
+	}
+	art_at_upgrade = {
+		max_level = 5
+
+		cost = land
+	reliability = -0.05
+	hard_attack = 0.05
+	build_cost_ic = 0.05
+	}
+	art_art_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	rocket_at_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	rocket_art_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	art_iccost_upgrade = {
+		max_level = 5
+
+		cost = land
+reliability = -0.001
+	}
+	art_defense_upgrade = {
+		max_level = 5
+		cost = land
+reliability = -0.001
+	}
+}
